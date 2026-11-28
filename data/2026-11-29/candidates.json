@@ -1,0 +1,535 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-28T22:52:49.140076+00:00",
+  "lookback_hours": 26,
+  "categories": {
+    "company": {
+      "name": "AI 科技公司新聞",
+      "items": [
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+          "published": "2026-11-28T20:45:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "The Verge AI",
+          "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+          "published": "2026-11-28T18:54:58+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "Google 攜手聯發科推進新 TPU 客製化 HBM5 基礎晶片，韓國憂心主導權弱化",
+          "url": "https://finance.technews.tw/2026/11/28/google-partners-with-mediatek-to-advance-new-tpu-custom-hbm5-base-die/",
+          "summary": "市場消息指出，Google 正推動為次世代人工智慧（AI）加速器張量處理器（TPU）開發客製化高頻寬記憶體（H […]",
+          "published": "2026-11-28T08:00:29+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "OpenAI 整合 ChatGPT 的 Chat 與 Work，12 月起共用 Token 使用額度，重度用戶恐受影響",
+          "url": "https://www.inside.com.tw/article/43037-openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work",
+          "summary": "OpenAI 將針對付費方案合併 ChatGPT 與 Codex 使用額度，並改以 Token 計算。此舉伴隨整合 Chat 與 Work 的新介面，引發部分用戶擔憂，在相同訂閱費用下，實際可用額度可能縮水。",
+          "published": "2026-11-28T08:10:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+          "published": "2026-11-28T17:46:47+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "普渡大學生打造防 AI 作弊編輯器 Syntax！不看成品改追蹤打字與游標，已獲美 40 所大專院校採用",
+          "url": "https://technews.tw/2026/11/28/purdue-university-students-develop-ai-writing-monitoring-software/",
+          "summary": "四名普渡大學學生創立的新創公司 Remora 推出文件編輯器 Syntax，不分析成品文字，而是記錄打字速度、 […]",
+          "published": "2026-11-28T08:00:09+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "FCC 有條件批准 SpaceX 太空 AI 資料中心計畫，最多可部署 100 萬顆 Starmind 衛星",
+          "url": "https://www.inside.com.tw/article/43036-fcc-approves-spacex-plan-to-put-ai-data-centers-in-space",
+          "summary": "FCC 有條件核准 SpaceX 部署軌道資料中心，以滿足 AI 運算需求。授權上限一百萬顆衛星，惟附帶部署時程、頻率使用與衛星退役處置等要求，其技術與商業可行性尚待驗證。",
+          "published": "2026-11-28T07:12:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+          "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+          "published": "2026-11-28T14:00:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "日本市議員補選四張海報全是 AI 生成，暴露選舉法規落後科技現實",
+          "url": "https://technews.tw/2026/11/28/japanese-election-candidate-uses-ai-to-generate-campaign-posters/",
+          "summary": "今年 11 月，日本兵庫縣尼崎市的一場市議員補選中，選民在競選海報看板上發現幾張特別「引人注目」的選舉海報。有 […]",
+          "published": "2026-11-28T07:30:52+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "傳黃仁勳回任後輝達暫停對東南亞 4 國出貨伺服器，配合美國出口管制",
+          "url": "https://www.inside.com.tw/article/43030-nvidia-huang-pause-server-shipments-malaysia-singapore-thailand-indonesia-export-controls",
+          "summary": "據報導，黃仁勳回任輝達執行長後，通知戴爾、美超微等夥伴暫停交付搭載輝達晶片的伺服器給馬來西亞、新加坡、泰國與印尼客戶，以配合美國對中國的出口管制。",
+          "published": "2026-11-28T06:44:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "黃仁勳回鍋輝達談話全紀錄：坦承不忠、檢討高壓管理、撇清白宮干預，五大重點直擊",
+          "url": "https://finance.technews.tw/2026/11/28/jensen-huang-first-town-hall-return-stabilize-morale-boost-spirit-5-key-points/",
+          "summary": "「這是我人生中第二艱難的會議；最艱難的那場，是與我太太的對話。」11 月 24 日，黃仁勳在輝達（NVIDIA […]",
+          "published": "2026-11-28T06:30:48+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "Character.AI 申請破產，迪士尼出價 2000 萬美元取得部分 IP 授權",
+          "url": "https://www.inside.com.tw/article/43028-character-ai-chapter-11-disney-20-million-stalking-horse-ip-license",
+          "summary": "Character.AI 母公司 10 月 12 日申請 Chapter 11，尋求出售全部或絕大部分資產，迪士尼以 2000 萬美元擔任先行出價者，取得部分智慧財產的非獨家永久授權。",
+          "published": "2026-11-28T06:42:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "ABB 推出全球首款整合 AI 功能智慧馬達，助力製造業人工智慧規模化應用",
+          "url": "https://technews.tw/2026/11/28/abb-intelleqt-smart-motor/",
+          "summary": "11 月 24 日，ABB 正式發布全球首款整合智慧功能的低壓馬達 Intelleqt。自啟動起，馬達即可提供 […]",
+          "published": "2026-11-28T06:00:16+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "標普考慮調降 NVIDIA 信用評等，公司治理疑慮恐波及 AI 基礎設施融資",
+          "url": "https://www.inside.com.tw/article/43033-sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks",
+          "summary": "因對公司治理與「關鍵人物風險」存有疑慮，標普將NVIDIA列入負向觀察名單，其信用評等恐遭調降。此舉不僅影響其融資成本，也可能衝擊NVIDIA對AI生態系的財務支持計畫。",
+          "published": "2026-11-28T04:41:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "台積電 3 奈米與 CoWoS 雙重吃緊，AI 產能爭奪戰白熱化",
+          "url": "https://finance.technews.tw/2026/11/28/the-battle-for-ai-production-capacity-intensifies/",
+          "summary": "隨著生成式 AI、雲端運算及資料中心需求持續快速成長，全球半導體產業正面臨新一輪先進製程與先進封裝產能爭奪戰。 […]",
+          "published": "2026-11-28T06:00:14+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "NVIDIA 傳暫停向東南亞四國出貨 AI 伺服器，美國出口管制延伸至遠端算力",
+          "url": "https://www.inside.com.tw/article/43032-nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
+          "summary": "為防堵中國規避禁令，美國擴大半導體出口管制，範圍擴及遠端算力。傳NVIDIA已暫停對部分東南亞國家出貨AI伺服器，衝擊當地資料中心投資與營運，供應鏈面臨變數。",
+          "published": "2026-11-28T04:29:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "AI 結合超級電腦「超解析」衛星影像，DigiFarm 打造 1 公尺農田邊界圖助減碳增產",
+          "url": "https://finance.technews.tw/2026/11/28/digifarm-combines-supercomputer/",
+          "summary": "挪威農業科技新創公司 DigiFarm 正利用人工智慧（AI）結合歐洲旗艦級超級電腦 LUMI，打造更精準的農 […]",
+          "published": "2026-11-28T05:00:13+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "主動標示 AI、手寫 POP 留給店員！唐吉訶德如何靠「近藤愛」加速行銷，又不失招牌「店的味道」？",
+          "url": "https://technews.tw/2026/11/28/don-don-donki-launches-ai-employee-but-keeps-posters-handwritten/",
+          "summary": "11 月 23 日是日本的勤勞感謝日，唐吉訶德母公司泛太平洋國際控股（PPIH）的 AI 社員「近藤愛」（近藤 […]",
+          "published": "2026-11-28T03:00:03+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "野村：Rubin 量產進度低於預期，雖短期出貨面臨修正但長期仍看漲",
+          "url": "https://finance.technews.tw/2026/11/28/rubin-mass-production-progress-falls-short-of-expectations/",
+          "summary": "外資野村證券發布最新產業研究報告，指出輝達（NVIDIA）次世代AI晶片Rubin的量產進度不如原先預期，部分 […]",
+          "published": "2026-11-28T02:00:30+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "AI 會安慰人不是天性，研究指聊天機器人的同理心是刻意設計",
+          "url": "https://technews.tw/2026/11/28/ai-empathy-not-innate-research-chatbot-compassion-deliberate-design/",
+          "summary": "外界常以為，聊天機器人一旦開始安慰人、表現同理心，彷彿就是 AI「天生」如此；但最新分析與相關研究指出，這種帶 […]",
+          "published": "2026-11-28T01:30:54+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "川普再秀「交易的藝術」：一通電話加上矽谷人脈，輝達董事會同意黃仁勳回鍋",
+          "url": "https://finance.technews.tw/2026/11/28/jensen-huang-nvidia-return-trump-behind-scenes-key-figure-board-nod/",
+          "summary": "辭去執行長 11 天後，黃仁勳重返輝達，再度擔任執行長，對於這個出乎市場意料的結果，美國總統川普向媒體表示，是 […]",
+          "published": "2026-11-28T01:00:58+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "中企以輝達 GB300 機櫃抵押貸款現身上海，產地點名來自台灣更受市場關注",
+          "url": "https://finance.technews.tw/2026/11/28/chinese-enterprises-use-nvidia-gb300-racks-as-collateral-for-loans/",
+          "summary": "根據彭博社的報導指出，一家中國企業將一組搭載 72 顆受出口管制限制的輝達（NVIDIA）Blackwell […]",
+          "published": "2026-11-28T00:30:45+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "黃仁勳回來了，AI 狂飆時代卻回不去了！2027 年三大隱憂浮現：投資、融資、成長全面降檔",
+          "url": "https://finance.technews.tw/2026/11/28/jensen-huang-11-day-return-what-changed-one-person-rule-ends-2027-ai-slowdown-experts-3-concerns/",
+          "summary": "輝達執行長黃仁勳因爭議事件一度去職，震撼市場。雖然 11 天後他復職，帶動市場信心回升，但中信投顧總經理陳柏州 […]",
+          "published": "2026-11-28T00:00:14+00:00"
+        }
+      ]
+    },
+    "tools": {
+      "name": "AI 新工具",
+      "items": [
+        {
+          "category": "tools",
+          "source": "Product Hunt",
+          "title": "Stacktrace",
+          "url": "https://www.producthunt.com/products/stacktrace",
+          "summary": "Real-time steering and guardrails for AI agents Discussion | Link",
+          "published": "2026-11-27T22:38:05+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "Hacker News Show HN",
+          "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+          "url": "https://scriptor-pro.github.io/luciole-mono/",
+          "summary": "TLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr) Please tell me what you think - thanks in advance Comments URL: https://news.ycombinator.com/item?id=50677091 Points: 138 # Comments: 50",
+          "published": "2026-11-28T12:50:15+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "qianyiai/KuroCat",
+          "url": "https://github.com/qianyiai/KuroCat",
+          "summary": "KuroCat — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android) 开源3D桌面打字小黑猫",
+          "published": "2026-11-21T15:49:31+00:00",
+          "stars": 1932,
+          "language": "TypeScript"
+        },
+        {
+          "category": "tools",
+          "source": "Product Hunt",
+          "title": "OpenCrawl",
+          "url": "https://www.producthunt.com/products/opencrawl",
+          "summary": "Multiplayer for your coding agents Discussion | Link",
+          "published": "2026-11-27T22:38:08+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "gary23w/f-ck_data_brokers",
+          "url": "https://github.com/gary23w/f-ck_data_brokers",
+          "summary": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+          "published": "2026-11-26T17:53:07+00:00",
+          "stars": 1314,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "chanke17/KuroCat",
+          "url": "https://github.com/chanke17/KuroCat",
+          "summary": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
+          "published": "2026-11-23T01:06:18+00:00",
+          "stars": 814,
+          "language": "C++"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "sol1560/Captae",
+          "url": "https://github.com/sol1560/Captae",
+          "summary": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+          "published": "2026-11-26T17:28:47+00:00",
+          "stars": 607,
+          "language": "Rust"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "clipy-recorder/clipy",
+          "url": "https://github.com/clipy-recorder/clipy",
+          "summary": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+          "published": "2026-11-22T16:08:49+00:00",
+          "stars": 575,
+          "language": "Rust"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "matheusmongarde/garimpo",
+          "url": "https://github.com/matheusmongarde/garimpo",
+          "summary": "Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda no seu PC, VPS ou Vercel, com API para agentes (Claude Code, Codex, n8n).",
+          "published": "2026-11-24T23:58:18+00:00",
+          "stars": 245,
+          "language": "TypeScript"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+          "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+          "summary": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+          "published": "2026-11-24T02:39:01+00:00",
+          "stars": 237,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "titisseptian-SS/omniroute-explorer",
+          "url": "https://github.com/titisseptian-SS/omniroute-explorer",
+          "summary": "OmniRoute Explorer: Lightweight, Open-Access Routing Tool",
+          "published": "2026-11-26T22:49:29+00:00",
+          "stars": 212,
+          "language": "HTML"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "thebodytheory01-commits/final-round-ai-desktop",
+          "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
+          "summary": "Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions",
+          "published": "2026-11-26T21:37:37+00:00",
+          "stars": 211,
+          "language": "HTML"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "Ndarrr07/pro-llm-api-hub",
+          "url": "https://github.com/Ndarrr07/pro-llm-api-hub",
+          "summary": "Pro LLM API Hub: Structured Dataset of Large Language Model Interfaces",
+          "published": "2026-11-26T23:24:29+00:00",
+          "stars": 211,
+          "language": "HTML"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "Birubhai1964/interview-copilot",
+          "url": "https://github.com/Birubhai1964/interview-copilot",
+          "summary": "Interview Copilot: EdTech Platform Connecting Learning to Your Dream Career",
+          "published": "2026-11-26T21:57:38+00:00",
+          "stars": 211,
+          "language": "HTML"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "1lamech/ai-image-generator-prompts",
+          "url": "https://github.com/1lamech/ai-image-generator-prompts",
+          "summary": "AI Image Generator Prompts: Openly Available Prompt Corpus for Methodical Evaluation",
+          "published": "2026-11-26T19:50:07+00:00",
+          "stars": 211,
+          "language": "HTML"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "SenpaiSpide664/ai-visual-prompt-cookbook",
+          "url": "https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook",
+          "summary": "AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation",
+          "published": "2026-11-26T19:49:58+00:00",
+          "stars": 208,
+          "language": "HTML"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "mbzuai-oryx/LoopedWSP",
+          "url": "https://github.com/mbzuai-oryx/LoopedWSP",
+          "summary": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+          "published": "2026-11-23T06:25:04+00:00",
+          "stars": 130,
+          "language": "Python"
+        }
+      ]
+    },
+    "research": {
+      "name": "ML / DL / NLP 新技術",
+      "items": [
+        {
+          "category": "research",
+          "source": "Hacker News 熱門 AI 討論",
+          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+          "summary": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 238 # Comments: 73",
+          "published": "2026-11-28T11:57:04+00:00"
+        }
+      ]
+    },
+    "lab": {
+      "name": "AI研究所",
+      "items": [
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "astrid-runtime/astrid",
+          "url": "https://github.com/astrid-runtime/astrid",
+          "summary": "Astrid is a portable, capability-secure operating system for composable software.",
+          "published": "2026-02-15T23:27:31+00:00",
+          "stars": 10297,
+          "language": "Rust",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "study8677/awesome-architecture",
+          "url": "https://github.com/study8677/awesome-architecture",
+          "summary": "🧭 The System Design Primer for the AI Era: 40 bilingual tutorials, 31 real-system architecture maps (incl. Claude Code, Codex, RAG, Agents), and 6 end-to-end cases.",
+          "published": "2026-05-23T02:44:43+00:00",
+          "stars": 2571,
+          "language": "TypeScript",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "pguso/agents-from-scratch",
+          "url": "https://github.com/pguso/agents-from-scratch",
+          "summary": "Build AI agents from first principles using a local LLM - no frameworks, no cloud APIs, no hidden reasoning.",
+          "published": "2025-12-22T09:09:42+00:00",
+          "stars": 1088,
+          "language": "Python",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "AIScientists-Dev/academic-humanizer",
+          "url": "https://github.com/AIScientists-Dev/academic-humanizer",
+          "summary": "Strip AI-writing tells from papers and grant proposals (NSF/NIH), while keeping scholarly voice and tying claims to evidence. A skill for Claude Code, Codex, and MorphMind.",
+          "published": "2026-06-20T13:23:52+00:00",
+          "stars": 6598,
+          "language": null,
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "KKKKhazix/AIHOT",
+          "url": "https://github.com/KKKKhazix/AIHOT",
+          "summary": "一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。",
+          "published": "2026-09-28T23:40:05+00:00",
+          "stars": 11527,
+          "language": "TypeScript",
+          "must_include": true
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "source": "AI研究所・AI 日報平台",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "AI研究所・GitHub 熱門開源",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "source": "TechCrunch AI",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "source": "The Verge AI",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "source": "VentureBeat AI",
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
+    },
+    {
+      "source": "iThome",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "科技新報",
+      "ok": true,
+      "count": 13
+    },
+    {
+      "source": "數位時代",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "INSIDE",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "OpenAI 官方部落格",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Anthropic 官方新聞",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Google AI 官方部落格",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Product Hunt",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "source": "Hacker News Show HN",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "source": "Google DeepMind 部落格",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Hacker News 熱門 AI 討論",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "source": "Hugging Face Daily Papers",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "dair-ai AI Papers of the Week",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "source": "GitHub 新興專案",
+      "ok": true,
+      "count": 24
+    }
+  ]
+}
