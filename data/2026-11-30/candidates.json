@@ -1,0 +1,448 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-29T22:52:56.301294+00:00",
+  "lookback_hours": 26,
+  "categories": {
+    "company": {
+      "name": "AI 科技公司新聞",
+      "items": [
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+          "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+          "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+          "published": "2026-11-29T21:54:57+00:00"
+        },
+        {
+          "category": "company",
+          "source": "The Verge AI",
+          "title": "Jensen Huang scheduled to testify before Congress this week",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+          "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+          "published": "2026-11-29T21:43:48+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "JavaScript套件管理器pnpm 12.24修正封裝檔解析與套件過度授權問題",
+          "url": "https://www.ithome.com.tw/news/180861",
+          "summary": "JavaScript套件管理器pnpm發布12.24.0版，修正pnpm與npm解析套件封裝檔結果不一致的安全性問題，以及套件權限核准機制過度授權的問題。新版也新增兩項稽核指令，檢查已棄用及與執行環境不相容的套件，並支援透過全域安裝的套件取得AI代理人技能。 套件管理器安裝套件時，須解開封裝檔並擷取其中的檔案，由於過去pnpm與npm對部分異常封裝檔標頭的解析方式不同，兩款套件管理器可能從同一份封裝檔安裝不同的檔案。新版改採與npm一致的封裝檔解析方式，若無法按照相同方式解析，便拒絕安裝該套件。",
+          "published": "2026-11-29T05:11:48+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "Claude 過度謹慎引發爭議，AI 安全防護反成用戶眼中「破壞工作」",
+          "url": "https://infosecu.technews.tw/2026/11/29/anthropic-says-claude-was-not-trained-to-sabotage-work/",
+          "summary": "一些 Claude 使用者似乎受不了，他們認為這款模型正在「蓄意破壞」（sabotaging）他們的工作。Cl […]",
+          "published": "2026-11-29T10:34:12+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "傳 SpaceX 出租算力賺得比自家 Grok 多，Anthropic 每月付約 31 億美元",
+          "url": "https://www.inside.com.tw/article/43031-spacex-compute-rental-revenue-tops-grok-anthropic-3-1-billion-monthly-google",
+          "summary": "據報導，SpaceX 出租算力給 Anthropic 與 Google 的收入，已超過自家 Grok 等 AI 產品，Anthropic 每月支付約 31 億美元，合約最長到 2029 年，雙方都有 90 天提前終止條款。",
+          "published": "2026-11-29T01:34:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+          "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+          "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+          "published": "2026-11-29T21:29:31+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "用 ChatGPT 整理混亂思緒的四個實用技巧，把擔憂化為具體行動",
+          "url": "https://technews.tw/2026/11/29/4-chatgpt-prompts-for-keeping-calm-during-stressful-times/",
+          "summary": "在壓力與焦慮來襲時，ChatGPT 正被部分使用者當作整理思緒的工具，而不僅是查詢資訊的聊天機器人。根據相關整 […]",
+          "published": "2026-11-29T07:00:16+00:00"
+        },
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+          "published": "2026-11-29T15:36:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "從 OpenAI 出走到估值 1.5 兆美元，Anthropic 阿莫迪和奧特曼的 AI 對決進入上市戰場",
+          "url": "https://technews.tw/2026/11/29/anthropic-and-openai-face-off/",
+          "summary": "美國人工智慧（AI）公司 Anthropic 於 11 月 20 日首次公開發行股票（IPO），募資 813 […]",
+          "published": "2026-11-29T06:30:57+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "OpenAI 反告蘋果，指控竊取商業機密、威脅製造商",
+          "url": "https://technews.tw/2026/11/29/openai-hits-back-at-apple-with-trade-secret-theft-countersuit/",
+          "summary": "OpenAI 對蘋果發動新一波法律行動，指控蘋果竊取其營業機密，並阻擋各家硬體製造商的接觸，意圖是以任何可用的 […]",
+          "published": "2026-11-29T03:34:03+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "教 AI 學會「讀空氣」值 1 億美元！ElevenLabs 收購 Kotoba，揭開日語語音模型的超高技術門檻",
+          "url": "https://finance.technews.tw/2026/11/29/elevenlabs-acquires-japanese-ai-voice-startup-kotoba/",
+          "summary": "美國語音 AI 新創 ElevenLabs 在美國時間 11 月 16 日宣布收購日本語音 AI 公司 Kot […]",
+          "published": "2026-11-29T03:00:59+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "研究：AI 訪談分析能抓大方向，卻易「併錯概念」忽略脈絡差異",
+          "url": "https://technews.tw/2026/11/29/ai-contextual-understanding-insufficient/",
+          "summary": "密蘇里大學研究人員以 32 份護理領域訪談測試主題建模工具 BERTopic，發現其雖能對應人類研究者找出的 […]",
+          "published": "2026-11-29T02:30:22+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "AI 造成即時數據焦慮，現代領導者的核心能力變成「知道該忽略什麼」",
+          "url": "https://finance.technews.tw/2026/11/29/too-much-ai-data-becomes-decision-making-trap/",
+          "summary": "人工智慧正將企業管理從「看月報」推向「看即時數據」，但速度加快並不等於決策變得更容易。最新觀點指出，AI 雖然 […]",
+          "published": "2026-11-29T01:30:26+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "2.2 萬款未審查大語言模型橫掃五大平台，跨平台轉載後風險警示常消失",
+          "url": "https://infosecu.technews.tw/2026/11/29/concerns-proliferation-uncensored-ai-models/",
+          "summary": "美國與新加坡的最新聯合研究示警，缺乏安全機制的「未審查大語言模型」正於熱門 AI 模型代管平台上快速擴散。更嚴 […]",
+          "published": "2026-11-29T00:30:01+00:00"
+        }
+      ]
+    },
+    "tools": {
+      "name": "AI 新工具",
+      "items": [
+        {
+          "category": "tools",
+          "source": "Hacker News Show HN",
+          "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+          "url": "https://trost.co/venndetta/",
+          "summary": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out: https://trost.co/venndetta/ Every puzzle comes from a published source (Pew, Gallup, CDC, TRAC, etc.) with the link shown after you answer. The overlaps have to come from real cross-tabs or counts. Scoring is 40 pts for structure (which circles overlap, sit inside each other, or stay apart), 20 for circle sizes and 40 for region sizes. There are 4 new puzzles launched every day, and a…",
+          "published": "2026-11-28T21:47:13+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "gary23w/f-ck_data_brokers",
+          "url": "https://github.com/gary23w/f-ck_data_brokers",
+          "summary": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+          "published": "2026-11-26T17:53:07+00:00",
+          "stars": 1899,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "chanke17/KuroCat",
+          "url": "https://github.com/chanke17/KuroCat",
+          "summary": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
+          "published": "2026-11-23T01:06:18+00:00",
+          "stars": 858,
+          "language": "C++"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+          "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+          "summary": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+          "published": "2026-11-24T02:39:01+00:00",
+          "stars": 293,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "ankurmans/caldrin-search-oss",
+          "url": "https://github.com/ankurmans/caldrin-search-oss",
+          "summary": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
+          "published": "2026-11-25T06:18:10+00:00",
+          "stars": 232,
+          "language": "TypeScript"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "titisseptian-SS/omniroute-explorer",
+          "url": "https://github.com/titisseptian-SS/omniroute-explorer",
+          "summary": "OmniRoute Explorer: Lightweight, Open-Access Routing Tool",
+          "published": "2026-11-26T22:49:29+00:00",
+          "stars": 212,
+          "language": "HTML"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "Ndarrr07/pro-llm-api-hub",
+          "url": "https://github.com/Ndarrr07/pro-llm-api-hub",
+          "summary": "Pro LLM API Hub: Structured Dataset of Large Language Model Interfaces",
+          "published": "2026-11-26T23:24:29+00:00",
+          "stars": 211,
+          "language": "HTML"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "thebodytheory01-commits/final-round-ai-desktop",
+          "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
+          "summary": "Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions",
+          "published": "2026-11-26T21:37:37+00:00",
+          "stars": 211,
+          "language": "HTML"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "Birubhai1964/interview-copilot",
+          "url": "https://github.com/Birubhai1964/interview-copilot",
+          "summary": "Interview Copilot: EdTech Platform Connecting Learning to Your Dream Career",
+          "published": "2026-11-26T21:57:38+00:00",
+          "stars": 211,
+          "language": "HTML"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "1lamech/ai-image-generator-prompts",
+          "url": "https://github.com/1lamech/ai-image-generator-prompts",
+          "summary": "AI Image Generator Prompts: Openly Available Prompt Corpus for Methodical Evaluation",
+          "published": "2026-11-26T19:50:07+00:00",
+          "stars": 211,
+          "language": "HTML"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "CodeGeek04/agent-desktop-fleet",
+          "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+          "summary": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
+          "published": "2026-11-27T12:19:13+00:00",
+          "stars": 209,
+          "language": "Go"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "SenpaiSpide664/ai-visual-prompt-cookbook",
+          "url": "https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook",
+          "summary": "AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation",
+          "published": "2026-11-26T19:49:58+00:00",
+          "stars": 208,
+          "language": "HTML"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "uxpilot-ai/frontend-design-skill",
+          "url": "https://github.com/uxpilot-ai/frontend-design-skill",
+          "summary": "Free frontend design skill for Claude Code, Codex and Cursor: designs your UI on a UX Pilot canvas, then builds it in your code",
+          "published": "2026-11-25T19:40:33+00:00",
+          "stars": 196,
+          "language": null
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "langchain-samples/Persistent-Agent",
+          "url": "https://github.com/langchain-samples/Persistent-Agent",
+          "summary": "Persistent Agent is a proactive, always-on, goal-oriented agent. Think Muse or Instinct, but for the enterprise. Comes with memory, browser use, hundreds of tools, and proactive playbooks it can run in the background to take work off your plate. Built on Managed Deep Agents (MDA).",
+          "published": "2026-11-24T17:52:40+00:00",
+          "stars": 187,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "7wdn/7paws",
+          "url": "https://github.com/7wdn/7paws",
+          "summary": "Windows 与 macOS 的 3D 桌面小猫桌宠：响应全局键鼠、敲键追光标、摸猫呼噜；支持照片取色或 AI（内置 MCP）定制专属猫咪，闲置后睡觉。",
+          "published": "2026-11-22T15:40:42+00:00",
+          "stars": 171,
+          "language": "Rust"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "mbzuai-oryx/LoopedWSP",
+          "url": "https://github.com/mbzuai-oryx/LoopedWSP",
+          "summary": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+          "published": "2026-11-23T06:25:04+00:00",
+          "stars": 136,
+          "language": "Python"
+        }
+      ]
+    },
+    "research": {
+      "name": "ML / DL / NLP 新技術",
+      "items": []
+    },
+    "lab": {
+      "name": "AI研究所",
+      "items": [
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "w8123/EnterpriseAgentFramework",
+          "url": "https://github.com/w8123/EnterpriseAgentFramework",
+          "summary": "ReachAI企业级智能体开发平台：快速、安全完成已有业务系统智能化改造，让 AI 在 OA、ERP、CRM 等原系统中查数据、填表单、办业务。ReachAI: Quickly and securely bring AI to existing enterprise systems, enabling AI to query data, fill out forms, and execute business tasks directly within OA, ERP, CRM, and other business applications.",
+          "published": "2026-04-02T03:24:58+00:00",
+          "stars": 1076,
+          "language": "Java",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "wangzan101/Mika",
+          "url": "https://github.com/wangzan101/Mika",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+          "published": "2026-10-29T14:34:07+00:00",
+          "stars": 10270,
+          "language": "Kotlin",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "Snailclimb/interview-guide",
+          "url": "https://github.com/Snailclimb/interview-guide",
+          "summary": "基于 Spring Boot 4.1、Java 25、Spring AI 2.0、React、PostgreSQL/pgvector、Redis 和 RustFS 构建的开源 AI 面试平台，支持简历智能分析、模拟面试、语音面试和知识库 RAG。",
+          "published": "2026-01-03T11:25:48+00:00",
+          "stars": 3552,
+          "language": "Java",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "strands-labs/strands-decider",
+          "url": "https://github.com/strands-labs/strands-decider",
+          "summary": "A small, fast decision model, or system one model, for agentic workflows. Pick between options or rate on a scale faster than an LLM, with a calibrated confidence on every decision.",
+          "published": "2026-09-29T16:36:38+00:00",
+          "stars": 1313,
+          "language": "Python",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "alibaba/zvec",
+          "url": "https://github.com/alibaba/zvec",
+          "summary": "A lightweight, lightning-fast, in-process vector database",
+          "published": "2025-12-05T07:45:38+00:00",
+          "stars": 16304,
+          "language": "C++",
+          "must_include": true
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "source": "AI研究所・AI 日報平台",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "AI研究所・GitHub 熱門開源",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "source": "TechCrunch AI",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "source": "The Verge AI",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "source": "VentureBeat AI",
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
+    },
+    {
+      "source": "iThome",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "source": "科技新報",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "source": "數位時代",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "INSIDE",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "source": "OpenAI 官方部落格",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Anthropic 官方新聞",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Google AI 官方部落格",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Product Hunt",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Hacker News Show HN",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "source": "Google DeepMind 部落格",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Hacker News 熱門 AI 討論",
+      "ok": false,
+      "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://hnrss.org/newest?points=150&q=LLM+OR+transformer+OR+diffusion+OR+%22reinforcement+learning%22"
+    },
+    {
+      "source": "Hugging Face Daily Papers",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "dair-ai AI Papers of the Week",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "source": "GitHub 新興專案",
+      "ok": true,
+      "count": 25
+    }
+  ]
+}

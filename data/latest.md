@@ -1,242 +1,226 @@
-# ☀️ AI 科技早報｜2026-11-29（週日）
+# ☀️ AI 科技早報｜2026-11-30（週一）
 
-**16 則精選**　·　閱讀約 11 分鐘
+**15 則精選**　·　閱讀約 10 分鐘
 
-> 💡 **今日焦點**　AI 成本與產能雙緊縮：OpenAI 改計費、台積電產能吃緊
+> ⚠️ **系統提醒**　「ML / DL / NLP 新技術」今天沒有抓到任何候選新聞。
+
+> 💡 **今日焦點**　黃仁勳赴國會作證，算力租賃與 IPO 重塑 AI 資本局
 
 ### 📋 今日導覽
 
-- 🏢 **公司動態**　① Google 找聯發科打造 TPU 客製 HBM5 基礎晶片　② OpenAI 12 月起合併 ChatGPT 與 Codex 額度　③ OpenAI 反訴蘋果「不當施壓供應商」　④ FCC 有條件放行 SpaceX 軌道 AI 資料中心　⑤ 台積電 3 奈米、CoWoS 吃緊 AI 產能爭奪白熱化
-- 🛠️ **新工具**　⑥ Stacktrace：替 AI 代理加上即時護欄　⑦ OpenCrawl 讓 coding agent 也能多人協作　⑧ Captae：本地媒體庫＋MCP 餵給 AI 助理　⑨ clipy：邊錄螢幕邊講，人與代理都看懂　⑩ garimpo：從 Google Maps 名單一路自動收款
-- 🔬 **新技術**　⑪ Hugging Face 惡意 GGUF 模型 2,400 人受害
-- 🧪 **AI研究所**　⑫ astrid：可攜、能力權限控管的 OS runtime　⑬ awesome-architecture：AI 時代的系統設計入門　⑭ agents-from-scratch：不用框架手刻 AI 代理　⑮ academic-humanizer：去掉論文 AI 味、保住學術語氣　⑯ AIHOT：自己找熱點、自己寫日報的網站框架
+- 🏢 **公司動態**　① 黃仁勳本週赴美國會作證，法務長也出席閉門會　② 傳 SpaceX 出租算力收入超越自家 Grok　③ Anthropic 啟動 IPO，與 OpenAI 對決延伸到資本市場　④ ElevenLabs 收購日本語音 AI 公司 Kotoba　⑤ 2.2 萬款未審查 LLM 橫掃五大平台，警示常消失
+- 🛠️ **新工具**　⑥ 開源腳本自動向資料仲介商寄退出請求　⑦ agent-desktop-fleet 在本機跑多台代理桌面　⑧ frontend-design-skill 讓 coding agent 先設計再寫 UI　⑨ Persistent-Agent 打造企業版常駐主動代理　⑩ caldrin-search-oss 自架 SEO 與 AI 可見度平台
+- 🧪 **AI研究所**　⑪ ReachAI 企業級代理平台，直接改造既有系統　⑫ Mika：Android 裝置端 AI 代理，代你操作 App　⑬ interview-guide 開源 AI 面試平台，支援語音面試　⑭ strands-decider 用小模型加速代理決策　⑮ 阿里巴巴開源 zvec，行程內向量資料庫
 
 ---
 
 ## 🏢 AI 科技公司新聞
 
-### ① Google 找聯發科打造 TPU 客製 HBM5 基礎晶片
+### ① 黃仁勳本週赴美國會作證，法務長也出席閉門會
 
-市場消息指出，Google 正推動為次世代 AI 加速器 TPU 開發客製化高頻寬記憶體（HBM5）基礎晶片，並與聯發科合作。韓國業界擔心，記憶體與 AI 晶片的主導權將因此被削弱。若消息成真，AI 加速器的記憶體供應鏈分工將出現變化。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **📌 事件** | 市場傳出 Google 正推動次世代 TPU 的客製化 HBM5 基礎晶片開發，合作對象為聯發科，消息近日曝光，雙方尚未正式確認。 |
-| **🧭 背景** | Google 長期自研 TPU 以降低對外部 GPU 的依賴，HBM 供應過去多掌握在韓國記憶體廠手中；隨著 AI 算力需求暴增，客製化記憶體基礎晶片成為新戰場。 |
-| **🌊 影響** | 若合作成形，台廠在 AI 加速器記憶體與基礎晶片環節的角色將提升，韓國廠商在 HBM 規格上的話語權可能被稀釋。 |
-| **🔭 後續觀察** | 後續觀察 Google 與聯發科是否正式證實、HBM5 的導入時程，以及三星、SK 海力士如何回應客製化需求。 |
-
-🔗 [閱讀原文](https://finance.technews.tw/2026/11/28/google-partners-with-mediatek-to-advance-new-tpu-custom-hbm5-base-die/)　·　`科技新報`
-
-### ② OpenAI 12 月起合併 ChatGPT 與 Codex 額度
-
-OpenAI 宣布 12 月起把 ChatGPT 的 Chat 與 Work（含 Codex）使用額度合併，改以 Token 計算，並推出整合兩者的新介面。部分用戶擔憂，在相同訂閱費用下實際可用額度可能變少。
+輝達執行長黃仁勳本週排定赴美國聯邦參眾兩院作證，輝達法務長 Tim Teter 也將在週三出席眾議院多個委員會的閉門會議接受質詢。在 AI 晶片出口管制與伺服器出貨爭議延燒下，輝達已成為華府高度關注的對象。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **📌 事件** | OpenAI 將針對付費方案合併 ChatGPT 與 Codex 的使用額度，自 12 月起改以 Token 計算，並同步推出整合 Chat 與 Work 的新介面。 |
-| **🧭 背景** | OpenAI 近期把 Codex 等代理式工作功能併入 ChatGPT 付費方案，原本分開計算的額度在整併後需要統一的計價方式。 |
-| **🌊 影響** | 同一訂閱費用下，重度使用代理與長輸出的用戶實際可用量可能縮水，企業客戶也可能重新評估方案成本。 |
-| **🔭 後續觀察** | 觀察 12 月正式上線後的實際 Token 換算比例、是否引發退訂，以及 Anthropic、Google 是否跟進調整計價方式。 |
+| **📌 事件** | 黃仁勳本週排定赴美國參眾兩院作證，輝達法務長 Tim Teter 週三另出席眾院多個委員會的閉門會議接受質詢。 |
+| **🧭 背景** | 輝達先進 AI 晶片長年是美國出口管制的核心議題，近期東南亞伺服器出貨爭議更讓公司與華府關係緊繃。 |
+| **🌊 影響** | 聽證結果可能牽動美國後續晶片出口政策走向，也直接影響輝達在中國與東南亞市場的布局與客戶信心。 |
+| **🔭 後續觀察** | 觀察會後是否出現新的出口限制草案，以及輝達如何回應國會對算力流向與最終使用者的質疑。 |
 
-🔗 [閱讀原文](https://www.inside.com.tw/article/43037-openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work)　·　`INSIDE`
+🔗 [閱讀原文](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week)　·　`The Verge AI`
 
-### ③ OpenAI 反訴蘋果「不當施壓供應商」
+### ② 傳 SpaceX 出租算力收入超越自家 Grok
 
-在蘋果今夏對 OpenAI 提起訴訟之後，OpenAI 提出反訴，指控蘋果「不當施壓供應商」。雙方從合作關係走向法律戰，也讓供應鏈在兩大客戶之間的選邊壓力浮上檯面。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **📌 事件** | OpenAI 對蘋果提出反訴，指控蘋果「不當施壓供應商」；這是蘋果今夏起訴 OpenAI 之後，OpenAI 的正面回擊。 |
-| **🧭 背景** | 蘋果今夏率先對 OpenAI 提訴，雙方進入法律程序；本次反訴把爭點延伸到蘋果對供應商的影響力。 |
-| **🌊 影響** | 訴訟可能影響兩者在裝置端 AI 的合作節奏，供應商在兩大客戶之間的表態壓力也會增加。 |
-| **🔭 後續觀察** | 觀察法院是否受理、蘋果的回應內容，以及後續是否波及 iPhone 上第三方 AI 服務的上架條件。 |
-
-🔗 [閱讀原文](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)　·　`TechCrunch AI`
-
-### ④ FCC 有條件放行 SpaceX 軌道 AI 資料中心
-
-美國 FCC 有條件核准 SpaceX 部署軌道資料中心，以滿足 AI 運算需求，授權上限達 100 萬顆 Starmind 衛星。核准附帶部署時程、頻率使用與衛星退役處置等要求，技術與商業可行性仍待驗證。
+報導指出，SpaceX 出租算力給 Anthropic 與 Google 的收入，已超過自家 Grok 等 AI 產品。其中 Anthropic 每月支付約 31 億美元，合約最長到 2029 年，雙方都設有 90 天提前終止條款。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **📌 事件** | 美國 FCC 有條件批准 SpaceX 的太空 AI 資料中心計畫，最多可部署 100 萬顆 Starmind 衛星。 |
-| **🧭 背景** | AI 算力需求推升地面資料中心的電力與土地壓力，SpaceX 想把算力搬到軌道，因此向 FCC 申請頻率與部署許可。 |
-| **🌊 影響** | 若成形，將開啟「太空算力」這條新賽道，但也會加劇軌道擁擠與天文觀測的爭議。 |
-| **🔭 後續觀察** | 觀察 SpaceX 首波實際部署數量、單位算力成本，以及其它業者與監管機構是否跟進設下類似門檻。 |
+| **📌 事件** | 報導稱 SpaceX 將算力出租給 Anthropic 與 Google，Anthropic 每月支付約 31 億美元，合約最長至 2029 年，雙方均有 90 天提前終止條款。 |
+| **🧭 背景** | AI 模型訓練與推論需求暴增，算力成為稀缺資源，擁有資料中心與硬體的業者開始把閒置算力對外變現。 |
+| **🌊 影響** | 對 Anthropic 而言是長期算力保障；對產業而言，算力租賃可能成為比自研模型更穩定、更快回收的營收來源。 |
+| **🔭 後續觀察** | 觀察這紙長約是否真的執行到 2029 年，以及其他資料中心與雲端業者是否跟進簽署類似長約。 |
 
-🔗 [閱讀原文](https://www.inside.com.tw/article/43036-fcc-approves-spacex-plan-to-put-ai-data-centers-in-space)　·　`INSIDE`
+🔗 [閱讀原文](https://www.inside.com.tw/article/43031-spacex-compute-rental-revenue-tops-grok-anthropic-3-1-billion-monthly-google)　·　`INSIDE`
 
-### ⑤ 台積電 3 奈米、CoWoS 吃緊 AI 產能爭奪白熱化
+### ③ Anthropic 啟動 IPO，與 OpenAI 對決延伸到資本市場
 
-隨著生成式 AI、雲端運算與資料中心需求快速成長，台積電 3 奈米先進製程與 CoWoS 先進封裝同時傳出產能吃緊，全球半導體業進入新一輪產能爭奪戰。AI 晶片從製造到封裝，任何一段卡住都會拖慢出貨。
+Anthropic 於 11 月 20 日首次公開發行股票，募資金額原文未完整揭露。這家由 OpenAI 出走的阿莫迪兄妹創立的公司，估值已達 1.5 兆美元規模，與 OpenAI 的競爭正式搬上公開市場。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **📌 事件** | 在生成式 AI 與資料中心需求帶動下，台積電 3 奈米製程與 CoWoS 先進封裝雙雙傳出產能吃緊，AI 產能爭奪戰升溫。 |
-| **🧭 背景** | AI 晶片不只需要先進製程，還得靠 CoWoS 封裝把 GPU 與 HBM 整合在一起，兩段產能任一不足都會限制出貨速度。 |
-| **🌊 影響** | 雲端業者與晶片設計公司必須提前搶產能，二線客戶可能被排到後面，交期與成本壓力層層往上疊。 |
-| **🔭 後續觀察** | 觀察台積電 CoWoS 擴產進度、3 奈米客戶分配，以及需求是否加速外溢到三星或英特爾。 |
+| **📌 事件** | Anthropic 於 11 月 20 日首次公開發行股票，具體募資金額原文未完整揭露。 |
+| **🧭 背景** | Anthropic 由 OpenAI 出走的阿莫迪兄妹創立，靠 Claude 系列模型快速成長，估值一路攀升到 1.5 兆美元級別。 |
+| **🌊 影響** | 上市讓 Anthropic 取得公開市場資金彈性，也讓 AI 實驗室的高估值首次接受公開投資人與財報揭露的檢驗。 |
+| **🔭 後續觀察** | 觀察掛牌後股價表現，以及後續財報揭露的算力成本與毛利率結構是否撐得起估值。 |
 
-🔗 [閱讀原文](https://finance.technews.tw/2026/11/28/the-battle-for-ai-production-capacity-intensifies/)　·　`科技新報`
+🔗 [閱讀原文](https://technews.tw/2026/11/29/anthropic-and-openai-face-off/)　·　`科技新報`
+
+### ④ ElevenLabs 收購日本語音 AI 公司 Kotoba
+
+美國語音 AI 新創 ElevenLabs 於 11 月 16 日宣布收購日本語音 AI 公司 Kotoba。日語在語調、音韻與敬語層次上的處理難度高，這樁收購被視為切入日本市場的關鍵一步。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **📌 事件** | ElevenLabs 於美國時間 11 月 16 日宣布收購日本語音 AI 公司 Kotoba。 |
+| **🧭 背景** | ElevenLabs 以多語語音合成起家，而日語語音模型的技術門檻高，自建曠日廢時，併購是較快的路徑。 |
+| **🌊 影響** | 日語語音合成與配音市場競爭升溫，對日本本地語音業者形成壓力，也讓企業客戶多一個跨語言供應商選項。 |
+| **🔭 後續觀察** | 觀察 Kotoba 的技術是否整合進 ElevenLabs 既有產品線，以及在日本企業與內容產業的實際落地情況。 |
+
+🔗 [閱讀原文](https://finance.technews.tw/2026/11/29/elevenlabs-acquires-japanese-ai-voice-startup-kotoba/)　·　`科技新報`
+
+### ⑤ 2.2 萬款未審查 LLM 橫掃五大平台，警示常消失
+
+美國與新加坡的最新聯合研究示警，缺乏安全機制的「未審查大語言模型」正於熱門 AI 模型代管平台快速擴散，規模達 2.2 萬款。更嚴重的是，模型跨平台轉載後，原有的風險警示經常消失。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **📌 事件** | 美國與新加坡聯合研究發現，約 2.2 萬款未審查大語言模型散布於五大熱門模型代管平台，且跨平台轉載後風險警示常消失。 |
+| **🧭 背景** | 開源模型上架門檻低，各平台對模型卡、授權與風險標示的規範不一致，讓移除安全機制的模型容易流通。 |
+| **🌊 影響** | 使用者可能在不知情下取得高風險模型，平台治理與監管壓力升高，也可能促使平台統一揭露規則。 |
+| **🔭 後續觀察** | 觀察主要模型托管平台是否強化模型卡與風險標示，以及監管機構是否要求跨平台一致的揭露標準。 |
+
+🔗 [閱讀原文](https://infosecu.technews.tw/2026/11/29/concerns-proliferation-uncensored-ai-models/)　·　`科技新報`
 
 ---
 
 ## 🛠️ AI 新工具
 
-### ⑥ Stacktrace：替 AI 代理加上即時護欄
+### ⑥ 開源腳本自動向資料仲介商寄退出請求
 
-Stacktrace 在 Product Hunt 上主打「AI 代理的即時轉向與護欄」，針對代理執行任務時容易偏離目標的問題，提供過程中的監控與修正機制。對想把代理放進正式流程的團隊來說，這類護欄是能否上線的關鍵。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **🎯 問題** | AI 代理執行任務時容易偏離目標或做出高風險動作，缺乏即時介入的機制。 |
-| **⚙️ 方法** | 以即時轉向（steering）與護欄（guardrails）在代理執行過程中監控並修正行為。 |
-| **🚀 用法** | 從 Product Hunt 頁面了解產品並申請試用，再接到自家的代理工作流程中。 |
-| **✨ 優勢** | 可在代理出錯前先踩煞車，降低自動化流程的風險與人工回查成本。 |
-
-🔗 [閱讀原文](https://www.producthunt.com/products/stacktrace)　·　`Product Hunt`
-
-### ⑦ OpenCrawl 讓 coding agent 也能多人協作
-
-OpenCrawl 在 Product Hunt 上以「給 coding agent 的多人模式」為訴求，解決多個代理同時開發時各做各的、缺乏共享上下文的問題。對平行處理多檔案、多任務的開發流程特別有感。
+GitHub 專案 f-ck_data_brokers 以一支免費開源 Python 腳本，代替使用者向資料仲介商寄送退出與刪除請求，解決逐一填表曠日廢時的問題。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🎯 問題** | 多個 coding agent 同時作業時缺乏共享上下文與協作機制，容易重工或互相衝突。 |
-| **⚙️ 方法** | 主打「coding agent 的多人模式」，讓多個代理在同一專案上協作。 |
-| **🚀 用法** | 從 Product Hunt 連結了解並申請使用，把現有的 coding agent 接上這層協作機制。 |
-| **✨ 優勢** | 把單打獨鬥的代理變成團隊，適合平行處理多檔案、多任務的開發場景。 |
+| **🎯 問題** | 資料仲介商大量蒐集個資，退出與刪除程序分散在各家網站，一般人難以逐一處理。 |
+| **⚙️ 方法** | 以 Python 腳本自動向多家資料仲介商送出 opt-out 與刪除請求，取代手動填表流程。 |
+| **🚀 用法** | 從 GitHub 取得腳本，填入個人資訊後在本機執行即可。 |
+| **✨ 優勢** | 大幅降低退出個資蒐集的時間成本，減少個資被轉賣與再行銷的風險。 |
 
-🔗 [閱讀原文](https://www.producthunt.com/products/opencrawl)　·　`Product Hunt`
+🔗 [閱讀原文](https://github.com/gary23w/f-ck_data_brokers)　·　`GitHub 新興專案`
 
-### ⑧ Captae：本地媒體庫＋MCP 餵給 AI 助理
+### ⑦ agent-desktop-fleet 在本機跑多台代理桌面
 
-Captae 是支援 macOS、Windows 與 Linux 的本地媒體下載器與媒體庫，另附瀏覽器擴充與 MCP 伺服器，讓 AI 助理能直接取用這些素材。對需要大量整理影音素材的創作者與開發者來說，省下不少手動搬檔的功夫。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **🎯 問題** | 影音素材散落在各平台，下載、整理與讓 AI 助理取用都得另外串接。 |
-| **⚙️ 方法** | 提供跨平台的本地媒體下載器與媒體庫，並附瀏覽器擴充與 MCP 伺服器供 AI 助理存取。 |
-| **🚀 用法** | 安裝桌面版與瀏覽器擴充，再把 MCP 伺服器接到支援的 AI 助理。 |
-| **✨ 優勢** | 素材留在本地、由 AI 助理直接取用，省去手動搬檔與上傳雲端的步驟。 |
-
-🔗 [閱讀原文](https://github.com/sol1560/Captae)　·　`GitHub 新興專案`
-
-### ⑨ clipy：邊錄螢幕邊講，人與代理都看懂
-
-clipy 主打「AI 原生的螢幕錄影」：錄製螢幕的同時把口述內容一併收進去，讓分享對象與 AI 代理都能理解影片重點。這解決了錄影完還要另外補說明的老問題。
+agent-desktop-fleet 讓使用者在自己的電腦上，以 microVM 啟動多個輕量、沙箱化的 Linux 桌面，專門給 AI 代理操作，並附上 MCP 工具與即時主控台。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🎯 問題** | 螢幕錄影完還要另外寫說明，分享給同事與 AI 代理時常缺少上下文。 |
-| **⚙️ 方法** | 錄影同時收音，把口述內容轉成可讀的說明，讓人和 AI 代理都能掌握影片重點。 |
-| **🚀 用法** | 安裝 clipy 桌面版，錄製螢幕並同步講解，再把連結分享給人或代理。 |
-| **✨ 優勢** | 一段錄影同時服務人類觀眾與 AI 代理，減少重複說明的時間。 |
+| **🎯 問題** | AI 代理需要可隔離的桌面環境執行任務，但雲端沙箱成本高、資料也得出門。 |
+| **⚙️ 方法** | 以 microVM 在本機啟動多個輕量 Linux 桌面，搭配 MCP 工具與即時 console 統一管理。 |
+| **🚀 用法** | 從 GitHub 取得專案，在本機啟動後透過即時主控台開關與監看各台代理桌面。 |
+| **✨ 優勢** | 本地執行、彼此隔離，適合平行測試代理任務，也避免把敏感操作送上雲端。 |
 
-🔗 [閱讀原文](https://github.com/clipy-recorder/clipy)　·　`GitHub 新興專案`
+🔗 [閱讀原文](https://github.com/CodeGeek04/agent-desktop-fleet)　·　`GitHub 新興專案`
 
-### ⑩ garimpo：從 Google Maps 名單一路自動收款
+### ⑧ frontend-design-skill 讓 coding agent 先設計再寫 UI
 
-garimpo 把小型商家開發流程整條自動化：從 Google Maps 找出商家、為每家生成預覽網站、用 WhatsApp 聯繫，再透過 Pix、Mercado Pago 或 Stripe 收款，付款後自動成交。可跑在自己的電腦、VPS 或 Vercel，並提供 API 給代理使用。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **🎯 問題** | 小型商家開發流程繁瑣，找名單、做網站、聯繫、收款全靠人工。 |
-| **⚙️ 方法** | 從 Google Maps 抓出名單，自動生成預覽網站，用 WhatsApp 聯繫並以 Pix、Mercado Pago 或 Stripe 收款，付款後自動成交。 |
-| **🚀 用法** | 部署在自己的電腦、VPS 或 Vercel，並可透過 API 接給 Claude Code、Codex、n8n 等代理。 |
-| **✨ 優勢** | 把獲客到收款整條流程自動化，適合個人或小團隊以低成本做業務開發。 |
-
-🔗 [閱讀原文](https://github.com/matheusmongarde/garimpo)　·　`GitHub 新興專案`
-
----
-
-## 🔬 ML / DL / NLP 新技術
-
-### ⑪ Hugging Face 惡意 GGUF 模型 2,400 人受害
-
-報導指出，Hugging Face 上出現夾帶惡意內容的 GGUF 模型檔，累計約 2,400 名受害者。對習慣直接下載社群模型的開發者而言，這是模型供應鏈安全的一記警鐘。
+frontend-design-skill 是免費的前端設計技能包，支援 Claude Code、Codex 與 Cursor。它讓代理先在 UX Pilot 畫布上完成介面設計，再把設計落地成程式碼。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🧩 問題** | 社群模型平台上的檔案缺乏嚴格審查，開發者下載 GGUF 模型後可能在本地執行到惡意內容。 |
-| **💡 核心方法** | 攻擊者把惡意內容包進看似正常的 GGUF 模型檔，透過平台散布；具體攻擊鏈與載入方式原文未詳述。 |
-| **📊 成果** | 報導稱累計約 2,400 名受害者；其它量化比較原文未提供具體數據。 |
-| **🛠️ 實務意義** | 下載社群模型前應檢查來源與檔案雜湊，並在隔離環境載入；平台端也需要更嚴格的掃描機制。 |
+| **🎯 問題** | coding agent 直接寫出的 UI 常缺乏設計感，使用者得反覆來回修改。 |
+| **⚙️ 方法** | 提供可掛載到 Claude Code、Codex、Cursor 的設計技能，先在 UX Pilot 畫布產出設計，再據此生成前端程式。 |
+| **🚀 用法** | 從 GitHub 取得技能包，安裝到對應的 coding agent 後在對話中呼叫。 |
+| **✨ 優勢** | 讓代理產出的介面更接近設計稿，減少了來回修改與重工的次數。 |
 
-🔗 [閱讀原文](https://malspark.com/blog/malicious-gguf-models-hugging-face/)　·　`Hacker News 熱門 AI 討論`
+🔗 [閱讀原文](https://github.com/uxpilot-ai/frontend-design-skill)　·　`GitHub 新興專案`
+
+### ⑨ Persistent-Agent 打造企業版常駐主動代理
+
+langchain-samples 釋出 Persistent-Agent，定位為主動、常駐、目標導向的代理，被形容為「企業版的 Muse 或 Instinct」。它具備記憶、瀏覽器操作、數百種工具，以及可在背景執行的主動 playbook。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | 企業需要的是能長期盯住目標、主動推進工作的代理，而非一次性的問答。 |
+| **⚙️ 方法** | 建構在 Managed Deep Agents（MDA）之上，整合記憶、瀏覽器使用、數百種工具與背景 playbook。 |
+| **🚀 用法** | 從 langchain-samples 取得範例，設定目標與可用工具後讓代理常駐執行。 |
+| **✨ 優勢** | 可把重複性工作從人手上接走，在背景持續推進，減少人工盯進度。 |
+
+🔗 [閱讀原文](https://github.com/langchain-samples/Persistent-Agent)　·　`GitHub 新興專案`
+
+### ⑩ caldrin-search-oss 自架 SEO 與 AI 可見度平台
+
+caldrin-search-oss 是一套開源的 SEO 與 AI 可見度平台，內建 MCP server，可自架在 Cloudflare 上並使用自己的模型供應商金鑰。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | 網站不只要顧傳統搜尋排名，還得掌握自己在 AI 搜尋與助理回答中的曝光情況。 |
+| **⚙️ 方法** | 提供開源 SEO 與 AI 可見度分析平台，附 MCP server，讓代理可直接查詢數據。 |
+| **🚀 用法** | 部署到自己的 Cloudflare 環境，填入自有供應商 API key 即可開始使用。 |
+| **✨ 優勢** | 資料自持、成本可控，並能讓 AI 代理直接接上分析結果做後續處理。 |
+
+🔗 [閱讀原文](https://github.com/ankurmans/caldrin-search-oss)　·　`GitHub 新興專案`
 
 ---
 
 ## 🧪 AI研究所
 
-### ⑫ astrid：可攜、能力權限控管的 OS runtime
+### ⑪ ReachAI 企業級代理平台，直接改造既有系統
 
-astrid 是一個可攜、具備能力安全（capability-secure）的作業系統，目標是讓組合式軟體在受控權限下運行。GitHub 上已累積超過一萬顆星，反映開發者對「元件可組合、權限卻不失控」的需求。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **🎯 問題** | 組合式軟體缺乏可攜且具備能力權限控管的執行環境，安全邊界模糊。 |
-| **⚙️ 方法** | 打造可攜式、以能力（capability）為基礎的作業系統 runtime，讓各元件在受控權限下組合運行。 |
-| **🚀 用法** | 從 GitHub 取得 astrid-runtime/astrid 原始碼，依文件建置並在自家環境試跑。 |
-| **✨ 優勢** | 把權限最小化落實在 OS 層，降低元件互相牽連帶來的安全風險。 |
-
-🔗 [閱讀原文](https://github.com/astrid-runtime/astrid)　·　`AI研究所・GitHub 熱門開源`
-
-### ⑬ awesome-architecture：AI 時代的系統設計入門
-
-awesome-architecture 把自己定位為「AI 時代的系統設計入門」，整理 40 篇中英雙語教學、31 張真實系統架構圖（含 Claude Code、Codex、RAG、Agents）與 6 個端到端案例。對想看懂主流 AI 系統怎麼搭的人來說，是一份可直接對照的教材。
+GitHub 專案 EnterpriseAgentFramework 推出 ReachAI 企業級智能體開發平台，主打快速、安全地完成既有業務系統的智能化改造，讓 AI 直接在 OA、ERP、CRM 等原系統中查資料、填表單與執行業務。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🎯 問題** | AI 時代的系統設計資料零散，開發者難以一次看懂 Claude Code、Codex、RAG、Agent 等真實架構。 |
-| **⚙️ 方法** | 整理 40 篇中英雙語教學、31 張真實系統架構圖與 6 個端到端案例。 |
-| **🚀 用法** | 直接到 GitHub 閱讀，依需求挑選對應章節與架構圖。 |
-| **✨ 優勢** | 用真實系統對照學習，比抽象教材更快掌握 AI 應用的設計取捨。 |
+| **🎯 問題** | 企業的 OA、ERP、CRM 等核心系統難以直接接入 AI，重寫成本又太高。 |
+| **⚙️ 方法** | 提供企業級代理開發平台，讓 AI 在原系統中查詢資料、填寫表單並執行業務流程。 |
+| **🚀 用法** | 從 GitHub 取得專案，依文件將平台接入既有業務系統。 |
+| **✨ 優勢** | 不必打掉重練就能做智能化改造，對既有流程的衝擊較小。 |
 
-🔗 [閱讀原文](https://github.com/study8677/awesome-architecture)　·　`AI研究所・GitHub 熱門開源`
+🔗 [閱讀原文](https://github.com/w8123/EnterpriseAgentFramework)　·　`AI研究所・GitHub 熱門開源`
 
-### ⑭ agents-from-scratch：不用框架手刻 AI 代理
+### ⑫ Mika：Android 裝置端 AI 代理，代你操作 App
 
-agents-from-scratch 主張用本地 LLM、從第一原理手刻 AI 代理，不用框架、不用雲端 API，也不隱藏推理過程。對想弄懂代理內部到底怎麼運作、而不是只會串框架的人特別有用。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **🎯 問題** | 多數人靠框架與雲端 API 拼代理，卻不清楚代理內部實際怎麼運作。 |
-| **⚙️ 方法** | 用本地 LLM 從第一原理手刻代理，不用框架、不用雲端 API，也不藏推理過程。 |
-| **🚀 用法** | clone 專案後依教學在自己的機器上跑本地模型，逐步跟著實作。 |
-| **✨ 優勢** | 拆開黑箱後，除錯與客製化都更容易，也適合教學與面試準備。 |
-
-🔗 [閱讀原文](https://github.com/pguso/agents-from-scratch)　·　`AI研究所・GitHub 熱門開源`
-
-### ⑮ academic-humanizer：去掉論文 AI 味、保住學術語氣
-
-academic-humanizer 針對論文與 NSF／NIH 計畫書，移除 AI 寫作的特徵，同時保留學術語氣並把主張綁回證據。它以 Claude Code、Codex、MorphMind 的技能形式提供，GitHub 星數已近 6,600。
+Mika 是一款在 Android 裝置端執行的 AI 代理，能實際操作 App 與網頁，替使用者完成任務，GitHub 星數已破萬。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🎯 問題** | AI 代寫痕跡明顯的論文與計畫書容易被審查盯上，但直接改寫又怕破壞學術語氣與證據連結。 |
-| **⚙️ 方法** | 以 Claude Code、Codex、MorphMind 的技能形式，移除 AI 寫作特徵，同時保留學術語氣並把主張綁回證據。 |
-| **🚀 用法** | 在支援的代理工具中載入這個 skill，對論文或 NSF／NIH 計畫書執行改寫。 |
-| **✨ 優勢** | 在維持論述嚴謹度的前提下降低 AI 味，省下反覆人工潤稿的時間。 |
+| **🎯 問題** | 手機上許多流程仍需人手一步步點擊，跨 App 的重複操作尤其耗時。 |
+| **⚙️ 方法** | 在 Android 裝置端執行代理，直接操作 App 介面與網頁完成指定任務。 |
+| **🚀 用法** | 從 GitHub 取得專案並安裝到 Android 裝置上使用。 |
+| **✨ 優勢** | 在裝置端執行，任務自動化不必把操作過程全送上雲端。 |
 
-🔗 [閱讀原文](https://github.com/AIScientists-Dev/academic-humanizer)　·　`AI研究所・GitHub 熱門開源`
+🔗 [閱讀原文](https://github.com/wangzan101/Mika)　·　`AI研究所・GitHub 熱門開源`
 
-### ⑯ AIHOT：自己找熱點、自己寫日報的網站框架
+### ⑬ interview-guide 開源 AI 面試平台，支援語音面試
 
-AIHOT 是一套「自己找熱點、自己寫日報」的網站框架，只要把信源與精選標準換成自己的，就能變成垂直領域的熱點站。GitHub 星數已破萬，顯示不少人想自建每日更新的情報入口。
+interview-guide 是一套以 Spring Boot 4.1、Java 25、Spring AI 2.0、React、PostgreSQL/pgvector、Redis 與 RustFS 打造的开源 AI 面試平台，支援履歷智能分析、模擬面試、語音面試與知識庫 RAG。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🎯 問題** | 想做產業熱點站或日報，得自己搞定抓取、篩選與每日產出，門檻很高。 |
-| **⚙️ 方法** | 提供一套會自己找熱點、自己寫日報的網站框架，只要替換信源與精選標準即可。 |
-| **🚀 用法** | 從 GitHub 取得專案，換上自己產業的信源與挑選規則後部署。 |
-| **✨ 優勢** | 快速把垂直領域的資訊聚合做成每日更新的內容站。 |
+| **🎯 問題** | 面試準備與履歷分析工具分散，企業與求職者都缺乏可自架的整合方案。 |
+| **⚙️ 方法** | 以 Spring AI 2.0 結合 pgvector 向量檢索與 Redis，建構履歷分析、模擬面試、語音面試與知識庫 RAG 流程。 |
+| **🚀 用法** | 從 GitHub 取得專案，依技術堆疊自行部署後即可使用。 |
+| **✨ 優勢** | 可自架、可客製，資料留在自家環境，適合招募與培訓場景。 |
 
-🔗 [閱讀原文](https://github.com/KKKKhazix/AIHOT)　·　`AI研究所・GitHub 熱門開源`
+🔗 [閱讀原文](https://github.com/Snailclimb/interview-guide)　·　`AI研究所・GitHub 熱門開源`
+
+### ⑭ strands-decider 用小模型加速代理決策
+
+strands-labs 釋出 strands-decider，一個針對代理工作流設計的小型快速決策模型。它能在選項間做選擇或給出評分，速度比 LLM 快，且每個決策都附上校準後的信心值。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | 代理工作流中每個小決策都呼叫 LLM，速度慢、成本也高。 |
+| **⚙️ 方法** | 訓練小型決策模型專門處理選項選擇與評分，並輸出校準過的信心值。 |
+| **🚀 用法** | 從 GitHub 取得模型，接入代理流程中取代部分 LLM 呼叫。 |
+| **✨ 優勢** | 決策更快、成本更低，信心值還可當作後續流程的閘門條件。 |
+
+🔗 [閱讀原文](https://github.com/strands-labs/strands-decider)　·　`AI研究所・GitHub 熱門開源`
+
+### ⑮ 阿里巴巴開源 zvec，行程內向量資料庫
+
+阿里巴巴開源 zvec，一套輕量、主打極速的行程內（in-process）向量資料庫，GitHub 星數已超過 1.6 萬。它省去獨立部署向量資料庫服務的麻煩。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | 向量資料庫通常得獨立部署成服務，增加維運負擔與查詢延遲。 |
+| **⚙️ 方法** | 以行程內（in-process）方式嵌入應用，主打輕量與高速向量檢索。 |
+| **🚀 用法** | 從 GitHub 取得專案，以函式庫形式嵌入既有應用程式中。 |
+| **✨ 優勢** | 免架服務、延遲低，適合本地端與邊緣運算等資源受限場景。 |
+
+🔗 [閱讀原文](https://github.com/alibaba/zvec)　·　`AI研究所・GitHub 熱門開源`
 
 ---
 
-*⚠️ 今日抓取失敗的來源：VentureBeat AI*
+*⚠️ 今日抓取失敗的來源：VentureBeat AI、Hacker News 熱門 AI 討論*
 
-*🤖 由 openrouter:particle-ai/particle-1:free 整理　·　產生於 2026-11-29 06:53（台灣時間）*
+*🤖 由 openrouter:particle-ai/particle-1:free 整理　·　產生於 2026-11-30 06:54（台灣時間）*
