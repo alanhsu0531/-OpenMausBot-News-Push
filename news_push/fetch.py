@@ -119,7 +119,7 @@ def fetch_rss(src: dict, since: datetime) -> list[dict]:
     for e in feed.entries:
         t = e.get("published_parsed") or e.get("updated_parsed")
         published = datetime(*t[:6], tzinfo=timezone.utc) if t else None
-        if published and published < since:
+        if published and published < since and not src.get("ignore_since"):
             continue
         title, link = e.get("title", ""), e.get("link", "")
         summary = e.get("summary", "") or e.get("description", "")
@@ -128,6 +128,8 @@ def fetch_rss(src: dict, since: datetime) -> list[dict]:
         if src.get("keyword_filter") and not has_ai_keyword(title, summary):
             continue
         items.append(make_item(src["category"], src["name"], title, link, summary, published))
+    if src.get("max_items"):
+        items = items[: src["max_items"]]
     return items
 
 

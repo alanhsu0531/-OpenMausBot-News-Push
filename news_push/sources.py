@@ -58,6 +58,12 @@ RSS_SOURCES = [
      "url": "https://deepmind.google/blog/rss.xml"},
     {"name": "Hacker News 熱門 AI 討論", "category": RESEARCH,
      "url": "https://hnrss.org/newest?points=150&q=LLM+OR+transformer+OR+diffusion+OR+%22reinforcement+learning%22"},
+    # arXiv 官方 API：每類取最新投稿。週末 arXiv 不公告新論文，所以不套用時間窗，
+    # 靠 seen_urls 避免重複；各來源輪流取，不會蓋過其他來源。
+    {"name": "arXiv 自然語言處理 (cs.CL)", "category": RESEARCH, "ignore_since": True,
+     "url": "https://export.arxiv.org/api/query?search_query=cat:cs.CL&sortBy=submittedDate&sortOrder=descending&max_results=40"},
+    {"name": "arXiv 機器學習 (cs.LG)", "category": RESEARCH, "ignore_since": True,
+     "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG&sortBy=submittedDate&sortOrder=descending&max_results=40"},
 ]
 
 # Hugging Face 每日精選論文
