@@ -1,0 +1,717 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-01T22:53:06.762309+00:00",
+  "lookback_hours": 26,
+  "categories": {
+    "company": {
+      "name": "AI 科技公司新聞",
+      "items": [
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+          "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+          "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+          "published": "2026-12-01T21:31:12+00:00"
+        },
+        {
+          "category": "company",
+          "source": "The Verge AI",
+          "title": "Google will allow you to opt out of AI training without losing your search history",
+          "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+          "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI […]",
+          "published": "2026-12-01T22:15:33+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "Anthropic揭露後量子密碼學潛在弱點，專家籲加速標準多元化",
+          "url": "https://www.ithome.com.tw/news/180936",
+          "summary": "Anthropic周一（11/30）公布4篇利用尚未發布的Claude模型所取得的格基密碼學（Lattice Cryptography）研究成果，其中一篇揭露了兩項主流後量子密碼學標準ML-KEM及ML-DSA的潛在理論弱點，雖然尚未對現行密碼系統構成實際威脅，但已促使密碼學專家呼籲加速標準多元化。",
+          "published": "2026-12-01T08:12:22+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "傳黃仁勳擬撤換財務長、限期清空辦公室？經外媒查核：真實性存疑",
+          "url": "https://finance.technews.tw/2026/12/01/jensen-huang-colette-kress/",
+          "summary": "根據外媒報導，輝達執行長黃仁勳已著手解除財務長 Colette Kress 的職務，甚至要求她在下週三前搬離辦 […]",
+          "published": "2026-12-01T12:54:07+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "Sam Altman 現身！AWS 與 OpenAI 擴大合作，引進 GPT-6 Cyber、提供 2,500 萬美元雲端額度",
+          "url": "https://www.inside.com.tw/article/43060-aws-reinvent26-openai",
+          "summary": "OpenAI 模型在 Bedrock 成長速度居冠，雙方也進一步擴大合作。",
+          "published": "2026-12-01T16:31:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "OpenAI 官方部落格",
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+          "published": "2026-12-01T16:30:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+          "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+          "published": "2026-12-01T21:21:29+00:00"
+        },
+        {
+          "category": "company",
+          "source": "The Verge AI",
+          "title": "Anthropic seemed poised to end privacy — then its research dropped",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+          "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]",
+          "published": "2026-12-01T21:07:43+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "IBM開源三款Granite文件處理模型，免OCR直接讀取頁面支援視覺檢索",
+          "url": "https://www.ithome.com.tw/news/180931",
+          "summary": "IBM推出三組採Apache 2.0授權的Granite開放模型，分別負責文件結構化轉換、圖表與表格資料擷取，以及視覺文件檢索。新模型可直接處理文件頁面影像，減少企業建置檢索增強生成（RAG）應用時，串接光學字元辨識（OCR）、版面分析及文字切塊等獨立前處理模型的需求。",
+          "published": "2026-12-01T06:12:07+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "Nvidia AI 工廠邁入模組化時代，鴻海將率先於美國投產 DSX POD",
+          "url": "https://finance.technews.tw/2026/12/01/nvidia-ai-factory-foxconn-dsx-pod/",
+          "summary": "隨著全球 AI 算力需求持續攀升，AI 資料中心的建置效率也成為產業發展的重要課題。Nvidia 在美國華盛頓 […]",
+          "published": "2026-12-01T10:47:57+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "AWS 揭前沿工程 10 大工作習慣，全面更新 Agentic Coding 工具鏈",
+          "url": "https://www.inside.com.tw/article/43059-aws-reinvent-2026-developer-keynote",
+          "summary": "「這段轉型過程中，最困難的其實是改變你的工作習慣。」",
+          "published": "2026-12-01T14:05:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "There’s a lot of open-source robotics data all of a sudden",
+          "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+          "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+          "published": "2026-12-01T20:50:04+00:00"
+        },
+        {
+          "category": "company",
+          "source": "The Verge AI",
+          "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+          "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+          "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search […]",
+          "published": "2026-12-01T20:45:10+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "React2Shell漏洞被用於AI協助的自動化攻擊，駭客竊得逾5萬組憑證",
+          "url": "https://www.ithome.com.tw/news/180932",
+          "summary": "一年前揭露的React Server Components（RSC）CVSS滿分的重大漏洞React2Shell（CVE-2025-55182），近期成為AI自動化攻擊利用的標的。",
+          "published": "2026-12-01T05:12:23+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "HTC 再推實體 AI 產品，VIVEE 將於 12/3 在台開賣",
+          "url": "https://ccc.technews.tw/2026/12/01/htc-vivee-2/",
+          "summary": "繼推出 VIVE Eagle AI 智慧眼鏡後，宏達電（HTC）持續拓展實體 AI 產品布局，今日宣布旗下全新 […]",
+          "published": "2026-12-01T10:36:25+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "矽谷的快速試錯哲學，在 Physical AI 世界行不通？AWS re:Invent 揭實體 AI 商轉挑戰",
+          "url": "https://www.inside.com.tw/article/43052-aws-reinvent-2026-physical-ai-safety-and-scaling",
+          "summary": "駕駛座上空無一人，Physical AI 如何贏得人類信任？",
+          "published": "2026-12-01T07:50:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+          "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+          "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+          "published": "2026-12-01T20:16:23+00:00"
+        },
+        {
+          "category": "company",
+          "source": "The Verge AI",
+          "title": "Muse Charm launches this week, and it’s going on sale today",
+          "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+          "summary": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea […]",
+          "published": "2026-12-01T17:34:13+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "Grok Build重寫代理人視窗，支援數百個代理並行運作",
+          "url": "https://www.ithome.com.tw/news/180922",
+          "summary": "SpaceX於8月完成收購Cursor後，宣布將SpaceXSI與Cursor的AI程式開發產品整合至Grok Build品牌。原Cursor桌面應用程式更名為Grok Build，原Grok Build終端機介面（TUI）則成為桌面版的配套工具，並內建Cursor的代理人執行框架及第三方模型。SpaceX表示，桌面版原有的整合開發環境（IDE）、代理人工作階段及第三方模型均維持不變。",
+          "published": "2026-12-01T03:12:44+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "AWS Quick 加入 AI 原生辦公工具，直接對上微軟、Google",
+          "url": "https://technews.tw/2026/12/01/aws-quick-s-new-ai-native-productivity-tools-transform-how-work-gets-done/",
+          "summary": "年度盛會 AWS re:Invent 2026 即將當場，AWS（Amazon Web Services，亞馬 […]",
+          "published": "2026-12-01T10:19:25+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "Claude Dispatch 行動指揮功能停用，12 月 7 日起分階段由新版 Projects 接手",
+          "url": "https://www.inside.com.tw/article/43058-anthropic-retiring-claude-dispatch-december-7-projects-beta-copy-download-data",
+          "summary": "Anthropic 通知使用者將停用 Claude Dispatch，12 月 7 日起分階段關閉，並由新版 Projects 提供手機遠端傳訊息的功能，使用者需自行保存記憶與聊天紀錄。",
+          "published": "2026-12-01T07:12:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "Meta’s Muse Charm is officially on sale",
+          "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+          "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+          "published": "2026-12-01T20:11:18+00:00"
+        },
+        {
+          "category": "company",
+          "source": "The Verge AI",
+          "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+          "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+          "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed […]",
+          "published": "2026-12-01T15:21:28+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "日本京都銀行用GAI快速整理客戶KYC面談紀錄，預計超過2400名行員採用",
+          "url": "https://www.ithome.com.tw/news/180921",
+          "summary": "日本老牌京都銀行宣布，從12月3日開始正式啟用一款GAI打造的客戶面談應用Meeting Note，內建AI語音辨識和摘要助手，可以快速將行員拜訪客戶的會議記錄，整理成合規需要的KYC紀錄。第一波預估導入十多家分行，預估2027年2月使用人數達到2400人。",
+          "published": "2026-12-01T02:12:20+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "牛津年度代表字出爐，Slopaganda 反映 AI 垃圾宣傳現象",
+          "url": "https://ccc.technews.tw/2026/12/01/oxford-word-year-slopaganda-ai-junk-propaganda-phenomenon/",
+          "summary": "牛津大學出版社將 slopaganda（AI 垃圾宣傳）選為 2026 年度代表詞彙，該詞用來形容「利用生成式 […]",
+          "published": "2026-12-01T09:20:47+00:00"
+        }
+      ]
+    },
+    "tools": {
+      "name": "AI 新工具",
+      "items": [
+        {
+          "category": "tools",
+          "source": "Product Hunt",
+          "title": "Besydr",
+          "url": "https://www.producthunt.com/products/besydr",
+          "summary": "A self-learning supervisor for coding agents Discussion | Link",
+          "published": "2026-12-01T01:59:56+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "Hacker News Show HN",
+          "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+          "url": "https://gomodel.enterpilot.io/",
+          "summary": "In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod. I'm grateful for the warm and enthusiastic reactions. Today GoModel has 145K+ docker pulls, 45+ contributors. Some companies decided to migrate from LiteLLM or OmniRoute. Wait - what is AI gateway ? It's software for governing AI - you route all your traffic through it, and you can measure every dollar spend, observe every request, set-up budgets, rate limits, or block anything with guardrails. Also, with an AI gateway you can talk to all providers / models with one dialect - OpenAI-…",
+          "published": "2026-12-01T14:24:52+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "sherwinvishesh/clara",
+          "url": "https://github.com/sherwinvishesh/clara",
+          "summary": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+          "published": "2026-11-26T23:46:06+00:00",
+          "stars": 550,
+          "language": "TypeScript"
+        },
+        {
+          "category": "tools",
+          "source": "Product Hunt",
+          "title": "AWS Quick Docs, Sheets & Slides",
+          "url": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
+          "summary": "Amazon's AI-native alternative to Microsoft Office Discussion | Link",
+          "published": "2026-12-01T03:08:02+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "Hacker News Show HN",
+          "title": "Show HN: A GUI for polishing the text your coding agent writes",
+          "url": "https://draftmux.raine.dev/",
+          "summary": "Article URL: https://draftmux.raine.dev/ Comments URL: https://news.ycombinator.com/item?id=50713581 Points: 193 # Comments: 89",
+          "published": "2026-12-01T11:29:50+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "mays69426/oobabooga-webui",
+          "url": "https://github.com/mays69426/oobabooga-webui",
+          "summary": "Oobabooga Webui, Oobabooga Webui Windows, Oobabooga Webui, Oobabooga",
+          "published": "2026-11-30T03:35:52+00:00",
+          "stars": 497,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "Product Hunt",
+          "title": "Inba : Slack for Agents & Humans",
+          "url": "https://www.producthunt.com/products/inba",
+          "summary": "A group chat where your AI agents share context Discussion | Link",
+          "published": "2026-11-30T22:58:20+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+          "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+          "summary": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+          "published": "2026-11-24T02:39:01+00:00",
+          "stars": 416,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "Product Hunt",
+          "title": "Tally",
+          "url": "https://www.producthunt.com/products/tally-15",
+          "summary": "Your expenses, tracked by AI Discussion | Link",
+          "published": "2026-11-30T20:58:52+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "closure5573/facefusion-fp8",
+          "url": "https://github.com/closure5573/facefusion-fp8",
+          "summary": "Facefusion Fp8, Facefusion Fp8 Windows, Facefusion Fp8, FaceFusion",
+          "published": "2026-11-30T03:33:24+00:00",
+          "stars": 325,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "Product Hunt",
+          "title": "Aulopolis 2.0",
+          "url": "https://www.producthunt.com/products/aulopolis-slides",
+          "summary": "Turn ideas into interactive web presentations with AI Discussion | Link",
+          "published": "2026-12-01T01:42:33+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "lrahimi24/applio-fp8",
+          "url": "https://github.com/lrahimi24/applio-fp8",
+          "summary": "Applio Fp8, Applio Fp8 Windows, Applio Fp8, Applio",
+          "published": "2026-11-30T03:42:48+00:00",
+          "stars": 325,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "Product Hunt",
+          "title": "Orchestra Personal",
+          "url": "https://www.producthunt.com/products/orchestra-personal",
+          "summary": "One shared memory for your AI chats, coding sessions & files Discussion | Link",
+          "published": "2026-11-30T21:52:43+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "seleniumartifact/t2i-fp8",
+          "url": "https://github.com/seleniumartifact/t2i-fp8",
+          "summary": "T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8",
+          "published": "2026-11-30T03:57:02+00:00",
+          "stars": 283,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "Product Hunt",
+          "title": "Orthogonal",
+          "url": "https://www.producthunt.com/products/orthogonal",
+          "summary": "The data marketplace for agents Discussion | Link",
+          "published": "2026-12-01T03:14:00+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "samlheath/ldsr-portable-x64",
+          "url": "https://github.com/samlheath/ldsr-portable-x64",
+          "summary": "Ldsr Portable, Ldsr Portable Windows, Ldsr Portable, LDSR",
+          "published": "2026-11-30T07:44:04+00:00",
+          "stars": 281,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "lacquerflaky83/swarmui-cuda",
+          "url": "https://github.com/lacquerflaky83/swarmui-cuda",
+          "summary": "Swarmui Cuda, Swarmui Cuda Windows, Swarmui Cuda, SwarmUI",
+          "published": "2026-11-30T03:44:11+00:00",
+          "stars": 272,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "protobufrafters13/fooocus-fp8",
+          "url": "https://github.com/protobufrafters13/fooocus-fp8",
+          "summary": "Fooocus Fp8, Fooocus Fp8 Windows, Fooocus Fp8, Fooocus",
+          "published": "2026-11-30T03:32:44+00:00",
+          "stars": 248,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "quietbig/image-line-sytrus",
+          "url": "https://github.com/quietbig/image-line-sytrus",
+          "summary": "Image Line Sytrus: hybrid FM and subtractive synthesizer plugin for Windows 10/11, with six-operator FM engine, drawable envelope and LFO curves, per-part effect racks and harmonic oscillator editing for sound design and electronic music production.",
+          "published": "2026-11-25T19:17:17+00:00",
+          "stars": 246,
+          "language": "Rust"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "kiln-port/gpt4all-portable",
+          "url": "https://github.com/kiln-port/gpt4all-portable",
+          "summary": "Gpt4All, Gpt4All Windows, Gpt4All, GPT4All",
+          "published": "2026-11-30T03:31:53+00:00",
+          "stars": 234,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "eust-w/open-robotics-plugin",
+          "url": "https://github.com/eust-w/open-robotics-plugin",
+          "summary": "Robotics agent skills (MuJoCo, perception, planning, sim2real, bring-up) for Claude Code, Antigravity, Codex, Gemini CLI, Cursor and more. Adapted from google-deepmind/robotics-antigravity-plugin (Apache-2.0).",
+          "published": "2026-11-25T17:42:27+00:00",
+          "stars": 221,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "EnesKeremAYDIN/SeniorMode",
+          "url": "https://github.com/EnesKeremAYDIN/SeniorMode",
+          "summary": "Real-world engineering knowledge for AI coding agents.",
+          "published": "2026-11-26T23:39:40+00:00",
+          "stars": 215,
+          "language": "JavaScript"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "titisseptian-SS/omniroute-explorer",
+          "url": "https://github.com/titisseptian-SS/omniroute-explorer",
+          "summary": "OmniRoute Explorer: Lightweight, Open-Access Routing Tool",
+          "published": "2026-11-26T22:49:29+00:00",
+          "stars": 165,
+          "language": "HTML"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "Birubhai1964/interview-copilot",
+          "url": "https://github.com/Birubhai1964/interview-copilot",
+          "summary": "Interview Copilot: EdTech Platform Connecting Learning to Your Dream Career",
+          "published": "2026-11-26T21:57:38+00:00",
+          "stars": 164,
+          "language": "HTML"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "thebodytheory01-commits/final-round-ai-desktop",
+          "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
+          "summary": "Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions",
+          "published": "2026-11-26T21:37:37+00:00",
+          "stars": 164,
+          "language": "HTML"
+        }
+      ]
+    },
+    "research": {
+      "name": "ML / DL / NLP 新技術",
+      "items": [
+        {
+          "category": "research",
+          "source": "Google DeepMind 部落格",
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+          "summary": "",
+          "published": "2026-12-01T17:01:46+00:00"
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (November 23 - November 29) - 2026",
+          "title": "Model-Driven Context Management",
+          "url": "https://academy.dair.ai/papers/letting-models-manage-their-own-context-where-we-stand-2611.34147",
+          "summary": "Agent harnesses usually manage context on the model's behalf. When the window fills, the harness triggers a compaction that summarizes the history. NVIDIA researchers study the alternative, where the model itself decides when and what to compact through a context API in NOOA, NVIDIA's open-source agent harness. They compare both strategies on document research and ML engineering tasks at context budgets from 8K to 512K tokens.",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "Google DeepMind 部落格",
+          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+          "published": "2026-12-01T16:58:29+00:00"
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (November 23 - November 29) - 2026",
+          "title": "CoEvoBench",
+          "url": "https://academy.dair.ai/papers/coevobench-can-llms-drive-recursive-co-evolution-of-agentic-systems-2611.27116",
+          "summary": "An LLM agent's performance depends on both its model and its harness. Existing benchmarks evaluate post-training with the harness out of scope, or harness optimization with the model fixed. Researchers from Alibaba introduce CoEvoBench, which measures whether an LLM researcher can improve both together, deciding round after round whether to train the model, edit the harness, or do both.",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (November 23 - November 29) - 2026",
+          "title": "Compositional Harnesses",
+          "url": "https://academy.dair.ai/papers/language-model-harnesses-can-be-compositional-generalizers-2611.28298",
+          "summary": "Standard harnesses keep adding to the context, so the model has to handle long inputs unlike anything it saw in training, and training for long-horizon tasks becomes expensive. Researchers from MIT CSAIL study harnesses that manage context in code, such as the Recursive Language Model (RLM), and test whether training around them gives a better return on compute.",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (November 23 - November 29) - 2026",
+          "title": "Coding Agent Over-Editing",
+          "url": "https://academy.dair.ai/papers/how-much-do-coding-agents-over-edit-and-why-an-empirical-study-of-unneeded-edits-2611.34875",
+          "summary": "Agent patches are larger than developer patches, which is widely read as evidence that coding agents over-edit. Patch size alone does not show whether the extra edits are needed, what they are, or where they come from. Researchers from Microsoft introduce Delta Residue Attribution (DRA) and apply it to 7,660 resolved GitHub Copilot CLI trajectories from 18 frontier models on SWE-bench Verified and DeepSWE.",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (November 23 - November 29) - 2026",
+          "title": "TimeTravelContainer",
+          "url": "https://academy.dair.ai/papers/timetravelcontainer-a-live-forking-sandbox-for-stateful-agent-exploration-2611.32255",
+          "summary": "Agents that drive stateful tools such as interactive shells, design environments, and simulators often need to clone, backtrack, and parallelize live sessions. Today that means serializing the tool's in-memory state to disk or relaunching from scratch, and existing sandboxes based on microVMs or kernel patches either write full guest memory to storage or need privileged deployment. NVIDIA researchers present TimeTravelContainer (TTC), a rootless container runtime built for this kind of exploration.",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (November 23 - November 29) - 2026",
+          "title": "Memorized Hallucinations",
+          "url": "https://academy.dair.ai/papers/llms-memorize-their-own-hallucinations-during-post-training-2611.26863",
+          "summary": "Post-training recipes for frontier models are shaped by math and code, even though the models are trained and deployed well beyond those domains. Researchers from Cornell study what happens when reasoning-centric recipes, such as outcome-based RL rewards and propose-and-backtrack reasoning chains, are applied to knowledge tasks. Their hypothesis is that models learn the false facts they invent inside their own reasoning chains.",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (November 23 - November 29) - 2026",
+          "title": "Learning from Recurrence",
+          "url": "https://academy.dair.ai/papers/learning-from-recurrence-internalizing-depth-induced-preferences-in-looped-langu-2611.33468",
+          "summary": "A looped language model applies the same block to its hidden state several times before predicting each token, which adds computation per token without adding parameters. Researchers from Microsoft and colleagues ask whether the shared block can learn from the predictions it makes at greater depth. Following prior work, they retrofit a pretrained OLMo-2-1B with a shared recurrent block and continue mid-training over varying recurrent depths.",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (November 23 - November 29) - 2026",
+          "title": "Autoresearch Harness Design",
+          "url": "https://academy.dair.ai/papers/demystifying-the-autoresearch-harness-how-context-and-skills-shape-self-evolving-2611.28244",
+          "summary": "Researchers from HKUST and NVIDIA study harness design for long-horizon autoresearch agents, testing each context and skill mechanism separately against a recency-truncation baseline on MLE-Bench and KernelBench with gpt-oss-120b, gpt-6-luna, and gpt-6-sol. Keeping a separate record of each past attempt beat a rolling summary, with context folding best in all six settings (up to 19.2% over the baseline), and deleting lessons the agent never used helped more on average than merging them or turning them into standing rules. Their MLEvolver harness combines the two and reaches a 72.7% medal rate…",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (November 23 - November 29) - 2026",
+          "title": "ComputeWise",
+          "url": "https://academy.dair.ai/papers/computewise-measuring-and-fixing-gpu-waste-by-ai-research-agents-2611.31027",
+          "summary": "Researchers from Salesforce AI Research and Datadog built ComputeWise, an open benchmark that measures how well research agents use their GPUs, with a simulated GPU that replays recorded training runs so hundreds of experiments can run without real hardware. Unaided agents spent only 52% of GPU time on work the final answer needed, with 22% going to unneeded runs and 26% sitting idle, and hints, a busy-GPU instruction, or a job scheduler did not fix it. A harness where the model states what evidence it needs and judges the results, while plain code dispatches the jobs, removed over 80% of the…",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (November 23 - November 29) - 2026",
+          "title": "Model Carving",
+          "url": "https://academy.dair.ai/papers/model-carving-training-transformers-that-optimize-their-own-topology-2611.27962",
+          "summary": "Researchers from Harvard and NYU propose Model Carving, which places a learnable scalar gate on every attention and MLP sublayer so the training loss can close gates it does not need and remove those sublayers during pretraining. Across standard Transformers from 140M to 2.7B parameters and looped Transformers up to 1.3B, carved models reached lower validation loss than dense models trained with up to 1.7x more compute and beat size-matched models made by pruning or distillation. Because removed sublayers no longer run, carved models use up to 34% fewer FLOPs per token and decode up to 1.6x f…",
+          "published": null
+        }
+      ]
+    },
+    "lab": {
+      "name": "AI研究所",
+      "items": [
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "pixel-agents-hq/pixel-agents",
+          "url": "https://github.com/pixel-agents-hq/pixel-agents",
+          "summary": "A playful way to manage your AI workforce",
+          "published": "2026-02-08T19:14:11+00:00",
+          "stars": 10494,
+          "language": "TypeScript",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "kajisho5/ffmpeg-skill",
+          "url": "https://github.com/kajisho5/ffmpeg-skill",
+          "summary": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+          "published": "2026-09-03T14:33:38+00:00",
+          "stars": 13361,
+          "language": "Python",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "TencentCloud/TencentDB-Agent-Memory",
+          "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+          "summary": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
+          "published": "2026-04-07T06:34:26+00:00",
+          "stars": 31302,
+          "language": "TypeScript",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "spinabot/brigade",
+          "url": "https://github.com/spinabot/brigade",
+          "summary": "Brigade — Your personal intelligence, built enterprise-grade",
+          "published": "2026-06-19T15:18:17+00:00",
+          "stars": 11394,
+          "language": "TypeScript",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "scenario-labs/skills",
+          "url": "https://github.com/scenario-labs/skills",
+          "summary": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+          "published": "2026-08-12T10:08:49+00:00",
+          "stars": 4431,
+          "language": "Python",
+          "must_include": true
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "source": "AI研究所・AI 日報平台",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "AI研究所・GitHub 熱門開源",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "source": "TechCrunch AI",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "source": "The Verge AI",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "source": "VentureBeat AI",
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
+    },
+    {
+      "source": "iThome",
+      "ok": true,
+      "count": 11
+    },
+    {
+      "source": "科技新報",
+      "ok": true,
+      "count": 19
+    },
+    {
+      "source": "數位時代",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "INSIDE",
+      "ok": true,
+      "count": 7
+    },
+    {
+      "source": "OpenAI 官方部落格",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "source": "Anthropic 官方新聞",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Google AI 官方部落格",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Product Hunt",
+      "ok": true,
+      "count": 7
+    },
+    {
+      "source": "Hacker News Show HN",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "source": "Google DeepMind 部落格",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "source": "Hacker News 熱門 AI 討論",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "ok": false,
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat:cs.CL&sortBy=submittedDate&sortOrder=descending&max_results=40"
+    },
+    {
+      "source": "arXiv 機器學習 (cs.LG)",
+      "ok": false,
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat:cs.LG&sortBy=submittedDate&sortOrder=descending&max_results=40"
+    },
+    {
+      "source": "Hugging Face Daily Papers",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "dair-ai AI Papers of the Week",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "source": "GitHub 新興專案",
+      "ok": true,
+      "count": 32
+    }
+  ]
+}
