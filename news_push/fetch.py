@@ -92,11 +92,13 @@ def make_item(category, source, title, url, summary="", published=None, extra=No
 # ---------- 各類來源 ----------
 
 def get(url: str, **kw) -> requests.Response:
-    """GET，遇到 429 或 5xx 會等一下再重試一次。"""
+    """GET，遇到 429、5xx（arXiv 另含 403）會等一下再重試一次。"""
     kw.setdefault("headers", HEADERS)
     kw.setdefault("timeout", TIMEOUT)
     resp = requests.get(url, **kw)
-    if resp.status_code == 429 or resp.status_code >= 500:
+    # arXiv API 偶爾對雲端 IP 回 403，等一下通常就好
+    retry_403 = resp.status_code == 403 and "arxiv.org" in url
+    if resp.status_code == 429 or resp.status_code >= 500 or retry_403:
         time.sleep(15)
         resp = requests.get(url, **kw)
     resp.raise_for_status()
