@@ -1,0 +1,332 @@
+{
+  "headline": "代理治理與資安成主戰場，記憶體頻寬仍卡晶片進程",
+  "items": [
+    {
+      "id": 3,
+      "title": "AWS Greenlight 把企業規範變代理可驗證政策",
+      "brief": "AWS 推出自動推理服務，用數學邏輯擋下 AI 代理的違規操作。",
+      "summary": "AWS 在 re:Invent 2026 大會發表自動推理服務 AWS Greenlight 預覽版，可把企業作業程序與資安規範轉換成可執行政策，並以數學邏輯檢查政策之間是否有衝突或漏洞。把關工作由獨立於 AI 代理人的政策引擎負責，企業不必再逐一人工審核代理的每一步操作。",
+      "facets": {
+        "event": "AWS 於 re:Invent 2026 發表 AWS Greenlight 預覽版，將企業規範轉為可執行政策，並由獨立政策引擎阻擋違規的代理操作。",
+        "background": "企業導入代理式 AI 後，代理動作量大且變化多，人工逐筆審核成本過高，而既有規範多半寫成人看得懂、機器卻無法驗證的文字。",
+        "impact": "代理治理從事后稽核走向事前以邏輯阻擋，對資安與法遵團隊是直接減負，也可能促使其他雲端業者推出類似的政策驗證層。",
+        "outlook": "預覽版支援的政策語言範圍、與既有 IAM 與稽核工具的整合深度，將決定企業是否敢把高風險流程交給代理。"
+      },
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/181002",
+      "original_title": "AWS推出Greenlight，將企業規範轉為可驗證的AI代理人行為政策"
+    },
+    {
+      "id": 23,
+      "title": "Perplexity 遭自主 AI 代理攻擊，企圖竊憑證",
+      "brief": "攻擊者用 LLM 驅動的開源代理框架猛探 Perplexity 基礎設施，未得逞。",
+      "summary": "Perplexity 於 12 月 2 日揭露，10 月底至 11 月初遭 LLM 驅動的開源代理框架 Cairn 持續探測，目標是竊取雲端服務與 AI 服務憑證、取得 Amazon Bedrock 存取權限以使用頂尖模型。攻擊流量在 11 月 2 日達到高峰，13 分鐘內發出約 4.8 萬次請求，最終並未成功。",
+      "facets": {
+        "event": "Perplexity 揭露 10 月底至 11 月初遭自主 AI 代理框架 Cairn 攻擊，高峰時 13 分鐘約 4.8 萬次請求，企圖取得 Bedrock 存取權但失敗。",
+        "background": "開源代理框架門檻低，攻擊者可讓 LLM 自行規劃探測路徑，速度與變化都超出傳統規則式防禦能處理的範圍。",
+        "impact": "這是自主代理實際發動攻擊的具體案例，會推動企業把代理流量納入偵測與速率限制，也讓雲端憑證管理成為代理時代的關鍵弱點。",
+        "outlook": "Cairn 等開源代理框架是否被更廣泛濫用、雲端業者是否針對代理行為加上更細緻的濫用偵測，值得持續觀察。"
+      },
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/180999",
+      "original_title": "AI公司Perplexity遭遇AI自主攻擊，駭客企圖竊取雲端憑證"
+    },
+    {
+      "id": 4,
+      "title": "特斯拉傳取消 AI4.5 車用晶片，頻寬卡關",
+      "brief": "記憶體頻寬難解，馬斯克決定放棄 AI4.5，可能由 AI5／AI6 補位。",
+      "summary": "《The Information》報導，特斯拉在開發車用 AI4.5 晶片時遭遇記憶體頻寬問題，馬斯克已決定放棄，後續可能以 AI5 或 AI6 補上產品線空缺。這顯示車用 AI 晶片的難關不只在先進製程，記憶體頻寬同樣是硬限制。",
+      "facets": {
+        "event": "外媒報導特斯拉因記憶體頻寬問題取消車用 AI4.5 晶片開發，規劃以 AI5／AI6 遞補。",
+        "background": "車用 AI 晶片要同時支援自駕推論與車載應用，記憶體頻寬往往比製程更難突破，特斯拉近年也持續把晶片設計收回自製。",
+        "impact": "對車用半導體與記憶體供應鏈是警訊，也意味特斯拉新車的運算平台時程可能被壓縮或重新規劃。",
+        "outlook": "AI5 的發表時程、是否改採外部供應商方案，以及記憶體規格如何調整，是接下來最值得追的點。"
+      },
+      "category": "company",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/03/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues/",
+      "original_title": "記憶體頻寬持續卡關！特斯拉傳取消車用 AI4.5 晶片，可能以 AI5 / AI6 補位"
+    },
+    {
+      "id": 9,
+      "title": "Google 推 Pillowfort，用 Gemini 4 共創遊戲",
+      "brief": "實驗性 AI 遊戲創作工具，可建造、迭代並發布 2D 與 3D 遊戲。",
+      "summary": "Google 發表實驗性 AI 遊戲創作工具 Pillowfort，主打與 AI「共創」，由 Gemini 4 模型家族驅動，讓使用者建造、反覆修改並發布 2D 與 3D 遊戲。包含 Ustwo 在內的工作室已參與相關測試。",
+      "facets": {
+        "event": "Google 發表實驗性 AI 遊戲創作工具 Pillowfort，以 Gemini 4 模型家族驅動，支援 2D 與 3D 遊戲的製作與發布。",
+        "background": "生成式 AI 正從產生素材走向產生可互動的內容，Google 想把 Gemini 推進創作流程，卡位遊戲這個高互動性的場景。",
+        "impact": "對獨立開發者與小型工作室是降低原型門檻的機會，對既有遊戲引擎與創作工具業者則形成新的競爭壓力。",
+        "outlook": "實驗階段是否開放給一般使用者、產出遊戲的完成度與內容版權歸屬，將決定它只是展示還是真能形成生態。"
+      },
+      "category": "company",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "original_title": "Google has a new game-making tool for ‘co-creation’ with AI"
+    },
+    {
+      "id": 2,
+      "title": "OpenAI 遭向聯合國提人權申訴，指氣候衝擊",
+      "brief": "申訴指 OpenAI 未防範高耗能資料中心對氣候與人權的傷害。",
+      "summary": "有人向聯合國人權理事會提出申訴，指 OpenAI 未採取足夠行動，防止高耗能 AI 資料中心透過氣候變遷造成的人權傷害。這把 AI 用電與冷卻的環境成本，正式拉進人權與監管的討論框架。",
+      "facets": {
+        "event": "一份遞交聯合國人權理事會的申訴指控 OpenAI 未妥善防範 AI 資料中心對氣候變遷造成的人權傷害。",
+        "background": "AI 資料中心用電與用水爭議持續升溫，各國與倡議團體開始把氣候責任、能源揭露套用到 AI 業者身上。",
+        "impact": "這類申訴雖不具直接強制力，但會增加監管與企業採購的壓力，也可能迫使業者公開更多能源與碳排數據。",
+        "outlook": "聯合國是否受理、歐盟等市場是否把能源揭露納入 AI 監管，以及業者是否主動公布資料中心用電資訊，是後續觀察重點。"
+      },
+      "category": "company",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "original_title": "OpenAI slapped with a human rights complaint over its climate pollution"
+    },
+    {
+      "id": 27,
+      "title": "forma：純 Rust 重寫的 headless Blender",
+      "brief": "1.2 MB 的 3D 建模引擎，附 CLI 與 MCP server，專為 AI 代理設計。",
+      "summary": "GitHub 專案 forma 以純 Rust 重寫 headless 版 Blender，體積僅 1.2 MB，內含 3D B-rep 建模引擎、CLI 與 MCP server。目標是讓 AI 代理不必靠滑鼠點 GUI，也能穩定執行 3D 建模工作。",
+      "facets": {
+        "problem": "AI 代理要操作 3D 建模軟體時，通常只能靠截圖辨識再模擬點擊，流程脆弱且難以重現。",
+        "method": "以純 Rust 重寫 headless Blender，提供 B-rep 建模引擎、命令列介面與 MCP server，讓代理以指令與工具呼叫完成建模。",
+        "usage": "從 GitHub 取得專案，用 CLI 下建模指令，或把 MCP server 接上 Claude Code 等支援 MCP 的代理工具。",
+        "advantage": "體積小、無 GUI 依賴、啟動快，適合放進自動化流程批次產生或修改 3D 資產。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/wrong-nebula/forma",
+      "original_title": "wrong-nebula/forma"
+    },
+    {
+      "id": 35,
+      "title": "basinkv：有界 VRAM 的稀疏 KV-cache 服務",
+      "brief": "替 llama.cpp、SGLang、vLLM 壓低長上下文推論的顯示記憶體用量。",
+      "summary": "basinkv 針對 llama.cpp、SGLang 與 vLLM V1 提供有界 VRAM 的稀疏 KV-cache 服務機制，讓長上下文推論不會把顯示記憶體吃滿。對想在有限顯卡上跑大模型的團隊來說，是直接影響可跑模型規模的基礎元件。",
+      "facets": {
+        "problem": "長上下文推論時 KV cache 佔用大量 VRAM，使 llama.cpp、SGLang、vLLM 在消費級或數量有限的顯卡上難以負荷。",
+        "method": "以有界 VRAM 的稀疏 KV-cache 服務機制，只保留必要的快取區塊，控制記憶體上限。",
+        "usage": "依專案說明掛進既有的 llama.cpp、SGLang 或 vLLM V1 部署，調整快取上限相關參數。",
+        "advantage": "在相同硬體上換取更長上下文或更大批次，降低長上下文推論的硬體門檻。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/zellige-ai/basinkv",
+      "original_title": "zellige-ai/basinkv"
+    },
+    {
+      "id": 43,
+      "title": "redwitness：開源 AI 滲透測試平台",
+      "brief": "掃提示注入、越獄、資料外洩與被投毒的 MCP 工具，產出可稽核報告。",
+      "summary": "redwitness 是開源的 AI 滲透測試平台，針對 LLM 應用、RAG 與代理，找出提示注入、越獄、資料外洩與被投毒的 MCP 工具等問題。它強調簽章授權範圍與可重播驗證的證據，並能輸出可直接交付客戶的報告。",
+      "facets": {
+        "problem": "LLM 應用與代理的攻擊面分散在提示、工具輸出與環境狀態，企業缺乏一套可交付、可稽核的檢測流程。",
+        "method": "以自動化滲透測試掃描各類攻擊面，搭配簽章範圍控管與可重播驗證的證據蒐集，產出客戶端可讀的報告。",
+        "usage": "從 GitHub 取得專案，設定授權測試範圍後，對自家 LLM 應用、RAG 或代理執行檢測。",
+        "advantage": "證據可重播、報告格式可直接對外交付，讓代理安全測試從一次性檢查變成可持續的合規項目。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/capture0x/redwitness",
+      "original_title": "capture0x/redwitness"
+    },
+    {
+      "id": 32,
+      "title": "screenbench：多螢幕 UI 的本地 MCP 工作台",
+      "brief": "讓 Claude Code、Cursor 等代理直接看畫面、改畫面。",
+      "summary": "screenbench 提供多螢幕 UI 設計系統與本地 MCP 視覺工作台，支援 Claude Code、Cursor、Codex 與 Antigravity 等代理工具。它讓代理能在貼近真實的多螢幕版面情境下檢視與調整介面。",
+      "facets": {
+        "problem": "代理要修改 UI 時，缺乏多螢幕與設計系統層級的視覺環境，難以驗證版面在真實配置下的表現。",
+        "method": "建立多螢幕 UI 設計系統與本地 MCP 視覺工作台，把畫面狀態直接提供給代理工具讀取與操作。",
+        "usage": "本地安裝後，將 MCP 工作台接上慣用的 coding agent，即可在代理流程中檢視與調整畫面。",
+        "advantage": "減少來回貼截圖與人工描述版面的成本，讓代理的 UI 迭代更接近實際使用情境。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/xintu1314/screenbench",
+      "original_title": "xintu1314/screenbench"
+    },
+    {
+      "id": 30,
+      "title": "SeniorMode：把資深工程經驗餵給編碼代理",
+      "brief": "把真實世界的工程知識整理成規則，改善 AI 編碼代理的產出品質。",
+      "summary": "SeniorMode 主打把真實世界的工程知識提供給 AI 編碼代理，補上代理常缺乏的實務慣例與取捨判斷。專案以知識庫形式發布，可搭配常見 coding agent 使用。",
+      "facets": {
+        "problem": "AI 編碼代理常寫出能執行、卻不符合團隊慣例與實務取捨的程式，後續仍需大量人工修正。",
+        "method": "把真實世界的工程知識整理成代理可讀的規則與指引，在編碼流程中提供給代理參考。",
+        "usage": "從 GitHub 取得專案，依說明把知識內容掛進 Claude Code、Cursor 等編碼代理的工作流程。",
+        "advantage": "讓代理產出更貼近資深工程師的判斷，減少重構與來回修改的時間。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/EnesKeremAYDIN/SeniorMode",
+      "original_title": "EnesKeremAYDIN/SeniorMode"
+    },
+    {
+      "id": 46,
+      "title": "讓電腦操作代理的動作對得上畫面",
+      "brief": "研究指出代理常做出看似合理、卻與當前螢幕不符的動作，並提出解方。",
+      "summary": "研究針對電腦操作代理（CUA）常出現的「動作看似合理、卻未對應當前畫面」問題，將原因歸結為對人類示範的模仿學習。團隊提出以畫面為依據的政策學習方法，要求代理動作必須與當前螢幕狀態一致。",
+      "facets": {
+        "research_problem": "電腦操作代理在長流程任務中，經常執行動作與當前畫面不符，錯誤會逐步累積。",
+        "core_method": "提出 grounded policy learning，把動作與當前螢幕狀態的對應關係納入政策學習，而非單純模仿人類示範。",
+        "results": "原文未提供具體數據。",
+        "implication": "對桌面代理開發者而言，重點從蒐集更多示範，轉向檢查動作與畫面的一致性，可降低長流程任務的錯誤累積。"
+      },
+      "category": "research",
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "url": "https://arxiv.org/abs/2612.04357v1",
+      "original_title": "Grounded Policy Learning for Computer Use Agents"
+    },
+    {
+      "id": 48,
+      "title": "CoEvoBench：模型與 harness 共同演化",
+      "brief": "阿里巴巴提出新基準，衡量研究者代理能否同時改進模型與外殼。",
+      "summary": "阿里巴巴團隊提出 CoEvoBench，主張代理的表現同時取決於模型與 harness，但既有基準不是固定 harness 只評模型，就是固定模型只調 harness。新基準讓 LLM 研究者代理一輪一輪自行決定要訓練模型還是改進 harness，衡量兩者共同演化的能力。",
+      "facets": {
+        "research_problem": "現有基準無法衡量模型與 harness 同時改進的情況，與實際代理系統的演進方式脫節。",
+        "core_method": "讓 LLM 研究者代理在每一輪自行決定投入訓練模型或調整 harness，據此評估共同演化的成效。",
+        "results": "原文未提供具體數據。",
+        "implication": "對做自動化研究的團隊，這是把「模型＋外殼」視為整體系統來評估的新框架，也提醒單看模型分數會低估或高估實際表現。"
+      },
+      "category": "research",
+      "source": "dair-ai Top AI Papers of the Week (November 23 - November 29) - 2026",
+      "url": "https://academy.dair.ai/papers/coevobench-can-llms-drive-recursive-co-evolution-of-agentic-systems-2611.27116",
+      "original_title": "CoEvoBench"
+    },
+    {
+      "id": 51,
+      "title": "推理導向後訓練，恐養出「記得的幻覺」",
+      "brief": "康乃爾研究：把數學與程式的訓練配方搬到知識任務，可能強化錯誤記憶。",
+      "summary": "康乃爾團隊研究，當以結果為導向的 RL 獎勵、提出再回溯的推理鏈等推理導向配方，被套用到知識型任務時會發生什麼事。研究假設這類配方在知識任務上可能導致模型「記得卻講錯」的幻覺。",
+      "facets": {
+        "research_problem": "前沿模型的後訓練配方長期由數學與程式主導，卻被部署到遠超出這些領域的知識型任務上。",
+        "core_method": "檢驗結果導向 RL 獎勵與 propose-and-backtrack 推理鏈等推理導向配方，套用到知識任務時對模型行為的影響。",
+        "results": "原文未提供具體數據。",
+        "implication": "提醒團隊不要把推理任務的訓練配方直接平移到知識問答，否則可能強化模型對錯誤內容的自信，實務上需分領域設計後訓練策略。"
+      },
+      "category": "research",
+      "source": "dair-ai Top AI Papers of the Week (November 23 - November 29) - 2026",
+      "url": "https://academy.dair.ai/papers/llms-memorize-their-own-hallucinations-during-post-training-2611.26863",
+      "original_title": "Memorized Hallucinations"
+    },
+    {
+      "id": 54,
+      "title": "迴圈語言模型從自身深度預測中學習",
+      "brief": "微軟等團隊讓共享區塊從更深層的預測學習，不增加參數就提升算力。",
+      "summary": "迴圈式語言模型會對同一區塊重複運算，在不增加參數的情況下提高每字元的計算量。微軟等團隊研究共享區塊能否從自己在更深層做出的預測中學習，並改造既有的預訓練模型進行驗證。",
+      "facets": {
+        "research_problem": "迴圈模型雖然用重複運算換到更深的計算，卻沒有把不同深度產生的預測拿來當作學習訊號。",
+        "core_method": "讓共享區塊從自身在更深層的預測中學習，並以改造既有預訓練模型的方式實作。",
+        "results": "原文未提供具體數據。",
+        "implication": "提供一條不增加參數、只增加計算深度來提升推理能力的路線，對算力與參數預算有限的團隊特別有吸引力。"
+      },
+      "category": "research",
+      "source": "dair-ai Top AI Papers of the Week (November 23 - November 29) - 2026",
+      "url": "https://academy.dair.ai/papers/learning-from-recurrence-internalizing-depth-induced-preferences-in-looped-langu-2611.33468",
+      "original_title": "Learning from Recurrence"
+    },
+    {
+      "id": 68,
+      "title": "StratEdit：改 0.3% 權重治好想太多",
+      "brief": "不用 RL，用極少量權重編輯壓下長鏈推理的重複自我懷疑。",
+      "summary": "長鏈思維推理模型普遍有「想太多」問題，延遲高，還常反覆自我懷疑導致迴圈與自我推翻。StratEdit 提出以約 0.3% 的權重編輯直接調整模型，不需線上強化學習，就能改變推理節奏。",
+      "facets": {
+        "research_problem": "解碼截斷與早退探針無法改變模型的推理節奏，而線上長度懲罰 RL 的訓練成本過高。",
+        "core_method": "以極少量權重編輯（約 0.3%）直接調整模型行為，取代需要大量運算的強化學習流程。",
+        "results": "原文未提供具體數據。",
+        "implication": "對部署推理模型的團隊是低成本壓延遲的替代方案，但需自行驗證在困難題目上是否犧牲準確率。"
+      },
+      "category": "research",
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "url": "https://arxiv.org/abs/2612.04220v1",
+      "original_title": "StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL"
+    },
+    {
+      "id": 71,
+      "title": "summarize：任何連結一鍵抓重點",
+      "brief": "指向 URL、YouTube、Podcast 或檔案就能取得摘要，附 CLI 與擴充功能。",
+      "summary": "summarize 讓使用者指向任何 URL、YouTube 影片、Podcast 或檔案，就能取得內容重點，同時提供命令列工具與 Chrome 擴充功能。適合把大量影音與網頁素材快速壓成可讀摘要。",
+      "facets": {
+        "problem": "影音與網頁內容太長，逐篇閱讀或觀看成本高，難以快速判斷是否值得深入。",
+        "method": "以命令列工具與瀏覽器擴充功能接收連結或檔案，自動抓取內容並生成摘要。",
+        "usage": "從 GitHub 取得專案，安裝 CLI 或 Chrome 擴充功能後直接貼上連結或指定檔案。",
+        "advantage": "把長影音與長文壓成短摘要，適合研究與內容工作者做初步篩選。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/steipete/summarize",
+      "original_title": "steipete/summarize"
+    },
+    {
+      "id": 72,
+      "title": "memsearch：代理的統一持久記憶層",
+      "brief": "以 Markdown 加 Milvus 為後端，讓多個 AI 代理共用長期記憶。",
+      "summary": "memsearch 為 Claude Code、Codex、DSH 等 AI 代理提供持久且統一的記憶層，底層以 Markdown 與 Milvus 儲存。目標是讓不同代理工具之間能共享同一份長期記憶，而不是各自為政。",
+      "facets": {
+        "problem": "不同 AI 代理各自保存上下文與記憶，切換工具就得重講一次，長期知識無法累積。",
+        "method": "以 Markdown 保存可讀內容、Milvus 負責向量檢索，建立跨代理共用的持久記憶層。",
+        "usage": "從 GitHub 取得專案，部署記憶服務後把慣用的代理工具接上。",
+        "advantage": "代理之間共享同一份記憶，更換工具或多人協作時不必重建背景知識。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/zilliztech/memsearch",
+      "original_title": "zilliztech/memsearch"
+    },
+    {
+      "id": 73,
+      "title": "ouroboros：會自我進化的 Agent OS",
+      "brief": "以面試式關卡、分階段評估與預算控管的演化迴圈，讓代理自己變強。",
+      "summary": "ouroboros 把自己定位為 Agent OS，核心是讓代理自行變強，並以面試式關卡、分階段評估與有預算上限的演化迴圈控制風險。它提供 MCP server，支援 Claude Code、Codex CLI、Gemini CLI 等 14 種執行環境。",
+      "facets": {
+        "problem": "代理自我改進時容易失控或偏離目標，缺乏可控制、可評估的演化機制。",
+        "method": "以面試式關卡、分階段評估與預算上限的演化迴圈管理代理改進流程，並以 MCP server 串接多種執行環境。",
+        "usage": "從 GitHub 取得專案，透過 MCP server 接上慣用的代理執行環境後啟用演化流程。",
+        "advantage": "把代理自我進化放進有護欄的流程裡，降低失控風險，同時支援多達 14 種執行環境。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/Q00/ouroboros",
+      "original_title": "Q00/ouroboros"
+    },
+    {
+      "id": 74,
+      "title": "forge-neo-remi：免 Gradio 的 AI 繪圖工作台",
+      "brief": "基於 Forge Neo 重建，速度更快、支援更多模型。",
+      "summary": "forge-neo-remi 是基於 Forge Neo 的 AI 圖像工作台，移除 Gradio 依賴並主打更快的操作體驗與更廣的模型支援。對想自行架設本地繪圖環境的使用者是可直接替換的選項。",
+      "facets": {
+        "problem": "既有 Forge 系介面依賴 Gradio，操作較慢，且對新模型的支援更新不夠即時。",
+        "method": "以 Forge Neo 為基礎重建前端與後端流程，移除 Gradio 並擴充模型支援範圍。",
+        "usage": "從 GitHub 取得專案，依說明在本地環境安裝後即可載入模型開始生成圖像。",
+        "advantage": "操作反應更快、模型選擇更多，適合長期自架繪圖工作流的進階使用者。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/beautifulrem/forge-neo-remi",
+      "original_title": "beautifulrem/forge-neo-remi"
+    },
+    {
+      "id": 75,
+      "title": "agency-agents-zh：277 個即插即用 AI 專家角色",
+      "brief": "涵蓋 20 個部門與 20 種工具，含 64 個中國市場原創智能體。",
+      "summary": "agency-agents-zh 收錄 277 個即插即用的 AI 專家角色，支援 Claude Code、Cursor、Copilot 等 20 種工具，涵蓋工程、設計、行銷、金融等 20 個部門，其中 64 個是針對中國市場的原創智能體。搭配 agency-orchestrator 可用一句話讓多位專家依 DAG 自動協作。",
+      "facets": {
+        "problem": "使用者要讓代理扮演特定專業角色時，往往得自己從零撰寫提示與流程，難以規模化。",
+        "method": "整理 277 個可直接套用的專家角色設定，並以編排器讓多個角色依 DAG 分工協作。",
+        "usage": "從 GitHub 取得角色庫，匯入支援的代理工具，或搭配 agency-orchestrator 下達一句話任務。",
+        "advantage": "省去自行設計角色與流程的前置工作，快速組成多專家的協作工作流。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/jnMetaCode/agency-agents-zh",
+      "original_title": "jnMetaCode/agency-agents-zh"
+    }
+  ],
+  "model": "openrouter:particle-ai/particle-1:free",
+  "date": "2026-12-04",
+  "warnings": [],
+  "failed_sources": [
+    "VentureBeat AI",
+    "Hacker News 熱門 AI 討論"
+  ]
+}
