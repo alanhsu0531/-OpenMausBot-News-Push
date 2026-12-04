@@ -1,0 +1,332 @@
+{
+  "headline": "台積電加碼美國千億美元，AI 晶片與封裝軍備競賽升溫",
+  "items": [
+    {
+      "id": 1,
+      "title": "台積電加碼 1,000 億美元擴建亞利桑那廠",
+      "brief": "晶片需求強勁，台積電再砸 1,000 億美元擴充美國產能",
+      "summary": "台積電宣布對亞利桑那州新廠再投入 1,000 億美元，理由是全球客戶對晶片的需求持續吃緊。這是近年美國在地先進製程投資中規模最大的一筆加碼，也反映 AI 運算帶動的長期產能壓力。",
+      "facets": {
+        "event": "台積電宣布在美國亞利桑那州新廠再投入 1,000 億美元，擴大在地晶片產能。",
+        "background": "AI 伺服器與高效能運算需求推升晶片用量，各國也持續要求半導體在地生產，台積電因此加碼美國布局。",
+        "impact": "美國先進製程產能比重提高，對三星、英特爾在美布局形成壓力，台系設備與材料供應鏈可望跟著受惠。",
+        "outlook": "後續要看建廠時程、補助條件與人才供應能否跟上，以及是否排擠台灣本地擴產資源。"
+      },
+      "category": "company",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "original_title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips"
+    },
+    {
+      "id": 3,
+      "title": "Mistral 推 Crashtral 碰撞模擬基礎模型",
+      "brief": "以逾 4 萬次碰撞模擬訓練，數秒預測車體變形",
+      "summary": "法國 AI 業者 Mistral 發表首款物理模擬基礎模型 Mistral Crash Dynamics（Crashtral），可在數秒內預測車輛正面碰撞時的結構變形。模型能沿用不同車型學到的物理特性，降低新車型微調所需的模擬資料量。",
+      "facets": {
+        "event": "Mistral 發表 Crashtral，以逾 4 萬次汽車碰撞模擬訓練，主打數秒內預測正面碰撞的結構變形。",
+        "background": "新車型碰撞安全開發高度依賴實車測試與 CAE 模擬，資料量大、迭代慢，是車廠開發週期的瓶頸之一。",
+        "impact": "車廠可用更少的新車型模擬資料做前期評估、加快設計迭代，對既有 CAE 軟體與工程服務商形成新競爭。",
+        "outlook": "目前僅為早期預覽，預計 2027 年 1 月開放模型權重，屆時可觀察車廠實際導入與精度驗證結果。"
+      },
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/181042",
+      "original_title": "Mistral以逾4萬次汽車碰撞模擬訓練Crashtral模型，降低新車型模擬資料需求"
+    },
+    {
+      "id": 9,
+      "title": "英特爾 EMIB-T 封裝投產，上看 40 倍光罩",
+      "brief": "9 倍光罩封裝進入初期生產，2027 年擴大規模",
+      "summary": "英特爾 12 月 4 日舉行先進封裝技術說明會，宣布 9 倍光罩尺寸的 EMIB-T 封裝已開始初期生產，預計 2027 年擴大生產，未來更將挑戰超過 40 倍光罩尺寸的超大型封裝。這意味 AI 加速器的競爭正從單晶片微縮轉向封裝級整合。",
+      "facets": {
+        "event": "英特爾宣布 9 倍光罩尺寸的 EMIB-T 封裝進入初期生產，2027 年擴大生產，並規劃挑戰 40 倍以上光罩尺寸。",
+        "background": "AI 模型對運算、記憶體容量與頻寬的需求暴增，單一晶片微縮效益遞減，改由封裝內整合更多運算、記憶體與 I/O 晶片。",
+        "impact": "封裝成為 AI 晶片競爭主戰場，英特爾藉此爭取晶圓代工與先進封裝訂單，與台積電正面交鋒。",
+        "outlook": "觀察 2027 年量產良率與客戶採用情況，以及 40 倍光罩級封裝在散熱、良率與成本上的難題能否克服。"
+      },
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/181044",
+      "original_title": "英特爾：AI加速器走向封裝級運算系統，未來將朝40倍以上光罩尺寸封裝技術發展"
+    },
+    {
+      "id": 12,
+      "title": "黃仁勳參院作證，輝達走私爭議反擴大",
+      "brief": "赴國會想澄清晶片走私，兩黨議員反而質疑可信度",
+      "summary": "輝達執行長黃仁勳赴美國聯邦參議院作證，原本想為晶片走私至中國的爭議止血，結果兩黨議員輪番質疑其說法與可信度，爭議反而擴大。事件牽動輝達在出口管制下的中國業務與政治風險。",
+      "facets": {
+        "event": "黃仁勳出席美國聯邦參議院聽證會，回應晶片走私至中國等質疑，遭兩黨議員挑戰其可信度。",
+        "background": "美國對中國先進晶片出口管制持續收緊，輝達在中國市場的銷售與合規問題長期是政治焦點。",
+        "impact": "聽證會讓爭議擴大，輝達面臨的政策與輿論風險升高，也可能影響客戶與投資人對其中國業務的預期。",
+        "outlook": "後續觀察美國是否進一步收緊出口規則、相關調查是否啟動，以及輝達中國營收占比的變化。"
+      },
+      "category": "company",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "original_title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger"
+    },
+    {
+      "id": 21,
+      "title": "Salesforce 攜 OpenAI 推 ChatGPTforce",
+      "brief": "在 ChatGPT 裡用自然語言查 CRM、送報價",
+      "summary": "Salesforce 與 OpenAI 推出 ChatGPTforce 整合，透過外掛與 MCP 伺服器，讓使用者在 ChatGPT 介面以自然語言查詢 Salesforce CRM 資料並執行工作流程，還可結合 OpenAI dots 主動式代理做後續追蹤。這是繼 Claude、Copilot 之後，Salesforce 再把 CRM 接進另一個主流 AI 入口。",
+      "facets": {
+        "event": "Salesforce 與 OpenAI 發表 ChatGPTforce，透過外掛與 MCP 伺服器在 ChatGPT 中查詢 CRM 資料、執行工作流程。",
+        "background": "企業把 AI 代理接進既有系統的需求升高，Salesforce 先前已與 Anthropic 的 Claude、微軟 Copilot 整合。",
+        "impact": "CRM 操作門檻再降低，業務可用對話直接查商機、送報價，也讓 ChatGPT 更深入企業核心系統。",
+        "outlook": "觀察實際可執行的流程範圍、權限與資料治理設計，以及是否帶動其他 SaaS 廠跟進 MCP 整合。"
+      },
+      "category": "company",
+      "source": "INSIDE",
+      "url": "https://www.inside.com.tw/article/43093-salesforce-openai-chatgptforce-crm-in-chatgpt-dots",
+      "original_title": "繼 Claude、Copilot 之後，Salesforce 攜手 OpenAI 推 ChatGPTforce，用語音在 ChatGPT 查商機、送報價"
+    },
+    {
+      "id": 26,
+      "title": "Propello 把 Claude 訂閱變成 App 建構器",
+      "brief": "用既有 Claude／Codex 訂閱，做出類似 Lovable 的 App",
+      "summary": "Propello 在 Product Hunt 亮相，主打把 Claude 或 Codex 的訂閱額度，變成類似 Lovable 的 App 建構介面。對想快速做原型、又不想另外申請 API 與處理計費的開發者來說，是低成本起步的選項。",
+      "facets": {
+        "problem": "想快速做一個可用的 App，但另外接 API、處理金流與模型成本，前置門檻高。",
+        "method": "把 Claude／Codex 訂閱背後的模型能力，包裝成類似 Lovable 的 App 建構介面。",
+        "usage": "從 Product Hunt 頁面進入試用，接上既有的 Claude 或 Codex 訂閱即可開始建置。",
+        "advantage": "沿用既有訂閱額度做原型開發，省下另外申請 API 與計費設定的時間。"
+      },
+      "category": "tools",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/propello-2",
+      "original_title": "Propello"
+    },
+    {
+      "id": 27,
+      "title": "中文版從零手寫 GPT 教學專案竄紅",
+      "brief": "分詞、注意力、訓練到 LoRA 微調，每行都有中文註解",
+      "summary": "GitHub 專案 how-to-train-your-gpt-zh 推出中文版，帶讀者從零手寫一個 GPT，涵蓋分詞、注意力機制、訓練、推理，以及 LoRA／QLoRA／DPO 微調，每行程式都有中文註解。對想真正讀懂訓練流程的中文讀者，是少見的完整教材。",
+      "facets": {
+        "problem": "多數 GPT 教學只教呼叫 API，缺少可逐行對照、能親手改參數的實作教材。",
+        "method": "從分詞、注意力、訓練到推理全部手寫，並加入 LoRA／QLoRA／DPO 微調章節，每行程式附中文註解。",
+        "usage": "從 GitHub 取得專案，依章節順序跟著跑程式、修改參數與觀察結果。",
+        "advantage": "中文讀者能逐行讀懂訓練流程，適合教學、自學與後續客製微調。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+      "original_title": "l0K1ngg/how-to-train-your-gpt-zh"
+    },
+    {
+      "id": 30,
+      "title": "Loupe 讓你指著 Mac 視窗，代理直接修",
+      "brief": "指向出問題的 Mac 應用元件，代理接手修改",
+      "summary": "Loupe 在 Product Hunt 上主打「指著 Mac 應用程式，代理就幫你修」。它把介面問題的定位工作交給指向操作，減少用文字描述 UI 錯誤的溝通成本。",
+      "facets": {
+        "problem": "向代理描述 Mac 應用程式哪個介面壞掉，往往得靠截圖與冗長文字，來回確認很耗時。",
+        "method": "直接指向 Mac 應用程式中的目標元件，讓代理取得對應的畫面與程式上下文後動手修改。",
+        "usage": "從 Product Hunt 取得工具，在 Mac 上指向要修的視窗或元件即可開始。",
+        "advantage": "把「看到問題」直接變成「修好問題」，省去描述與來回確認的時間。"
+      },
+      "category": "tools",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/loupe-7",
+      "original_title": "Loupe"
+    },
+    {
+      "id": 33,
+      "title": "Blender AI MCP 外掛，用自然語言建模",
+      "brief": "把 Blender 場景工具接給 ChatGPT、Claude 與本地 Ollama",
+      "summary": "GitHub 專案 blender-ai-mcp-addon 為 Blender 加上 AI 助理與 MCP 伺服器，支援視覺化聊天、場景工具與多代理工作流，可搭配 ChatGPT、Claude、Gemini、Ollama 等。它也能協助產生 bpy Python 腳本，降低 3D 建模與自動化的門檻。",
+      "facets": {
+        "problem": "在 Blender 裡建模與撰寫 bpy 腳本門檻高，AI 代理也難以直接操作場景。",
+        "method": "以 MCP 伺服器把 Blender 的場景工具接給 AI 助理，支援視覺化聊天、場景操作與多代理工作流。",
+        "usage": "安裝 Blender 外掛並設定 MCP，接上 ChatGPT、Claude、Gemini 或本地 Ollama 即可使用。",
+        "advantage": "用自然語言就能改場景、生成 bpy 腳本，還能串多個代理分工處理複雜流程。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "original_title": "okimesem1983/blender-ai-mcp-addon"
+    },
+    {
+      "id": 43,
+      "title": "pocketrl：單張 RTX 5090 就能 RL 訓練 7B",
+      "brief": "用 RLVR 便宜訓練 LLM，27B 只要四張顯卡",
+      "summary": "GitHub 專案 pocketrl 主打用 RLVR 低成本訓練 LLM：7B 模型可在單張 RTX 5090 上跑，27B 模型只需四張。對沒有大型 GPU 叢集的個人與小團隊來說，強化了做強化學習實驗的可行性。",
+      "facets": {
+        "problem": "用 RLVR 訓練 LLM 通常需要大規模 GPU，個人與小團隊難以驗證想法。",
+        "method": "提供低成本的 RLVR 訓練流程與設定，把 7B 模型壓到單張 RTX 5090、27B 壓到四張。",
+        "usage": "從 GitHub 取得專案，依自身硬體規格選擇對應設定即可開跑。",
+        "advantage": "用消費級顯卡就能做強化學習實驗，大幅降低驗證與教學的門檻。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/dualverse-ai/pocketrl",
+      "original_title": "dualverse-ai/pocketrl"
+    },
+    {
+      "id": 47,
+      "title": "自動研究代理的 harness 設計準則出爐",
+      "brief": "HKUST 與 NVIDIA 拆解 context 與 skill 機制逐項比較",
+      "summary": "香港科技大學與 NVIDIA 研究團隊針對長時程自動研究代理的 harness 設計，把 context 與 skill 機制逐一拆開，在 MLE-Bench 與 KernelBench 上以三款模型對照 recency-truncation 基線測試。結果顯示，分開記錄每一次嘗試比滾動摘要更有效。",
+      "facets": {
+        "research_problem": "長時程自動研究代理的 harness 設計缺乏系統性比較，難以判斷哪個上下文或技能機制真的有用。",
+        "core_method": "把 context 與 skill 機制逐一拆開，對照 recency-truncation 基線，在 MLE-Bench 與 KernelBench 上用三款模型測試。",
+        "results": "分開記錄每一次嘗試的表現優於滾動摘要；原文未提供具體數據。",
+        "implication": "開發自動研究代理時，保留完整嘗試紀錄比壓縮摘要更值得；但結論綁定特定 benchmark 與模型，跨領域仍需驗證。"
+      },
+      "category": "research",
+      "source": "dair-ai Top AI Papers of the Week (November 23 - November 29) - 2026",
+      "url": "https://academy.dair.ai/papers/demystifying-the-autoresearch-harness-how-context-and-skills-shape-self-evolving-2611.28244",
+      "original_title": "Autoresearch Harness Design"
+    },
+    {
+      "id": 48,
+      "title": "讓模型把任務軌跡變成可重用經驗知識",
+      "brief": "把過去任務軌跡轉成自由文本知識，提升後續任務表現",
+      "summary": "研究團隊探討「經驗知識累積」：把先前的任務軌跡轉換成可重用的自由文本知識，用來改善後續任務表現。論文指出，單靠記憶機制或固定工作流程並不足夠，還需要把經驗整理成可再利用的知識。",
+      "facets": {
+        "research_problem": "模型難以從一連串任務中持續累積經驗，單靠記憶 harness 或固定工作流程仍不夠。",
+        "core_method": "把過去的任務軌跡轉換成自由文本的可重用經驗知識，再回饋到後續任務的執行。",
+        "results": "研究顯示記憶機制與工作流程單獨使用不足，需搭配經驗知識累積；原文未提供具體數據。",
+        "implication": "代理開發者可以把「事後檢討」寫成可檢索的經驗文本；但知識品質與檢索策略會決定實際成效。"
+      },
+      "category": "research",
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "url": "https://arxiv.org/abs/2612.06319v1",
+      "original_title": "Learning to Learn Experiential Knowledge"
+    },
+    {
+      "id": 54,
+      "title": "浮水印恐干擾 LLM 不確定性量化",
+      "brief": "水印改變選 token 方式，幻覺偵測信心分數可能失準",
+      "summary": "論文指出，監管日益要求為 LLM 生成文字加上水印，但水印會改變模型選擇 token 的方式，連帶影響以 token 機率、自一致性或自我評估為基礎的不確定性量化。這讓同時要求水印與幻覺偵測的產品出現方法衝突。",
+      "facets": {
+        "research_problem": "現行不確定性量化靠 token 機率、取樣自一致性或模型自評來偵測幻覺，但水印會改變模型選 token 的行為。",
+        "core_method": "分析水印對各類不確定性量化方法的干擾，檢視監管同時要求水印與可靠幻覺偵測時的衝突。",
+        "results": "研究指出水印會削弱不確定性量化的可靠性；原文未提供具體數據。",
+        "implication": "若產品同時要加水印與幻覺偵測，需重新校正信心分數；限制是不同水印與 UQ 方法組合的表現可能不同。"
+      },
+      "category": "research",
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "url": "https://arxiv.org/abs/2612.06243v1",
+      "original_title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs"
+    },
+    {
+      "id": 59,
+      "title": "DDMD-V 把離散擴散蒸餾成單步影片生成",
+      "brief": "把多次迭代壓成一次前向，瞄準低延遲互動影片",
+      "summary": "DDMD-V 研究把均勻離散擴散模型蒸餾成單步影片生成器。離散擴散雖是視覺生成的競爭方案，但高品質輸出仍依賴多次迭代，影片又涉及數萬個類別變數，壓縮成單次前向特別困難。",
+      "facets": {
+        "research_problem": "離散擴散影片生成品質雖好，但需多次迭代，難以用在低延遲的互動式影片應用。",
+        "core_method": "把均勻離散擴散模型蒸餾成單步生成器，將數萬個類別變數的取樣壓進一次前向傳遞。",
+        "results": "目標是單次前向即可生成影片；原文未提供具體數據。",
+        "implication": "有助於即時影片生成與互動應用，但單步蒸餾通常在多樣性與細節上仍有取捨。"
+      },
+      "category": "research",
+      "source": "arXiv 機器學習 (cs.LG)",
+      "url": "https://arxiv.org/abs/2612.06298v1",
+      "original_title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator"
+    },
+    {
+      "id": 65,
+      "title": "不是每個 token 都該用 Softmax",
+      "brief": "在 Softmax 與線性注意力之間找記憶體與品質平衡",
+      "summary": "論文檢討 Softmax 注意力與線性注意力的取捨：前者用指數核、快取所有 token，記憶體隨長度線性成長；後者用線性核把過去壓成固定大小狀態，卻犧牲部分精度。研究探討是否有介於兩端、不必對每個 token 都套 Softmax 的做法。",
+      "facets": {
+        "research_problem": "Softmax 注意力需快取所有 token，記憶體隨序列長度線性成長；線性注意力雖有固定狀態，卻在比較精度上吃虧。",
+        "core_method": "檢討「每個 token 都套 Softmax」的必要性，設計介於指數核與線性核之間的注意力機制，兼顧記憶體與品質。",
+        "results": "原文未提供具體數據。",
+        "implication": "對長上下文推論的記憶體成本有直接幫助，但實際加速幅度與品質取捨仍需看實作與硬體條件。"
+      },
+      "category": "research",
+      "source": "arXiv 機器學習 (cs.LG)",
+      "url": "https://arxiv.org/abs/2612.06276v1",
+      "original_title": "Not Every Token Deserves Softmax"
+    },
+    {
+      "id": 70,
+      "title": "zeroclaw：跨平台全自主 AI 助理基礎設施",
+      "brief": "Rust 打造、可部署任何平台、元件可替換",
+      "summary": "zeroclaw 是一套快速、輕量、全自主的 AI 個人助理基礎設施，主打跨作業系統與平台部署，任何元件都能替換。專案以 Rust 撰寫，在 GitHub 上已累積超過 3.3 萬顆星。",
+      "facets": {
+        "problem": "想要可自行部署、可替換元件的個人 AI 助理，但現成方案常綁定特定平台、體積龐大。",
+        "method": "以 Rust 打造輕量、跨 OS 與平台的自主助理基礎設施，模型與工具等元件皆可替換。",
+        "usage": "從 GitHub 取得專案，依所在平台部署後，再換上自己要的模型與工具。",
+        "advantage": "部署自由度高、體積小，適合自架、實驗與二次開發。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/zeroclaw-labs/zeroclaw",
+      "original_title": "zeroclaw-labs/zeroclaw"
+    },
+    {
+      "id": 71,
+      "title": "VoiceStudio：全本地開源版 ElevenLabs",
+      "brief": "聲音克隆、配音、轉錄到有聲書，支援 646 種語言",
+      "summary": "VoiceStudio 是開源、完全在地端執行的 ElevenLabs 替代方案，涵蓋聲音克隆、聲音設計、影片配音、聽寫、轉錄與有聲書製作，支援 646 種語言。對在意音訊隱私與訂閱成本的創作者很有吸引力。",
+      "facets": {
+        "problem": "商用語音服務好用，但需付費訂閱，且音訊必須上傳雲端，隱私與成本都是顧慮。",
+        "method": "以開源模型在地端完成聲音克隆、聲音設計、配音、聽寫與轉錄，並支援 646 種語言。",
+        "usage": "從 GitHub 安裝專案，在本機載入模型後即可開始克隆與生成語音。",
+        "advantage": "資料不出本地、無訂閱費，長音檔與多語內容的製作成本大幅降低。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "original_title": "debpalash/VoiceStudio"
+    },
+    {
+      "id": 72,
+      "title": "avoid-ai-writing：一鍵洗掉 AI 寫作味",
+      "brief": "審核並改寫內容，移除 AI 寫作特徵",
+      "summary": "avoid-ai-writing 是一個技能型專案，能審核並改寫內容、移除 AI 寫作常見的樣板痕跡，可搭配 Claude Code、OpenClaw、Codex、Hermes 等代理使用。對編輯與內容團隊來說，是降低「AI 味」的實用工具。",
+      "facets": {
+        "problem": "AI 產出的文字常有明顯樣板腔與固定句式，人工逐句改寫相當耗時。",
+        "method": "以技能形式審核內容、標記 AI 寫作特徵，並針對問題段落改寫。",
+        "usage": "安裝到 Claude Code、Codex 等支援的代理後，對稿件執行審核與改寫。",
+        "advantage": "能快速降低 AI 味，同時保留原本語氣與事實，適合編輯與行銷流程。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "original_title": "conorbronsdon/avoid-ai-writing"
+    },
+    {
+      "id": 73,
+      "title": "NVIDIA/skills：把 NVIDIA 工作流裝進代理",
+      "brief": "物理 AI、機器人、模擬、CUDA 與 RAG 技能一次裝好",
+      "summary": "NVIDIA 釋出 Agent Skills 與外掛，可安裝進 Claude Code、Codex 等編碼代理，直接執行物理 AI、機器人、模擬、CUDA 與 RAG 等端到端工作流。等於把 NVIDIA 產品線的操作知識封裝成代理可呼叫的技能。",
+      "facets": {
+        "problem": "要用代理跑 NVIDIA 的物理 AI、機器人模擬、CUDA 與 RAG 工作流，往往得自己拼指令與範例。",
+        "method": "由 NVIDIA 提供 Agent Skills 與外掛，把各產品的操作流程與範例封裝成可呼叫技能。",
+        "usage": "安裝到 Claude Code、Codex 等編碼代理後，直接呼叫對應技能執行工作流。",
+        "advantage": "減少查文件與試錯時間，讓代理一次跑完從設定到執行的完整流程。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/NVIDIA/skills",
+      "original_title": "NVIDIA/skills"
+    },
+    {
+      "id": 74,
+      "title": "codex-slides：在 Codex 裡做原生視覺簡報",
+      "brief": "4 到 5 分鐘產出 10 張以上全畫布投影片",
+      "summary": "codex-slides 是在 Codex 中運作的開源 AI 簡報工作室，每張投影片都是完整視覺畫布，Fast mode 會平行渲染各頁，約 4 到 5 分鐘可產出 10 張以上高品質投影片。流程從研究、大綱、風格、渲染、編輯到輸出 PDF／PPTX 全程可即時檢視。",
+      "facets": {
+        "problem": "做簡報常卡在排版與視覺設計，多數 AI 簡報工具還需要 API key，輸出格式也受限。",
+        "method": "在 Codex 內建簡報工作室，以圖像原生畫布逐頁生成，Fast mode 平行渲染，流程涵蓋研究、大綱、風格到輸出。",
+        "usage": "在 Codex 環境開啟專案，輸入主題後依流程產生簡報，再匯出 PDF 或 PPTX。",
+        "advantage": "約 4 到 5 分鐘就能產出 10 張以上高品質投影片，且全程可即時檢視與修改。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/nexu-io/codex-slides",
+      "original_title": "nexu-io/codex-slides"
+    }
+  ],
+  "model": "openrouter:particle-ai/particle-1:free",
+  "date": "2026-12-05",
+  "warnings": [],
+  "failed_sources": [
+    "VentureBeat AI",
+    "Hacker News 熱門 AI 討論"
+  ]
+}
