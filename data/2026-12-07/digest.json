@@ -1,0 +1,331 @@
+{
+  "headline": "蘋果傳打造 AI 代理商店，加州立法要真人客服把關",
+  "items": [
+    {
+      "id": 2,
+      "title": "蘋果傳為 AI 代理打造專屬 App Store",
+      "brief": "彭博指蘋果可能為第三方 AI 代理開專屬商店區，甚至整合進 Siri。",
+      "summary": "彭博記者 Mark Gurman 指出，蘋果除了可能讓第三方 AI 代理服務在 App Store 擁有獨立分類，也可能進一步把它們打包整合進 Siri。蘋果正努力把 Siri 改造成具備完整代理能力的聊天機器人，並串接外部服務。這意味著「代理」可能成為手機上的新分發單位，而不只是單一 App。",
+      "facets": {
+        "event": "彭博專欄指出，蘋果可能為第三方 AI 代理服務設立專屬的 App Store 區塊，甚至更進一步把它們整合進 Siri。",
+        "background": "蘋果正把 Siri 改造成全代理式聊天機器人，並計畫串接第三方服務；外界原本只推測會有一個獨立分類。",
+        "impact": "對開發者來說，代理將成為新的上架與導流管道；對 Google、OpenAI 等助理陣營則形成平台層級的競爭。",
+        "outlook": "值得觀察實際推出時程、上架審核與抽成規則，以及第三方代理能否取得系統層權限。"
+      },
+      "category": "company",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "original_title": "Apple could build an App Store for AI agents"
+    },
+    {
+      "id": 3,
+      "title": "加州立法：2027 起大企業須提供真人客服",
+      "brief": "加州 AB 1609 要求年營收逾 5 億美元企業提供真人客服選項。",
+      "summary": "加州《真人客服權法案》（AB 1609）已由州長 Gavin Newsom 簽署，2027 年 1 月 1 日生效，要求全美年營收超過 5 億美元的大型私人企業，對加州消費者提供真人電話或線上客服。立法背景是消費者長期被困在 AI 客服迴圈、無法轉接真人。這是少見直接針對 AI 客服體驗的強制規範。",
+      "facets": {
+        "event": "加州 AB 1609 於 2026 年 9 月 28 日簽署成法，2027 年 1 月 1 日上路，年營收逾 5 億美元的企業須對加州消費者提供真人客服管道。",
+        "background": "消費者反映被 AI 客服困住、找不到真人，各州開始以立法方式要求企業保留人工選項。",
+        "impact": "大型企業須重新配置客服人力與 AI 分流設計，AI 客服供應商也得內建「轉真人」機制。",
+        "outlook": "觀察其他州是否跟進、適用門檻與罰則細節，以及企業如何舉證合規。"
+      },
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/181057",
+      "original_title": "加州新法要求2027年起大型企業必須提供消費者真人客服"
+    },
+    {
+      "id": 13,
+      "title": "Netflix 公開 GlowNet，8-bit 影片升 4K HDR",
+      "brief": "Netflix 揭露 AI 修復技術 GlowNet，把低畫質壓縮影片升級為 16-bit 4K HDR。",
+      "summary": "Netflix 公開最新 AI 影像修復技術 GlowNet，主打把低畫質、經壓縮的 8-bit 影片，提升為專業級 16-bit 4K HDR 素材。串流平台片庫裡大量老片與低規格內容，重製成本一向高昂。這類技術若成熟，等於讓舊片庫重新具備變現價值。",
+      "facets": {
+        "event": "Netflix 公開名為 GlowNet 的 AI 影像修復技術，可將壓縮過的 8-bit 影片轉為 16-bit 4K HDR 素材。",
+        "background": "串流平台擁有大量老片與低畫質內容，傳統人工修復曠日廢時，AI 修復成為片庫再利用的手段。",
+        "impact": "對影視後製與修復產業形成替代壓力，也牽動老片重製的畫質倫理與著作權討論。",
+        "outlook": "觀察 Netflix 是否對外授權此技術、實際成品是否出現過度平滑的「AI 感」，以及其他平台是否跟進。"
+      },
+      "category": "company",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/07/netflix-glownet-announced/",
+      "original_title": "Netflix 公開 GlowNet AI 影像修復技術，低畫質 8-bit 影片直上專業級 16-bit 4K HDR 素材"
+    },
+    {
+      "id": 16,
+      "title": "F5 斥 7 億美元併 Zenity，補 AI 代理防護",
+      "brief": "F5 以約 7 億美元收購以色列資安新創 Zenity，強化 AI 代理行為分析。",
+      "summary": "F5 於 12 月 3 日宣布以約 7 億美元併購以色列資安新創 Zenity，目的是強化 AI 代理的行為分析與執行階段防護能力。交易仍須主管機關核准，預計在 F5 2027 會計年度第二季完成。這反映企業開始把「代理做了什麼」視為新的資安邊界。",
+      "facets": {
+        "event": "F5 於 12 月 3 日宣布以約 7 億美元併購 Zenity，補強 AI 代理行為分析與執行階段防護，預計 2027 會計年度第二季完成。",
+        "background": "企業大量部署會自主呼叫 API 與工具的 AI 代理，傳統邊界防護難以掌握其行為軌跡。",
+        "impact": "代理安全成為資安併購新戰場，F5 從應用交付延伸至代理治理，與端點、雲端安全廠商正面交鋒。",
+        "outlook": "觀察監管核准進度、產品整合時程，以及 CrowdStrike、Palo Alto 等對手是否跟進收購。"
+      },
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/181050",
+      "original_title": "F5將斥資7億美元併購Zenity，強化AI代理行為分析與執行階段防護能力"
+    },
+    {
+      "id": 18,
+      "title": "高通 25.74 億收購見臻，補眼動追蹤",
+      "brief": "經濟部核准高通以約 25.74 億元收購台灣眼動追蹤新創見臻全數股份。",
+      "summary": "經濟部投資審議會 12 月 4 日核准高通以約新台幣 25.74 億元，取得台灣眼動追蹤新創見臻科技全數股份。見臻 10 月才加入高通合作夥伴計畫，產品以 Snapdragon XR 平台為運算基礎，主攻 AR/VR 與 AI 眼鏡。眼動追蹤被視為 AI 眼鏡互動的關鍵拼圖。",
+      "facets": {
+        "event": "經濟部投審會於 12 月 4 日核准高通以約新台幣 25.74 億元收購見臻科技全數股份。",
+        "background": "見臻 10 月才加入高通合作夥伴計畫，其眼動追蹤方案以 Snapdragon XR 平台為運算基礎，主攻 AR/VR 與 AI 眼鏡。",
+        "impact": "高通藉此補齊晶片加演算法的整包方案，強化對 AI 眼鏡客戶的吸引力，也讓台灣在 XR 供應鏈的角色受到關注。",
+        "outlook": "觀察見臻團隊是否留在台灣、眼動追蹤是否納入下一代 XR 參考設計，以及 Meta、蘋果等陣營的對應布局。"
+      },
+      "category": "company",
+      "source": "INSIDE",
+      "url": "https://www.inside.com.tw/article/43107-qualcomm-acquires-ganzin-technology-nt2574-billion-eye-tracking-xr-ai-glasses",
+      "original_title": "高通以約新台幣 25.74 億元收購見臻科技，補上 AI 眼鏡的眼動追蹤拼圖"
+    },
+    {
+      "id": 26,
+      "title": "Game-Anything：把遊戲變成代理學習場",
+      "brief": "HKUDS 開源專案主張讓代理透過玩遊戲學習通用能力。",
+      "summary": "GitHub 專案 Game-Anything 由 HKUDS 推出，主軸是「Play Games. Learn Anything」，把遊戲當成代理累積能力的互動環境。目前專案約 900 顆星，屬於早期但受關注的嘗試。對想研究代理泛化能力的人來說，是可直接下載實驗的起點。",
+      "facets": {
+        "problem": "代理訓練常綁死在單一任務上，缺乏能持續累積、可遷移到新任務的學習環境。",
+        "method": "以遊戲作為互動場域，讓模型在遊玩過程中產生訓練訊號與可複用的經驗（具體演算法細節原文未詳述）。",
+        "usage": "從 GitHub 取得 HKUDS/Game-Anything，依 README 安裝環境後，在支援的遊戲上執行訓練或推論。",
+        "advantage": "提供把遊戲當通用學習場的開放框架，方便研究者比較不同代理的學習效率與泛化表現。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "original_title": "HKUDS/Game-Anything"
+    },
+    {
+      "id": 31,
+      "title": "MRNote：整合 Office 編輯的 AI 工作區",
+      "brief": "MRNote 把寫作、繪圖、規劃與 Word、Excel、PPT、PDF 編輯收進單一 AI 工作區。",
+      "summary": "MRNote 是一個新一代 AI 工作區，把寫作、繪圖、規劃，以及真正的 Word、Excel、PowerPoint 與 PDF 編輯整合在一起。它建立在開源編輯器之上，支援協作，並源自已有 5,000 多顆星的 MR Office。對不想在 Notion、Miro 與 Office 之間來回搬檔案的人是直接替代方案。",
+      "facets": {
+        "problem": "寫作、繪圖、規劃與 Office 文件編輯散落在多個工具，AI 助理難以跨工具協作，檔案要不斷搬移。",
+        "method": "以開源編輯器為底座，把文字、繪圖、規劃與 Word、Excel、PowerPoint、PDF 編輯整合進單一工作區，並加入協作能力。",
+        "usage": "從 GitHub 取得 mrnote-ai/MRNote，依專案說明自架部署即可開始使用。",
+        "advantage": "同一份內容不必在多個工具間轉檔，且可自行部署、掌握資料存放位置。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "original_title": "mrnote-ai/MRNote"
+    },
+    {
+      "id": 37,
+      "title": "pawn：0.94M 參數西洋棋模型不靠搜尋",
+      "brief": "僅 0.94M 參數的西洋棋 transformer，不用搜尋就在 DeepMind 謎題基準拿 74.6%。",
+      "summary": "開發者 d3xvn 釋出 pawn，一個僅 0.94M 參數的西洋棋 transformer，完全不靠搜尋就能下棋，並在 DeepMind 的棋局謎題基準上取得 74.6% 成績。傳統棋類引擎高度依賴搜尋與算力，這個專案反過來驗證小模型純推理的能耐。對研究推理與基準測試的人是輕量參考基線。",
+      "facets": {
+        "problem": "西洋棋引擎長期依賴搜尋與大量算力，難以判斷模型本身是否真的「懂棋」。",
+        "method": "以僅 0.94M 參數的 transformer 直接從盤面預測走法，過程中不做任何搜尋。",
+        "usage": "從 GitHub 取得 d3xvn/pawn 的模型與程式碼，載入盤面做推論，或自行重現其基準測試。",
+        "advantage": "模型極小、推論成本低，適合當作棋類推理研究與 benchmark 的對照基線。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/d3xvn/pawn",
+      "original_title": "d3xvn/pawn"
+    },
+    {
+      "id": 40,
+      "title": "Open-Higgsfield：240+ 模型的開源影音工作室",
+      "brief": "MIT 授權的開源影音工作室，整合 240 多個模型並支援 CLI 與 MCP。",
+      "summary": "Open-Higgsfield 是商用平台 Higgsfield 的免費開源替代品，整合 Seedance、Kling、Veo、FLUX、Wan、MiniMax 等 240 多個模型，涵蓋影像、影片與音訊生成。它內建 AI 代理與廣告、短影音工作室，提供 CLI 與 MCP 介面，可自架或跑在自己的 GPU 上，採 MIT 授權。",
+      "facets": {
+        "problem": "商用 AI 影音生成平台多要訂閱、素材得上傳雲端，成本與隱私難以兼顧。",
+        "method": "開源整合 240 多個生成模型與代理流程，提供 CLI 與 MCP 介面，讓使用者自架或在本機 GPU 執行。",
+        "usage": "從 GitHub 取得 synvia-corp/Open-Higgsfield，依說明自架，或透過 CLI、MCP 接上既有代理工作流。",
+        "advantage": "免訂閱、可自由換模型、資料留在本地，並能讓編碼代理直接呼叫生成流程。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/synvia-corp/Open-Higgsfield",
+      "original_title": "synvia-corp/Open-Higgsfield"
+    },
+    {
+      "id": 41,
+      "title": "persona-loop：用盲審迴圈調出真人語氣",
+      "brief": "生成數百條樣本、代理盲審、再改人設，循環把 AI 角色調得像人。",
+      "summary": "persona-loop 是一個把 AI 角色人設調到「像人在說話」的 skill：先大量生成數百條對話樣本，交由代理盲審評分，再回頭修改人設，如此循環迭代。它把過去靠手工試錯的語氣調整，變成可重複執行的流程。適合做角色扮演、客服人格或遊戲 NPC 的團隊。",
+      "facets": {
+        "problem": "AI 角色講話常有明顯「AI 味」，人設寫得再細也很難調出自然的人類語氣。",
+        "method": "生成數百條樣本後由代理盲審評分，再依結果修改人設，形成反覆迭代的迴圈。",
+        "usage": "依專案提供的 skill 設定，接上自己的模型與角色設定，執行迭代流程即可。",
+        "advantage": "把語氣調整從人工試錯變成可重複的流程，角色對話更接近真人。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/Eas00000n/persona-loop",
+      "original_title": "Eas00000n/persona-loop"
+    },
+    {
+      "id": 61,
+      "title": "MiniMax 稀疏注意力 2 主打硬體效率",
+      "brief": "MiniMax 指出稀疏注意力省 FLOPs 不等於加速，關鍵在 GPU 上的計算與記憶體編排。",
+      "summary": "MiniMax 發表 Sparse Attention 2，直指稀疏注意力雖能壓低理論 FLOPs，但在現代 GPU 上，實際效率取決於矩陣單元算術強度、特殊函式吞吐，以及計算、通訊與記憶體存取的編排。論文主張要在前沿規模真正做到長上下文加速，必須從硬體效率著手重新設計。這對長上下文模型的服務成本有直接意義。",
+      "facets": {
+        "research_problem": "稀疏注意力只降低理論 FLOPs，端到端卻未必變快，因為 GPU 上的算術強度、特殊函式吞吐與記憶體搬移才是瓶頸。",
+        "core_method": "重新編排稀疏注意力的計算、通訊與記憶體存取，讓長上下文在前沿規模下真正對應到硬體效率。",
+        "results": "原文未提供具體數據。",
+        "implication": "對長上下文模型的推論成本與部署有直接影響；限制是效益高度綁定特定 GPU 與核心實作。"
+      },
+      "category": "research",
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "url": "https://arxiv.org/abs/2612.07395v1",
+      "original_title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale"
+    },
+    {
+      "id": 58,
+      "title": "非同步代理投毒：記憶演化成攻擊面",
+      "brief": "研究指出代理靠記憶自我演化，記憶一旦被污染，錯誤會持續放大。",
+      "summary": "論文探討「非同步代理投毒」：LLM 代理在部署期間透過記憶演化自我改進，把過去任務的經驗寫進記憶並影響後續推論。研究指出，這樣的機制也讓攻擊者有機可乘，可在不同時間點注入惡意內容。這對所有採用持久記憶的代理系統都是直接警訊。",
+      "facets": {
+        "research_problem": "代理靠記憶演化自我改進，但記憶若被污染，錯誤會被反覆放大，且難以在事後察覺。",
+        "core_method": "提出非同步的代理投毒攻擊，針對記憶演化機制在部署期間分批注入惡意內容。",
+        "results": "原文未提供具體數據。",
+        "implication": "自演化代理需加入記憶來源追蹤與驗證機制；限制是攻擊條件與防禦效果仍待實測驗證。"
+      },
+      "category": "research",
+      "source": "arXiv 機器學習 (cs.LG)",
+      "url": "https://arxiv.org/abs/2612.06851v1",
+      "original_title": "Asynchronous Agentic Poisoning"
+    },
+    {
+      "id": 45,
+      "title": "GroundTeX 從 PDF 編譯流程產出忠實訓練資料",
+      "brief": "文件解析模型常漏內容、亂序、公式失真，問題其實出在既有標註管線。",
+      "summary": "許多文件解析模型以大量 arXiv 論文訓練，實際解析科學文件時卻常漏掉內容、打亂閱讀順序、弄壞公式與表格。GroundTeX 指出，這些錯誤很多早已存在於前處理管線從 LaTeX 原始碼衍生的標註中。研究改從帶標籤的 PDF 編譯流程產生忠實訓練資料。",
+      "facets": {
+        "research_problem": "文件解析模型在科學文件上常漏內容、順序錯亂、公式與表格失真，而部分錯誤其實源自既有標註管線。",
+        "core_method": "改從帶標籤的 PDF 編譯流程產生訓練資料，讓標註與原始 LaTeX 結構保持一致。",
+        "results": "原文未提供具體數據。",
+        "implication": "可提升科學文件解析與 RAG 前處理品質；限制是流程依賴 LaTeX 來源，對純掃描 PDF 未必適用。"
+      },
+      "category": "research",
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "url": "https://arxiv.org/abs/2612.07483v1",
+      "original_title": "GroundTeX: From Tagged PDF Compilation to Faithful Training Data for Document Parsing"
+    },
+    {
+      "id": 63,
+      "title": "AR 轉區塊擴散失敗，問題出在錨點",
+      "brief": "把自迴歸模型轉成區塊擴散模型會結構性失敗，原因是開頭 token 失去錨定。",
+      "summary": "區塊擴散語言模型被視為可平行生成、不受固定 token 順序限制的新路線。論文指出，把預訓練自迴歸檢查點轉成區塊擴散模型時，存在一種結構性失敗模式：標準區塊擴散讓最前面的 token 失去錨定，導致生成品質崩壞。研究據此提出對應的修正方向。",
+      "facets": {
+        "research_problem": "把預訓練自迴歸模型轉成區塊擴散模型時會出現結構性失敗，生成品質不穩定。",
+        "core_method": "定位出失敗來自標準區塊擴散讓前段 token 失去錨定，並據此設計保留錨點的轉換方式。",
+        "results": "原文未提供具體數據。",
+        "implication": "對想用擴散做平行解碼、复用既有 AR 權重的團隊提供遷移指引；限制是仍需大規模實驗驗證。"
+      },
+      "category": "research",
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "url": "https://arxiv.org/abs/2612.07364v1",
+      "original_title": "Autoregressive-to-Block-Diffusion Transfer Needs Its Anchor"
+    },
+    {
+      "id": 43,
+      "title": "集體圖靈測試：多人討論中代理仍被識破",
+      "brief": "一對一已難分辨，但在多人政治討論裡，人類仍能認出 LLM 代理。",
+      "summary": "過去研究顯示，LLM 代理在一對一文字對話中越來越難被識破。這篇論文把圖靈測試延伸到多方討論，設計「集體圖靈測試」，讓受試者判斷多人政治討論中哪些參與者是 LLM 代理。結果顯示，在多方情境下參與者通常仍能辨識出代理。這對用 LLM 模擬線上輿論的研究是重要提醒。",
+      "facets": {
+        "research_problem": "一對一圖靈測試中代理已難被識破，但多方討論情境下的模擬品質是否足夠，仍缺乏系統性檢驗。",
+        "core_method": "設計集體圖靈測試，讓受試者在多人政治討論中判斷哪些參與者是 LLM 代理。",
+        "results": "原文未提供具體數據，摘要僅指出參與者一般能識別出代理。",
+        "implication": "用 LLM 模擬民調或焦點團體的研究需更謹慎；限制是結論綁定特定政治議題與平台情境。"
+      },
+      "category": "research",
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "url": "https://arxiv.org/abs/2612.07527v1",
+      "original_title": "Can Humanized Multi-Agent Systems Simulate Online Political Discussion? Evidence from a Collective Turing Test"
+    },
+    {
+      "id": 67,
+      "title": "holaOS：企業可自建的開源代理工作區",
+      "brief": "開源代理工作區，串接 100 多種系統與共享記憶，資料留在本地。",
+      "summary": "holaOS 是一個企業可自行打造的開源代理工作區，能接上既有系統，內建 100 多種整合、MCP、聊天工具、App、瀏覽器與本機檔案，並共用記憶。它支援 Claude Code、Codex 等任意代理與任意模型，也可自帶 API key，主打本地優先、資料不離開自家機器。",
+      "facets": {
+        "problem": "企業想用代理串接內部系統，卻卡在資料不能上雲、工具整合零散、每個代理各自為政。",
+        "method": "以開源工作區整合 100 多種系統與 MCP，提供共享記憶層，並允許自帶模型與 API key。",
+        "usage": "從 GitHub 取得 holaboss-ai/holaOS，依說明在自家環境部署，再逐一接上現有系統。",
+        "advantage": "本地優先讓資料不出門，且可混用不同代理與模型，不必被單一供應商綁死。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/holaboss-ai/holaOS",
+      "original_title": "holaboss-ai/holaOS"
+    },
+    {
+      "id": 68,
+      "title": "awesome-hermes-agent：Hermes 代理資源總覽",
+      "brief": "針對 Nous Research Hermes Agent 的獨立資源目錄，收錄技能、外掛與記憶方案。",
+      "summary": "awesome-hermes-agent 是 Nous Research 開源 Hermes Agent 的獨立資源目錄，整理可用的技能、外掛、記憶供應器、工具、介面與教學指南。對剛接觸 Hermes Agent、想快速找到可用元件的人是實用入口。專案目前已累積超過 6,000 顆星。",
+      "facets": {
+        "problem": "Hermes Agent 生態元件散落各處，新手難以判斷哪些技能、外掛與記憶方案真的可用。",
+        "method": "以社群維護的目錄形式，分類整理技能、外掛、記憶供應器、工具、介面與指南。",
+        "usage": "直接瀏覽 GitHub 上的 0xNyk/awesome-hermes-agent，依分類挑選需要的元件再回到對應專案。",
+        "advantage": "省下自行搜尋與試錯的時間，也能快速看出生態目前缺哪一塊。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/0xNyk/awesome-hermes-agent",
+      "original_title": "0xNyk/awesome-hermes-agent"
+    },
+    {
+      "id": 69,
+      "title": "caveman：幫編碼代理省 token 的本機代理",
+      "brief": "用更少 token 產出更短回答與更小工具輸出，原始內容仍可還原。",
+      "summary": "caveman 是一個給編碼代理使用的 skill 加本機代理，訴求「能用少 token 就別用多 token」：讓代理回答更短、工具輸出更精簡，同時保留每個原始內容的可還原性。專案星數已超過 12 萬，反映開發者對代理 token 成本的痛感。適合長 session 或大量工具呼叫的工作流。",
+      "facets": {
+        "problem": "編碼代理在長對話與大量工具呼叫下 token 消耗驚人，成本與延遲都隨之上升。",
+        "method": "以 skill 搭配本機代理壓縮代理回答與工具輸出，同時保留原始內容以便還原。",
+        "usage": "從 GitHub 取得 JuliusBrussee/caveman，依說明在本機啟動代理並接到既有編碼代理設定。",
+        "advantage": "在不犧牲可追溯性的前提下降低 token 用量，長 session 的成本與速度都更可控。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "original_title": "JuliusBrussee/caveman"
+    },
+    {
+      "id": 70,
+      "title": "Apache Maka：留下完整執行紀錄的代理工作區",
+      "brief": "Apache 孵化中的高效能代理工作區，完整記錄代理做過的每件事。",
+      "summary": "Apache Maka（孵化中）是一個高效能的代理工作區，主打完整記錄代理執行過的每一件事。在代理開始自主呼叫工具、修改檔案的場景裡，可追溯的執行紀錄是除錯與稽核的基礎。專案已進入 Apache 孵化器，目前約 6,000 顆星。",
+      "facets": {
+        "problem": "代理自主執行多步任務後，往往難以回溯它到底做了什麼，除錯與稽核都缺依據。",
+        "method": "以工作區形式完整記錄代理的執行軌跡，並以高效能為設計目標。",
+        "usage": "從 GitHub 取得 apache/maka，依專案說明部署工作區，再把代理接上執行。",
+        "advantage": "每一步都有紀錄可查，對需要合規或多人協作的代理部署特別有價值。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/apache/maka",
+      "original_title": "apache/maka"
+    },
+    {
+      "id": 71,
+      "title": "OpenMontage：開源代理式影片製作系統",
+      "brief": "12 條製作流程、100 多種工具、700 多份技能文件，把編碼助理變成影片工作室。",
+      "summary": "OpenMontage 號稱全球首個開源、代理式的影片製作系統，內含 12 條製作流程、100 多種工具，以及 700 多份代理技能與製作知識文件。它的做法是把 AI 編碼助理直接變成完整的影片製作工作室。對想用代理自動化影音流程的團隊，是少見的完整套件。",
+      "facets": {
+        "problem": "影片製作流程冗長且工具分散，代理即使能生成素材，也難以串成可交付的成品。",
+        "method": "以 12 條製作流程搭配 100 多種工具與 700 多份技能知識文件，把編碼助理組織成製作流水線。",
+        "usage": "從 GitHub 取得 OpenMontageInc/OpenMontage，依說明把技能與工具掛進慣用的 AI 編碼助理。",
+        "advantage": "把零散的生成工具收斂成可重複的製作流程，降低影音自動化的整合門檻。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/OpenMontageInc/OpenMontage",
+      "original_title": "OpenMontageInc/OpenMontage"
+    }
+  ],
+  "model": "openrouter:particle-ai/particle-1:free",
+  "date": "2026-12-07",
+  "warnings": [],
+  "failed_sources": [
+    "VentureBeat AI"
+  ]
+}

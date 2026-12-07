@@ -1,0 +1,749 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T03:43:45.243980+00:00",
+  "lookback_hours": 26,
+  "categories": {
+    "company": {
+      "name": "AI 科技公司新聞",
+      "items": [
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+          "published": "2026-12-06T21:42:49+00:00"
+        },
+        {
+          "category": "company",
+          "source": "The Verge AI",
+          "title": "Apple could build an App Store for AI agents",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+          "published": "2026-12-06T19:11:59+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "加州新法要求2027年起大型企業必須提供消費者真人客服",
+          "url": "https://www.ithome.com.tw/news/181057",
+          "summary": "為了解決消費者困在AI客服系統鬼打牆的問題，加州新法要求從2027年1月1日起，全美年營收超過5億美元的大型私人企業，需提供加州消費者真人電話或線上客服。 名為加州《真人客服權法案》（AB 1609）的新法是於2026年8月31日完成立法程序，2026年9月28日由州長Gavin Newsom簽署並正式公布為法律，正式生效日為2027年1月1日。",
+          "published": "2026-12-07T11:12:20+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "故意留漏洞給駭客偷，日本藝術家用 AI 造 6 億筆假個資反將黑市一軍",
+          "url": "https://infosecu.technews.tw/2026/12/07/ai-generates-fake-personal-information/",
+          "summary": "日本媒體藝術家半田壮玄（Sogen Handa）近日推出一項引發資安圈關注的作品：他以人工智慧（AI）生成約 […]",
+          "published": "2026-12-07T03:30:23+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "生成式 AI 帶來「智識債務，讓社會降低專業理解卻無人負責",
+          "url": "https://www.inside.com.tw/article/43111-noema-intellectual-debt-after-generative-ai-ward-cunningham-zittrain-accountability",
+          "summary": "愛爾蘭科克大學講師 James O'Sullivan 的長文，主張生成式 AI 讓知識工作累積「智識債務」，也就是未經理解就接受、使用的產出，並呼籲機構保留讓人練習與解釋的空間。",
+          "published": "2026-12-07T03:23:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+          "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+          "summary": "This was probably inevitable.",
+          "published": "2026-12-06T21:03:40+00:00"
+        },
+        {
+          "category": "company",
+          "source": "The Verge AI",
+          "title": "YouTube is demonetizing AI music",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+          "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
+          "published": "2026-12-06T16:21:15+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "比爾蓋茲呼籲新國會將AI列為最高優先事項，提出7項政策建議",
+          "url": "https://www.ithome.com.tw/news/181052",
+          "summary": "微軟共同創辦人比爾蓋茲（Bill Gates）上周六（12/5）發表致美國國會的公開信，呼籲明年1月上任的第120屆美國國會將因應AI列為最高優先事項，並提出7項跨黨派政策建議，涵蓋政府服務、就業保障、AI模型監管、兒童保護及國家安全等領域。",
+          "published": "2026-12-07T10:12:32+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "AI 自我改進衝支出？馬斯克：高速互連 GPU 租價飆",
+          "url": "https://technews.tw/2026/12/07/ai-self-improvement-spending-musk-gpu-rental-prices-spike/",
+          "summary": "隨著 AI 遞迴式自我改進（Recursive Self-Improvement，RSI）技術發展，對沖基金 […]",
+          "published": "2026-12-07T03:25:45+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "魔法就是想像！Anthropic 工程師：用 AI 代理的野心要放大 10 倍，關卡在如何驗證、決定與淘汰",
+          "url": "https://www.inside.com.tw/article/43110-addy-osmani-ambitious-agents-10x-100x-verification-kill-slop-scales",
+          "summary": "任職 Anthropic、負責 Claude Code 的工程師 Addy Osmani 在 X 發表長文，主張用現有模型就能挑戰 10 到 100 倍野心的目標，而瓶頸會從寫程式移到驗證成果、決定是否上線，以及砍掉不該留的功能。",
+          "published": "2026-12-07T02:17:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+          "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+          "published": "2026-12-06T20:29:22+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "Anthropic與OpenAI證實AI找出現行密碼學技術的數學弱點",
+          "url": "https://www.ithome.com.tw/news/181051",
+          "summary": "美國兩大AI模型開發商Anthropic與OpenAI周六（12/5）發布聯合聲明，證實兩家公司分別利用尚未發布的AI模型，發現部分用來保護網際網路安全的密碼學技術存在數學上的弱點，但並未影響後量子密碼學標準，也未對公眾構成立即威脅。",
+          "published": "2026-12-07T09:12:29+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "Netflix 公開 GlowNet AI 影像修復技術，低畫質 8-bit 影片直上專業級 16-bit 4K HDR 素材",
+          "url": "https://technews.tw/2026/12/07/netflix-glownet-announced/",
+          "summary": "Netflix 近日公開最新 AI 影像修復技術「GlowNet」，主打將低畫質、經壓縮的 8-bit 影片， […]",
+          "published": "2026-12-07T03:20:06+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "打造全天候 AI 代理人，Anthropic 拆解 5 個基本元件",
+          "url": "https://www.inside.com.tw/article/43109-anthropic-building-always-on-agents-guide-inbox-timers-memory-permissions-outbox",
+          "summary": "Anthropic 在 Claude 官方文章中說明如何打造全天候運作的 AI 代理人，並把架構拆成事件收件匣、計時器、記憶、權限與寄件匣 5 個基本元件，同時提供自行打造與 Claude Managed Agents 兩條路線。",
+          "published": "2026-12-07T00:40:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+          "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+          "published": "2026-12-06T16:32:36+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "F5將斥資7億美元併購Zenity，強化AI代理行為分析與執行階段防護能力",
+          "url": "https://www.ithome.com.tw/news/181050",
+          "summary": "應用程式及API交付與安全解決方案供應商F5於12月3日宣布將以約7億美元併購以色列資安新創公司Zenity，目的是強化AI代理的行為分析與執行階段防護能力。這起併購案仍須取得相關主管機關核准，並符合其他交易完成條件，預計於F5的2027會計年度第二季完成。",
+          "published": "2026-12-07T08:12:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "比爾蓋茲發公開信提 7 大建議，籲美新國會 100 天內立法管 AI",
+          "url": "https://technews.tw/2026/12/07/bill-gates-urges-congress-to-make-ai-its-chief-priority/",
+          "summary": "微軟（Microsoft）共同創辦人比爾蓋茲（Bill Gates）於 2026 年 12 月 4 日發表公開 […]",
+          "published": "2026-12-07T03:15:09+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "高通以約新台幣 25.74 億元收購見臻科技，補上 AI 眼鏡的眼動追蹤拼圖",
+          "url": "https://www.inside.com.tw/article/43107-qualcomm-acquires-ganzin-technology-nt2574-billion-eye-tracking-xr-ai-glasses",
+          "summary": "經濟部投資審議會 12 月 4 日核准高通以約新台幣 25.74 億元取得台灣眼動追蹤新創見臻科技全數股份。見臻 10 月才加入高通合作夥伴計畫，產品以 Snapdragon XR 平台為運算基礎，主攻 AR/VR 與 AI 眼鏡。",
+          "published": "2026-12-06T04:38:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "F5預測2027年資安趨勢，AI代理行為管控、密碼學敏捷性與預測式虛擬修補成焦點",
+          "url": "https://www.ithome.com.tw/news/181048",
+          "summary": "AI已從實驗階段快速走向正式部署，並逐漸成為企業核心營運的一環。資安業者F5發布2027年資安趨勢預測，認為企業既有的資安防護及治理機制將面臨新的挑戰，其中，AI代理的自主行為管控、密碼學敏捷性與預測式虛擬修補將成為重要議題。 F5最新的應用程式策略研究顯示，AI推論已成為企業核心營運的一環。平均而言，企業使用的應用程式已有近半數具備AI功能，或是以AI為核心設計。AI與AI代理相關的通訊流量在整體API與網路流量中的占比也快速攀升，將逐漸超過半數。",
+          "published": "2026-12-07T08:12:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "防 AI 晶片走私！路透 : 台美聯手追查「非法轉運」至中國",
+          "url": "https://technews.tw/2026/12/07/taiwan-us-chip-china/",
+          "summary": "台灣經濟部週日（6 日）晚間表示，正與美國主管機關合作，調查人工智慧（AI）伺服器疑似透過第三國非法轉運至中國 […]",
+          "published": "2026-12-07T03:12:50+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "Deloitte預測自動化防禦、AI代理安全及整合式資安平臺成2027資安投資重點",
+          "url": "https://www.ithome.com.tw/news/181045",
+          "summary": "國際專業服務機構Deloitte發布2027年科技、媒體與電信產業趨勢預測，",
+          "published": "2026-12-07T08:12:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "紐時：疑中國駭客用 AI 工具 Artex，入侵 CIA、FBI 與美國農業部",
+          "url": "https://infosecu.technews.tw/2026/12/07/china-is-already-using-ai-to-break-into-top-us-agencies-like-cia-and-fbi/",
+          "summary": "《紐約時報》（The New York Times）2026 年 12 月 4 日引述美國官員說法報導，與中國 […]",
+          "published": "2026-12-07T03:05:03+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "Anthropic 主要投資人 Skype 創辦人塔林警告，政府不管制 AI 人類恐數年內滅絕",
+          "url": "https://infosecu.technews.tw/2026/12/07/keep-ai-under-human-control-or-risk-extinction-anthropic-investor-warns/",
+          "summary": "Skype 共同創辦人、億萬富翁塔林（Jaan Tallinn）接受英國廣播公司（BBC）節目《Sunday […]",
+          "published": "2026-12-07T02:55:43+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "Google 地圖如何預測塞車？AI 結合匿名車速與政府資料算出最佳路線",
+          "url": "https://technews.tw/2026/12/07/how-google-maps-uses-ai-to-forecast-traffic/",
+          "summary": "Google 地圖（Google Maps）之所以能在行車途中即時判斷塞車狀況、調整路線與顯示到達時間，背後仰 […]",
+          "published": "2026-12-07T02:45:02+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "Perplexity 遭 AI 代理攻擊兩週，派出數百個防禦代理擋下",
+          "url": "https://infosecu.technews.tw/2026/12/07/how-perplexity-fought-off-an-ai-agent-attack-with-a-defensive-swarm/",
+          "summary": "AI 搜尋業者 Perplexity 執行長斯里尼瓦斯（Aravind Srinivas）2 日揭露，10 月 […]",
+          "published": "2026-12-07T02:40:32+00:00"
+        }
+      ]
+    },
+    "tools": {
+      "name": "AI 新工具",
+      "items": [
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "HKUDS/Game-Anything",
+          "url": "https://github.com/HKUDS/Game-Anything",
+          "summary": "Game-Anything: Play Games. Learn Anything",
+          "published": "2026-12-06T05:12:35+00:00",
+          "stars": 918,
+          "language": "JavaScript"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "nazribenla/jastxmarket",
+          "url": "https://github.com/nazribenla/jastxmarket",
+          "summary": "JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Trading Portal: https://www.jastxmarket.com/ |Born from the Core DNA of TradingView. Pioneering the AI Era of Global Quantitative Trading.",
+          "published": "2026-12-05T05:08:53+00:00",
+          "stars": 219,
+          "language": "TypeScript"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "ForceCarpenterHearth/freellmapi-hub",
+          "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+          "summary": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
+          "published": "2026-12-04T00:15:51+00:00",
+          "stars": 212,
+          "language": null
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "scarletdonorhovel/kiri-agent-extended",
+          "url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
+          "summary": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
+          "published": "2026-12-04T00:15:53+00:00",
+          "stars": 208,
+          "language": null
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "Beingmogutter/t3code-extended",
+          "url": "https://github.com/Beingmogutter/t3code-extended",
+          "summary": "Extended community fork of t3code — control Claude Code, Codex and other coding agents from any computer or phone, with extra profiles, themes and automation.",
+          "published": "2026-12-04T00:16:08+00:00",
+          "stars": 205,
+          "language": null
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "mrnote-ai/MRNote",
+          "url": "https://github.com/mrnote-ai/MRNote",
+          "summary": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+          "published": "2026-12-02T12:46:30+00:00",
+          "stars": 192,
+          "language": "TypeScript"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "bekov001/dsh-android",
+          "url": "https://github.com/bekov001/dsh-android",
+          "summary": "Native Android messenger client for DeepSeek Harness (DSH): pin sessions as named chats, no WebView, 2.8 MB APK, Kotlin + Compose",
+          "published": "2026-11-30T11:47:02+00:00",
+          "stars": 184,
+          "language": "Kotlin"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "NandhaKishorM/sthiti",
+          "url": "https://github.com/NandhaKishorM/sthiti",
+          "summary": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew. An open project on safe superintelligence from Embedding Space.",
+          "published": "2026-12-02T07:32:31+00:00",
+          "stars": 160,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "kuraneko1/gemini-desktop-commander-mcp",
+          "url": "https://github.com/kuraneko1/gemini-desktop-commander-mcp",
+          "summary": "Gemini に Desktop Commander を MCP 接続するための OAuth 認証プロキシと導入指南（トークン30日・リフレッシュ非ローテーション・承認ワンクリック化）",
+          "published": "2026-12-05T00:51:42+00:00",
+          "stars": 142,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "QuantGeekDev/awesome-ai-archviz",
+          "url": "https://github.com/QuantGeekDev/awesome-ai-archviz",
+          "summary": "A curated list of open-source and source-available AI tools for architectural visualization: photo → plan → 3D → render → walkthrough.",
+          "published": "2026-12-01T13:21:10+00:00",
+          "stars": 140,
+          "language": null
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "criptogus/juridico-open",
+          "url": "https://github.com/criptogus/juridico-open",
+          "summary": "Legislação brasileira versionada e skills abertas para agentes e bots jurídicos com fontes verificáveis",
+          "published": "2026-12-01T09:14:52+00:00",
+          "stars": 134,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "d3xvn/pawn",
+          "url": "https://github.com/d3xvn/pawn",
+          "summary": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+          "published": "2026-12-06T10:39:07+00:00",
+          "stars": 132,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "Dayaalamfarab1/open-higgsfield-ai-generator",
+          "url": "https://github.com/Dayaalamfarab1/open-higgsfield-ai-generator",
+          "summary": "Open Higgsfield AI Generator: Unified AI Image and Video Creation",
+          "published": "2026-11-30T18:55:32+00:00",
+          "stars": 119,
+          "language": "HTML"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "wahidmukhtar76/stable-diffusion-guide",
+          "url": "https://github.com/wahidmukhtar76/stable-diffusion-guide",
+          "summary": "Stable Diffusion Guide: A Well-Researched, Honest, and Explored Overview",
+          "published": "2026-11-30T19:41:02+00:00",
+          "stars": 118,
+          "language": "HTML"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "synvia-corp/Open-Higgsfield",
+          "url": "https://github.com/synvia-corp/Open-Higgsfield",
+          "summary": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+          "published": "2026-12-04T00:36:38+00:00",
+          "stars": 108,
+          "language": "JavaScript"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "Eas00000n/persona-loop",
+          "url": "https://github.com/Eas00000n/persona-loop",
+          "summary": "把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.",
+          "published": "2026-12-06T09:39:11+00:00",
+          "stars": 102,
+          "language": "Python"
+        }
+      ]
+    },
+    "research": {
+      "name": "ML / DL / NLP 新技術",
+      "items": [
+        {
+          "category": "research",
+          "source": "Hacker News 熱門 AI 討論",
+          "title": "LLM UI smells and how to avoid them",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 809 # Comments: 289",
+          "published": "2026-12-06T13:36:11+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "Can Humanized Multi-Agent Systems Simulate Online Political Discussion? Evidence from a Collective Turing Test",
+          "url": "https://arxiv.org/abs/2612.07527v1",
+          "summary": "Recent work asks whether people can tell humans from LLM-based agents on the basis of text alone, as in a Turing test. In one-on-one exchanges these agents increasingly pass undetected, but in the Collective Turing Test, which extends the paradigm to multi-party discussions, participants have generally been able to identify them. Those simulated discussions, however, were formal and stylistically uniform, unlike the informal, adversarial, and often uncivil political talk people routinely encounter on social media. In this paper, we simulate discussions of this second kind. We built hybrid rul…",
+          "published": "2026-12-04T14:11:53+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "Lie Generation and Optimal-Depth Representation for Unnormalized Linear Attention",
+          "url": "https://arxiv.org/abs/2612.06913v1",
+          "summary": "A single unnormalized linear-attention head defines a cubic polynomial map of the input. This raises two questions: which higher-order Gram-polynomial interactions can be generated by compositions of such elementary updates, and what is the minimum attention depth required to represent them exactly? We establish three results addressing these questions. First, for real or complex features of dimension $d\\geq 2$, we prove that the formal real Lie algebra generated by unnormalized attention heads consists of all positive-degree Gram-polynomial coefficients. This characterization holds even when…",
+          "published": "2026-12-04T05:57:14+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "GroundTeX: From Tagged PDF Compilation to Faithful Training Data for Document Parsing",
+          "url": "https://arxiv.org/abs/2612.07483v1",
+          "summary": "Many document parsing models are trained on vast amounts of arXiv papers, yet they still tend to drop content, scramble the reading order, and garble formulas and tables when parsing scientific documents. We show that many of these errors are already present in the annotations that prior pipelines derive from the LaTeX sources, and that models fine-tuned on these annotations reproduce them. We therefore propose a more reliable way to obtain such training data, based on LaTeX's recently introduced native PDF tagging. Originally developed for accessibility and document reuse, PDF tagging record…",
+          "published": "2026-12-04T13:45:50+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "Surrogate Loss Gradient Descent in Variational Inequalities with Linear Approximation",
+          "url": "https://arxiv.org/abs/2612.06909v1",
+          "summary": "Surrogate losses to approximate principled updates in prediction space have been instrumental to the success of scaling function approximation in reinforcement learning. These methods approximate prediction space updates with an optimization inner-loop that takes a fixed number of gradient steps on a surrogate loss. Despite their prevalence, existing theory and practice are disconnected with respect to the number of gradient steps. In this paper, we focus on the linear approximation case to derive sharp guarantees with a finite number of gradient steps on a surrogate loss. It provides a new u…",
+          "published": "2026-12-04T05:48:11+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "CausalNarrative: Benchmarking Counterfactual Reasoning in Large Language Models with Corresponding Rules and Narratives",
+          "url": "https://arxiv.org/abs/2612.07472v1",
+          "summary": "Counterfactual reasoning in natural narratives requires large language models (LLMs) to identify causal mechanisms and judge whether the evidence determines a counterfactual outcome. Existing benchmarks cover diverse causal tasks and representations, but it remains unclear how expressing the same causal problem as rules or narratives affects such judgments. We introduce CausalNarrative, a benchmark of 1,000 problems derived from structural causal models and solved by exact enumeration. Each problem has one explicit rule text and three corresponding narratives, yielding 4,000 evaluation texts.…",
+          "published": "2026-12-04T13:38:14+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "Revisiting the Dimension Dependence of Zeroth-Order Optimization under Hessian Trace-Norm Conditions",
+          "url": "https://arxiv.org/abs/2612.06907v1",
+          "summary": "Zeroth-order (ZO) optimization is broadly applied to high-dimensional problems where gradients are unavailable or costly, yet classical theory predicts rates that scale with the ambient dimension. Recent work replaces the dimension with a spectral quantity of the Hessian but assumes a fixed Hessian or a curvature envelope on a neighborhood or on the whole space. We show that, for the standard two-point Gaussian estimator, a pointwise Hessian trace-norm condition suffices: the sum of the absolute Hessian eigenvalues is bounded by a constant $H$ at every point. Under this condition, we prove co…",
+          "published": "2026-12-04T05:43:48+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents",
+          "url": "https://arxiv.org/abs/2612.07455v1",
+          "summary": "Coding agents often meet similar failures across sessions, yet a new session usually starts without what earlier sessions learned. We present the self-evolution layer of S-Code, an open-source coding harness that turns an agent's verified repairs into short reusable lessons, called Experiences, while model weights and agent code stay fixed. The harness distills a candidate Experience when a failing check passes after an edit and admits it to later sessions only after approval; a published Skill reaches other agents once two evaluators other than its publisher report qualifying results. On rec…",
+          "published": "2026-12-04T13:23:52+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "NovaRank: A Cross-Attention Model for Zero-Shot Disease-Gene Prioritization",
+          "url": "https://arxiv.org/abs/2612.06905v1",
+          "summary": "Prioritizing candidate genes is an important step in identifying disease-causing genes. While existing machine learning methods effectively learn disease-specific patterns, they require known disease genes and are trained per disease. Consequently, such methods fail on new or under-investigated diseases that lack this data. We therefore study zero-shot disease-gene prioritization, ranking genes for diseases the trained model has never encountered. NovaRank uses a disease-conditioned cross-attention model trained with a set-level contrastive objective on positive-unlabeled data. During trainin…",
+          "published": "2026-12-04T05:42:17+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm",
+          "url": "https://arxiv.org/abs/2612.07445v1",
+          "summary": "Reproducing a published machine-learning result requires reconstructing a scientific protocol from evidence scattered across a paper, its appendices and associated code repository, then keeping that protocol intact while adapting the software to available hardware. While developing an automated workflow with general-purpose software coding agents, we observed three recurring failures: unconstrained agents skipped or reordered reproduction stages, selected convenient repository defaults instead of the settings authors reported, and finally if there is a need to rewrite kernels and libraries fo…",
+          "published": "2026-12-04T13:18:51+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "NeuroLoom: Modeling Cortical Microcircuits with Spiking Neural Networks",
+          "url": "https://arxiv.org/abs/2612.06896v1",
+          "summary": "A key problem in neuroscience is understanding how cognitive function emerges from the dynamics of neural circuits. While classical Spiking Neural Networks (SNNs) provide a viable, biologically-based template for modeling these dynamics, their value can emerge only through comparisons to experimental data. Here, we present NeuroLoom, an open-source, customizable framework to design, validate, and analyze models of cortical microcircuits against experimental data. NeuroLoom provides a complete end-to-end workflow that incorporates a model library of standard neurons and synapses and programmat…",
+          "published": "2026-12-04T05:33:03+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "On the Limits of Synthetic Compositionality Benchmarks for Morphological Generalization",
+          "url": "https://arxiv.org/abs/2612.07431v1",
+          "summary": "Investigations into the ability of neural networks to generalize compositionally have led to wildly differing findings. For natural language in particular, conclusions are further complicated by the fact that most generalization research has studied datasets synthetically generated from rules. In this work, we propose a generalization benchmark derived from a natural language corpus. To test whether language models learn the meanings of symbols and can combine them in new ways, we focus on morphemes, the smallest meaningful units of words, and look at two morphologically different languages, …",
+          "published": "2026-12-04T13:07:16+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "Correcting Split-Sample Skill Scores for a Noisy Baseline",
+          "url": "https://arxiv.org/abs/2612.06889v1",
+          "summary": "Predictions are often scored by their improvement over a baseline, estimated from two independent halves of the test data. When the baseline is itself an average of noisy training data, its noise is the same in both halves and stays in the score, so shrinkage of the baseline can score above zero without any data from the new context. Correcting the absolute level, R* = 1 - (1 - R)/(1 - q), is classical disattenuation applied to the reference side of a split-sample skill score, with the noise share q estimated from independent splits of the training data. Around it we make three contributions:…",
+          "published": "2026-12-04T05:18:08+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated Multi-Turn Dialogues",
+          "url": "https://arxiv.org/abs/2612.07401v1",
+          "summary": "Automated red teaming is widely used to surface LLM jailbreaks before deployment, yet most automated attackers draw their proposals from a single model. We present CouncilAttack, a closed-loop red-teaming framework in which a council of peer attacker LLMs independently generate candidate fabricated multi-turn dialogues, cross-critique and rank them, aggregate first-place preferences using Borda tie-breaking, and pass the ranked output to a chairman that refines or combines it into the attack sent to the target, with an in-loop 0-5 harm judge steering the next turn. To the best of our knowledg…",
+          "published": "2026-12-04T12:47:09+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "LIMBO: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization",
+          "url": "https://arxiv.org/abs/2612.06880v1",
+          "summary": "LLM-assisted Bayesian optimization (BO) has shown promise for accelerating expensive black-box optimization by leveraging semantic and contextual knowledge that standard BO often ignores. Existing methods typically use LLMs to propose candidates, initialize the search, or provide preferences, but rarely validate or calibrate hypotheses against observations, potentially leaving hallucinated knowledge to undermine optimization performance and surrogate reliability. To address these challenges, we propose LIMBO, a BO framework that couples efficient search with optimization-oriented interpretabi…",
+          "published": "2026-12-04T05:09:00+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "Evolutionary In-Context Learning for Classification with Large Language Models",
+          "url": "https://arxiv.org/abs/2612.07400v1",
+          "summary": "Large language models (LLMs) offer an alternative approach to supervised classification through in-context learning, without requiring parameter fine-tuning. However, their predictive performance depends heavily on how the classification task is formulated and which labeled examples are provided as demonstrations. In this paper, we propose an evolutionary in-context learning framework that jointly optimizes natural language classification instructions and the selection of few-shot demonstrations. The proposed approach employs a hybrid evolutionary representation combining textual instructions…",
+          "published": "2026-12-04T12:45:46+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "Asynchronous Agentic Poisoning",
+          "url": "https://arxiv.org/abs/2612.06851v1",
+          "summary": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inference on their memory. Although memory evolution is intended to improve agent performance, it also creates a feedback loop in which model-generated content can persist across tasks and influence future decisions. We study this loop as a delayed attack channel for memory-evolving agents. We introduce asynchronous agentic poisoning, a provide…",
+          "published": "2026-12-04T04:29:26+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "Rethinking Agent Skill Orchestration: Do we Need to Compile Skills Before Each Execution?",
+          "url": "https://arxiv.org/abs/2612.07398v1",
+          "summary": "As agent skills become widely adopted, the prevailing practice is to retrieve relevant skills for each task and orchestrate them on the fly. When an agent repeatedly solves tasks of the same type, however, recompilng skills for every instance incurs extra LLM calls and latency, and discards the memory accumulated in earlier executions. Prior work compiles skills into dependency graphs or induces reusable skills from trajectories offline, yet still leaves orchestration to test time, performed anew for each task. We observe that successful executions of the same task type follow a highly consis…",
+          "published": "2026-12-04T12:45:17+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "On Gradient Descent with Stochastic Rounding on Fixed-Point Grids for Quadratic Objectives",
+          "url": "https://arxiv.org/abs/2612.06845v1",
+          "summary": "We study gradient descent on quadratic objectives whose iterates are constrained to a fixed-point grid with spacing $Δ$ via stochastic rounding, by analyzing the hitting time to reach a grid minimizer, i.e., a minimizer over the grid, and the optimization error. We first consider objectives whose minimizer lies on the grid and show that unlike gradient descent over the reals, the hitting time is not determined by the spectrum of the Hessian. Specifically, for a Hessian with a fixed spectrum and a random eigenbasis, the hitting time is $e^{Ω(d)}$ in the dimension $d$ with high probability, and…",
+          "published": "2026-12-04T04:24:17+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+          "url": "https://arxiv.org/abs/2612.07395v1",
+          "summary": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA with expanded query heads and larger head dimensions, which elevates arithmetic intensity, amortizes s…",
+          "published": "2026-12-04T12:44:38+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "CARPO: Calibrated Affective Reasoning Policy Optimization for Multimodal Emotion Recognition",
+          "url": "https://arxiv.org/abs/2612.06841v1",
+          "summary": "Reinforcement learning with Group Relative Policy Optimization (GRPO) has improved the reasoning capabilities of multimodal large language models, yet transferring it to emotion reasoning remains difficult. Discrete hard-label rewards cannot capture the continuous and subjective nature of human affect, while unconstrained process rewards reinforce reasoning that is logically coherent but factually incorrect. We identify two interconnected failure modes: reasoning-answer inconsistency and coherent hallucination. To address them, we propose CARPO (Calibrated Affective Reasoning Policy Optimizat…",
+          "published": "2026-12-04T04:21:21+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "Autoregressive-to-Block-Diffusion Transfer Needs Its Anchor",
+          "url": "https://arxiv.org/abs/2612.07364v1",
+          "summary": "Block-diffusion (BD) language models have recently emerged as a promising paradigm for parallel language generation without a fixed token-by-token order. In this paper, we identify and characterize a structural failure mode in transferring pretrained autoregressive (AR) checkpoints to BD models. This failure arises when standard BD lets the first token attend to the rest of its block instead of only to itself: later tokens can still attend to the first token, but their attention no longer concentrates there. We propose a simple yet effective solution, ReAnchor, that makes one token in the fir…",
+          "published": "2026-12-04T12:04:24+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "Formal Verification of Neural ODE for Safety Evaluation in Autonomous Vehicles",
+          "url": "https://arxiv.org/abs/2612.06821v1",
+          "summary": "Self-driving cars, robots and underwater vehicles are increasingly making decisions using AI models. They work remarkably well, but nobody can guarantee how they react to a situation they have never encountered before, and no amount of testing could cover every case. This thesis develops mathematical tools that prove how such AI models behave, instead of only observing them on examples. Rather than checking a single camera image, they examine all its slightly altered versions at once and prove that none changes the answer. The model studied here is a recent kind of AI models in which informat…",
+          "published": "2026-12-04T03:58:03+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "Equal Predictive Information, Unequal Context Utilization: Evidence Structure in Long-Context Language Models",
+          "url": "https://arxiv.org/abs/2612.07339v1",
+          "summary": "Long-context evaluations often treat token length as a proxy for capacity, although equal-length contexts can differ in predictive information and evidence structure. Using standard conditional mutual information, denoted Contextual Predictive Information (CPI), we separate the Bayes log-loss benefit of context from a model-specific utilization gap. The exact Contextual Information Frontier (CIF) is the descriptive, resource-conditioned zero-gain surface where incremental CPI equals the incremental gap; a separately fitted model predicts held-out gaps. We find that (i) hidden-representation d…",
+          "published": "2026-12-04T11:44:52+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "Beyond Isotropic Radii: Granular-Ball Clustering via Directional Quantile Support",
+          "url": "https://arxiv.org/abs/2612.06820v1",
+          "summary": "Granular-ball clustering summarizes local samples into granular balls and forms clusters at this coarse granularity rather than over individual points. However, most methods measure inter-ball proximity through each ball's center and an isotropic radius set by the farthest member. This radius can grow with spread in other directions and with one outlying sample, so separate clusters may be falsely merged. To overcome this limitation, this article proposes directional-support granular-ball clustering (DS-GBC), based on a pair-facing quantile relation. DS-GBC projects the members of two balls o…",
+          "published": "2026-12-04T03:57:44+00:00"
+        }
+      ]
+    },
+    "lab": {
+      "name": "AI研究所",
+      "items": [
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "holaboss-ai/holaOS",
+          "url": "https://github.com/holaboss-ai/holaOS",
+          "summary": "Open-source agentic workspace enterprises can make their own. Connect the systems you already run — 100+ integrations, MCP, chat tools, apps, browser, local files — with shared memory. Any agent (Claude Code, Codex), any model, or BYOK. Set up in clicks, not months. Local-first: your data never leaves your machines.",
+          "published": "2026-03-22T07:36:16+00:00",
+          "stars": 11328,
+          "language": "TypeScript",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "0xNyk/awesome-hermes-agent",
+          "url": "https://github.com/0xNyk/awesome-hermes-agent",
+          "summary": "Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent.",
+          "published": "2026-03-23T05:34:37+00:00",
+          "stars": 6131,
+          "language": null,
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "JuliusBrussee/caveman",
+          "url": "https://github.com/JuliusBrussee/caveman",
+          "summary": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+          "published": "2026-04-04T10:03:00+00:00",
+          "stars": 125279,
+          "language": "Go",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "apache/maka",
+          "url": "https://github.com/apache/maka",
+          "summary": "Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did.",
+          "published": "2026-05-27T15:46:05+00:00",
+          "stars": 6028,
+          "language": "Rust",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "OpenMontageInc/OpenMontage",
+          "url": "https://github.com/OpenMontageInc/OpenMontage",
+          "summary": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
+          "published": "2026-03-29T15:23:22+00:00",
+          "stars": 85960,
+          "language": "Python",
+          "must_include": true
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "source": "AI研究所・AI 日報平台",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "AI研究所・GitHub 熱門開源",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "source": "TechCrunch AI",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "source": "The Verge AI",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "source": "VentureBeat AI",
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
+    },
+    {
+      "source": "iThome",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "科技新報",
+      "ok": true,
+      "count": 20
+    },
+    {
+      "source": "數位時代",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "INSIDE",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "source": "OpenAI 官方部落格",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Anthropic 官方新聞",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Google AI 官方部落格",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Product Hunt",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Hacker News Show HN",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Google DeepMind 部落格",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Hacker News 熱門 AI 討論",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "ok": true,
+      "count": 40
+    },
+    {
+      "source": "arXiv 機器學習 (cs.LG)",
+      "ok": true,
+      "count": 40
+    },
+    {
+      "source": "Hugging Face Daily Papers",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "dair-ai AI Papers of the Week",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "source": "GitHub 新興專案",
+      "ok": true,
+      "count": 26
+    }
+  ]
+}
