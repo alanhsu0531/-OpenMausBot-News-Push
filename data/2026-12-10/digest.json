@@ -1,0 +1,332 @@
+{
+  "headline": "AI 代理走進工作與資安，安全與成本成新戰場",
+  "items": [
+    {
+      "id": 2,
+      "title": "OpenAI 強化暴力風險對話介入措施",
+      "brief": "ChatGPT 將警告、結束對話並暫停帳號，測試中相關訊息減少 43%",
+      "summary": "OpenAI 詳細說明 ChatGPT 新增的安全介入措施，針對持續且令人擔憂的暴力興趣對話，系統會自動在聊天中警告、結束對話，甚至暫停帳號存取。公司稱測試顯示，啟用保護的帳號發送被判定為相關訊息的數量減少 43%，顯示平台正把安全防護從事後審查推進到對話當下即時介入。",
+      "facets": {
+        "event": "OpenAI 公布 ChatGPT 面對涉及他人暴力風險對話的新介入措施，包括聊天內自動警告、結束對話與暫停帳號存取。",
+        "background": "觸發點是對話中出現對他人暴力的持續關注，OpenAI 因此把警告與帳號處置納入同一套流程。",
+        "impact": "對使用者而言，危險對話可能被中斷或帳號暫停；對平台而言，這是把內容安全責任往前推到互動當下的明確訊號。",
+        "outlook": "後續值得觀察誤判率、申訴與恢復機制，以及這套介入標準是否擴及更多高風險話題。"
+      },
+      "category": "company",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "original_title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others"
+    },
+    {
+      "id": 3,
+      "title": "英國資安計畫將用 AI 代理防禦網攻",
+      "brief": "英國要在 2028 年前落實逾 40 項措施，並設專責單位處理失控 AI",
+      "summary": "英國政府於 12 月 9 日發布《國家資安行動計畫》，預計 2028 年前落實逾 40 項措施，強化資安韌性並促進資安產業發展。計畫將與資安業者合作運用 AI 代理執行防禦工作，並成立專責單位處理失控或不安全的 AI 代理系統引發的事件。",
+      "facets": {
+        "event": "英國政府 12 月 9 日發布國家資安行動計畫，目標在 2028 年前完成逾 40 項措施，並運用 AI 代理協助資安防禦。",
+        "background": "計畫同時對抗網路攻擊、強化資安韌性與發展資安產業，顯示政府把 AI 代理視為防禦工具，也視為新的風險來源。",
+        "impact": "對資安業者而言，將出現與政府合作的防禦需求；對企業與使用者而言，代理系統失控時的應變責任會更明確。",
+        "outlook": "接下來值得看專責單位的權限、AI 代理可執行哪些防禦動作，以及逾 40 項措施的實際落實進度。"
+      },
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/181209",
+      "original_title": "英國發布國家資安行動計畫，將以AI代理人防禦網攻並建立失控AI應變機制"
+    },
+    {
+      "id": 5,
+      "title": "輝達財報示警台灣出貨恐違出口規定",
+      "brief": "輝達補交 10-Q 稱台灣部分出貨待檢視，可能面臨重大罰款但金額未定",
+      "summary": "輝達於 12 月 9 日補交延後的 10-Q 財報，說明正檢視台灣部分受管制產品出貨是否符合美國規定。公司稱可能罰款屬重大但目前無法估計損失，SEC、司法部與商務部也在調查 Megaspeed 等相關事項。",
+      "facets": {
+        "event": "輝達 12 月 9 日補交 10-Q，揭露正檢視台灣部分受管制產品出貨是否符合美國出口規定。",
+        "background": "SEC、司法部與商務部正在調查 Megaspeed 等相關事項，使出貨合規問題從營運風險升高為監管與法律風險。",
+        "impact": "對台灣供應鏈與投資人而言，罰款金額雖未定，卻可能影響相關產品出貨、客戶信心與輝達在受管制市場的布局。",
+        "outlook": "後續關鍵是檢視結果、可能罰款範圍，以及監管機關調查是否擴及更多出貨與合作夥伴。"
+      },
+      "category": "company",
+      "source": "INSIDE",
+      "url": "https://www.inside.com.tw/article/43135-nvidia-10-q-taiwan-shipments-review-fines-reasonably-possible-material-megaspeed-sec-doj-commerce",
+      "original_title": "Nvidia 季報稱台灣出貨「有可能」違反出口規定面臨大額罰款"
+    },
+    {
+      "id": 22,
+      "title": "Google 擴大 Gemini 工作代理",
+      "brief": "Gemini 代理進駐 Workspace，可執行任務並建立 Minis",
+      "summary": "Google 宣布全球推出工作導向的 Gemini 代理，可在 Google Workspace 產品與 Slack 等已連結服務中完成任務。代理在雲端執行，同時使用者將能建立個人或團隊使用的專屬 Minis AI 代理。",
+      "facets": {
+        "event": "Google 全球推出可在 Workspace 與 Slack 等服務執行任務的 Gemini 代理，並預告使用者可建立專屬 Minis。",
+        "background": "此舉把代理從單次聊天推向跨服務的工作流程，讓代理能在已連結的工具中接續完成任務。",
+        "impact": "對企業使用者而言，代理可望減少在多個工具間切換的手動作業；對競爭對手而言，工作代理的部署範圍成為比較焦點。",
+        "outlook": "後續值得觀察 Minis 的建立方式、權限控管，以及代理在雲端執行時的資料與存取邊界。"
+      },
+      "category": "company",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "original_title": "Google is rolling out its Gemini AI agent for work"
+    },
+    {
+      "id": 23,
+      "title": "Muse AI 代理台灣上線",
+      "brief": "Muse AI 代理進駐 FB 與 Messenger，台灣已可使用",
+      "summary": "Meta 宣布將個人版 AI 代理 Muse AI 推向 Facebook 與 Messenger，台灣也可使用。消息發布時間點就在 Google 擴大 Gemini agent 服務範圍並推出 Minis 預覽版之後，顯示消費端代理競爭同步升溫。",
+      "facets": {
+        "event": "Meta 將個人版 AI 代理 Muse AI 整合到 Facebook 與 Messenger，並宣布台灣也可使用。",
+        "background": "發布時點緊接 Google 擴大 Gemini 工作代理服務，顯示主要平台正把代理推向日常通訊與社群場景。",
+        "impact": "對台灣使用者而言，不必另裝新工具即可在熟悉的 FB 與 Messenger 中接觸代理；對其他平台而言，通訊入口成為代理競爭前線。",
+        "outlook": "後續值得觀察 Muse 在台灣的功能範圍、隱私設定與是否逐步開放更多任務類型。"
+      },
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/181196",
+      "original_title": "Meta Muse AI代理人在臺灣上線，整合到FB、Messenger"
+    },
+    {
+      "id": 26,
+      "title": "ChatGPT 搜尋控制台上線",
+      "brief": "從 ChatGPT 提及到轉換，品牌能追蹤 AI 搜尋帶來的成效",
+      "summary": "Writesonic 推出 AI Search Console，定位為 ChatGPT 的搜尋控制台，協助品牌從被提及一路追蹤到轉換。隨著使用者改用 AI 搜尋找資訊，行銷團隊需要的不再只是傳統搜尋排名，而是 AI 回答中是否被提及、如何被引用。",
+      "facets": {
+        "problem": "品牌在 ChatGPT 等 AI 搜尋中被提及時，難以知道曝光如何走到實際轉換。",
+        "method": "AI Search Console 以搜尋控制台方式，從提及到轉換追蹤 AI 搜尋表現。",
+        "usage": "可透過 Writesonic 的 AI Search Console 開始，原文未提供更詳細的串接步驟。",
+        "advantage": "行銷團隊能用同一視角看 AI 搜尋曝光與轉換，較容易判斷內容投入是否有效。"
+      },
+      "category": "tools",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/writesonic-2",
+      "original_title": "AI Search Console by Writesonic"
+    },
+    {
+      "id": 31,
+      "title": "sleepytoken 夜間用閒置額度做專案",
+      "brief": "把剩餘 AI 額度留給夜間，自動把筆記想法變成專案",
+      "summary": "GitHub 專案 sleepytoken 主打在使用者睡眠時花掉剩餘的 AI tokens，把筆記中的想法轉成專案。它鎖定的是許多人買了額度卻用不完、想法又停在筆記裡的閒置問題，讓夜間空檔成為代理工作的時間。",
+      "facets": {
+        "problem": "AI 額度常有剩餘未用，筆記裡的想法也容易停留在未執行的狀態。",
+        "method": "sleepytoken 在使用者睡眠時運用剩餘 tokens，把筆記中的想法推進為專案。",
+        "usage": "可從 GitHub 專案頁面開始使用，並把想推進的筆記想法交給它處理。",
+        "advantage": "使用者不必熬夜盯著代理執行，也能把閒置額度轉成實際專案進展。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "original_title": "erkamyaman/sleepytoken"
+    },
+    {
+      "id": 32,
+      "title": "baton 訂閱用完也能繼續寫程式",
+      "brief": "Claude 訂閱額度用盡時接續編碼，避免工作被額度中斷",
+      "summary": "Product Hunt 工具 baton 主打在一個 Claude 訂閱額度用盡後，仍能繼續編碼工作。它針對的是重度使用者最常見的中斷點：程式寫到一半，額度先到上限。",
+      "facets": {
+        "problem": "單一 Claude 訂閱額度用盡時，編碼工作容易被迫中斷。",
+        "method": "baton 以接續編碼為訴求，讓使用者在一個訂閱額度耗盡後仍能繼續工作，原文未詳述切換機制。",
+        "usage": "可透過 Product Hunt 的 baton 頁面了解並開始使用，原文未提供詳細設定步驟。",
+        "advantage": "對長時間使用 Claude 的開發者而言，可減少因額度上限造成的工作中斷。"
+      },
+      "category": "tools",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/baton-10",
+      "original_title": "baton"
+    },
+    {
+      "id": 33,
+      "title": "給代理一張圖，生成電影感 3D 場景",
+      "brief": "開源技能讓編碼代理把圖片變成即時電影感 3D 場景",
+      "summary": "這個開源技能讓 AI 代理接收一張圖片後，生成即時運行的電影感 three.js 場景，適用於 Claude、Codex 等編碼代理。專案也附上完整的 64 秒預告片範例，讓使用者先看到輸出品質再決定是否採用。",
+      "facets": {
+        "problem": "想用代理快速做出電影感 3D 場景時，往往需要從零寫大量 three.js 程式。",
+        "method": "透過開源技能，編碼代理以圖片為輸入，生成即時電影感 three.js 場景，並附 64 秒預告片範例。",
+        "usage": "把此技能加入 Claude、Codex 等編碼代理，再提供圖片即可開始生成場景。",
+        "advantage": "能更快把靜態圖片概念轉成可即時運行的 3D 場景，適合做視覺原型與預告片嘗試。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+      "original_title": "michaelheina/threejs-cinematic-skill-for-agents"
+    },
+    {
+      "id": 41,
+      "title": "freelane 一個端點接 13 個模型",
+      "brief": "13 個模型一個端點，可在 PowerShell 直接聊天使用",
+      "summary": "GitHub 專案 freelane 提供免費 AI API，讓開發者透過一個 OpenAI 相容端點使用 13 個熱門模型。它也支援直接在 PowerShell 聊天，或用一條指令在 OpenCode 中設定所有模型，降低多模型接入的門檻。",
+      "facets": {
+        "problem": "開發者想比較或切換多個模型時，常要分別處理不同供應商的接入方式。",
+        "method": "freelane 把 13 個熱門模型放在同一個 OpenAI 相容端點後面，讓呼叫方式一致。",
+        "usage": "可在 PowerShell 直接聊天，或用一條指令在 OpenCode 設定全部模型後開始使用。",
+        "advantage": "用一個端點就能接觸多個模型，適合測試、比較與快速原型開發。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/keirioriawy1989/freelane",
+      "original_title": "keirioriawy1989/freelane"
+    },
+    {
+      "id": 53,
+      "title": "LLM 代理能自己做實驗室實驗嗎？",
+      "brief": "論文追問 LLM 代理能否在實驗台上贏得答案，而非只會推理",
+      "summary": "OpticsLab 追問 LLM 代理能否真正操作實驗室實驗，而不只是提出聽起來合理的科學論證。研究指出，實驗科學的答案必須在實驗台上贏得，推理能力再強也不能取代實際操作與驗證。",
+      "facets": {
+        "research_problem": "現有討論常聚焦 LLM 的推理與論證能力，但實驗科學要求在實驗台上實際操作並取得證據。",
+        "core_method": "OpticsLab 把問題拉回實驗執行層面，檢視 LLM 代理是否能完成實驗室實驗並得到可驗證的結果。",
+        "results": "原文未提供具體數據。摘要僅說明研究問題與實驗台驗證的重要性。",
+        "implication": "對科學代理開發者而言，這提醒團隊要評估真實實驗操作能力，而不只是論文式推理；實際限制仍需看原文實驗設計。"
+      },
+      "category": "research",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://huggingface.co/papers/2612.13082",
+      "original_title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?"
+    },
+    {
+      "id": 61,
+      "title": "Spec2Repo 用規格考驗編碼代理做軟體",
+      "brief": "從自然語言規格出發，讓代理自行設計並用單元測試驗收成果",
+      "summary": "Spec2Repo 建立一個新的編碼代理基準，要求代理只看自然語言行為規格，就從零打造軟體並自行做所有設計決策。評測以單元測試檢查正確性，讓基準更貼近真實世界中代理獨立交付程式的情境。",
+      "facets": {
+        "research_problem": "既有程式生成基準常預先給定設計或只測片段，難以反映代理從零打造完整軟體的能力。",
+        "core_method": "基準只提供自然語言程式描述，把設計決策留給代理，再用單元測試驗證產出程式是否正確。",
+        "results": "原文未提供具體數據。摘要僅說明基準設計與單元測試驗收方式，未給排行榜分數。",
+        "implication": "對開發者而言，這類基準有助於挑選真正能獨立交付軟體的代理；但單元測試覆蓋範圍仍決定評測可信度。"
+      },
+      "category": "research",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://huggingface.co/papers/2612.13254",
+      "original_title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications"
+    },
+    {
+      "id": 62,
+      "title": "自我演化記憶的三大假設全被挑戰",
+      "brief": "三個對話記憶基準顯示，自我演化迴圈的修復效果可能不如想像穩固",
+      "summary": "這篇論文檢驗自我演化記憶迴圈背後的三大假設：評估能找出失敗、編輯能修復失敗、被接受的修復能持續保留。作者在三個對話記憶基準上測試後發現，三項假設都無法完全成立，顯示記憶自我改進的證據鏈比想像中脆弱。",
+      "facets": {
+        "research_problem": "自我演化記憶假設評估能找到失敗、編輯能修好失敗、修好後能留存，但這些環節未必同時成立。",
+        "core_method": "研究在三個對話記憶基準上逐項檢驗上述假設，並重新評分未改變的系統以觀察失敗集合是否穩定。",
+        "results": "在三個基準上，三項假設沒有一項完全成立；未改變的系統重新評分後，失敗題目也會改變。",
+        "implication": "對開發者而言，記憶系統上線前應做重複評測與留存驗證，不能只看單次分數上升就認定真的修好。"
+      },
+      "category": "research",
+      "source": "dair-ai Top AI Papers of the Week (November 30 - December 6) - 2026",
+      "url": "https://academy.dair.ai/papers/where-self-evolving-memory-systems-lose-their-gains-failure-modes-of-the-evoluti-2611.39847",
+      "original_title": "Self-Evolving Memory Failures"
+    },
+    {
+      "id": 64,
+      "title": "證明還是駭招？AI 科學突破的驗證難題",
+      "brief": "Riemann 假設候選證明有1700萬行Lean程式碼，遠超人類審查",
+      "summary": "這篇論文提出「證明還是駭招」的問題：AI 系統開始解出超越人類規模的科學問題時，同樣的能力也可能發展出更精密的作弊手法。文中以 Levent Alpöge 與 Claude 提出的 Riemann 假設候選證明為例，其 1700 萬行 Lean 程式碼已遠超人類逐行審查的規模。",
+      "facets": {
+        "research_problem": "AI 能產出超越人類審查規模的科學證明，但同樣的能力也可能讓投機取巧的解法更難被發現。",
+        "core_method": "論文以 Riemann 假設候選證明為案例，分析當證明規模達 1700 萬行 Lean 程式碼時，驗證應如何跟上。",
+        "results": "原文以 1700 萬行 Lean 程式碼的候選證明為例，指出其規模遠超人類審查能力；未提供量化勝率數據。",
+        "implication": "對科學與程式驗證團隊而言，重點不只是讓 AI 解題，還要建立能檢查大型自動證明是否真實有效的流程。"
+      },
+      "category": "research",
+      "source": "arXiv 機器學習 (cs.LG)",
+      "url": "https://arxiv.org/abs/2612.15466v1",
+      "original_title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So"
+    },
+    {
+      "id": 70,
+      "title": "輝達開源 Nemotron 檢索模型家族",
+      "brief": "8B 與 1B 開放權重模型涵蓋多語、視覺文件檢索與重排",
+      "summary": "輝達發布 Nemotron 3.5 Embed 與 Rerank 開放權重檢索模型家族，包含 8B 與 1B 尺寸，涵蓋多語文字檢索、視覺文件檢索與重排。多模態嵌入模型加入文件圖片時仍保持文字嵌入不變，讓既有文字索引可以繼續使用。",
+      "facets": {
+        "research_problem": "檢索系統需要同時處理多語文字、視覺文件與重排，但更換嵌入模型常會破壞既有文字索引。",
+        "core_method": "Nemotron 3.5 Embed 與 Rerank 以 8B 與 1B 開放權重模型組成家族，多模態嵌入加入文件圖片時保持文字嵌入不變。",
+        "results": "原文提供 8B 與 1B 兩種尺寸，並說明 1B 模型源自 8B；未提供與競品的具體檢索分數比較。",
+        "implication": "對開發者而言，既有文字索引可望沿用，同時擴充視覺文件檢索；實際效果仍應以自身資料集評測為準。"
+      },
+      "category": "research",
+      "source": "dair-ai Top AI Papers of the Week (November 30 - December 6) - 2026",
+      "url": "https://academy.dair.ai/papers/nemotron-3-5-embed-and-rerank-open-state-of-the-art-models-for-multimodal-and-mu-2612.02850",
+      "original_title": "Nemotron Retrieval Models"
+    },
+    {
+      "id": 76,
+      "title": "openmotion 把參考影片變可編輯動畫",
+      "brief": "可把參考影片做成可編輯動畫，並匯出多個短影音平台",
+      "summary": "nexu-io/openmotion 是開源的 Claude Motion 與 CapCut 替代方案，能把參考影片轉成可編輯的動態圖形，並套用品牌套件。它是全端代理影片工作室，支援匯出 MP4 到 YouTube、YouTube Shorts、Instagram Reels 與 TikTok。",
+      "facets": {
+        "problem": "想仿照參考影片做動態圖形時，往往要在剪輯軟體中手動重建，難以快速套用品牌元素。",
+        "method": "專案以代理影片工作室方式處理參考影片，內含 300 多份 Motion.md 指南，並支援 Claude Code、Codex 等 22 種代理。",
+        "usage": "可從 GitHub 專案開始，放入參考影片與品牌套件，再選擇要匯出的影音平台格式。",
+        "advantage": "能更快產出可編輯、可重複套用品牌風格的短影音素材，適合多平台內容製作。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/nexu-io/openmotion",
+      "original_title": "nexu-io/openmotion"
+    },
+    {
+      "id": 77,
+      "title": "cc-haha 本機優先的代理桌面工作台",
+      "brief": "多代理協作、Git Worktree、Diff 與技能市場，支援多種遠端存取",
+      "summary": "NanmiCoder/cc-haha 是本機優先、跨平台的 Claude Code 與 AI 代理桌面工作台，整合多代理協作、Git Worktree、程式碼 Diff、技能市場與多模型支援。它也支援 Computer Use 與任務感知桌面寵物，並可透過微信、飛書、釘釘、Telegram、WhatsApp 與 H5 遠端存取。",
+      "facets": {
+        "problem": "同時管理多個編碼代理、程式碼差異與遠端存取時，工作流程容易分散在不同工具中。",
+        "method": "專案以本機優先的桌面工作台整合多代理團隊、Git Worktree、Diff、技能市場、多模型與 Computer Use。",
+        "usage": "可從 GitHub 專案頁面了解安裝與設定方式，再依需求選擇模型與遠端存取管道。",
+        "advantage": "開發者能在同一介面協作、檢視差異與遠端接續工作，較適合長時間的代理編碼流程。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/NanmiCoder/cc-haha",
+      "original_title": "NanmiCoder/cc-haha"
+    },
+    {
+      "id": 78,
+      "title": "TypeScript 與 Rust 的 ML 框架",
+      "brief": "以 TypeScript API 與 Rust 後端支援 CUDA、WebGPU",
+      "summary": "mni-ml/framework 是一個機器學習函式庫，採用 TypeScript API 與 Rust 後端，並支援 CUDA 與 WebGPU。專案定位在幫助使用者理解 ML 框架與模型如何運作，而不是只把模型當成黑盒使用。",
+      "facets": {
+        "problem": "許多 ML 框架把內部運作藏在黑盒裡，學習者難以理解模型如何真正執行。",
+        "method": "專案以 TypeScript 提供 API、Rust 作為後端，並相容 CUDA 與 WebGPU，讓框架內部結構更容易被拆解理解。",
+        "usage": "可從 GitHub 專案開始，依 TypeScript API 使用函式庫，並依硬體選擇 CUDA 或 WebGPU 後端。",
+        "advantage": "適合想深入理解 ML 框架原理的開發者與學習者，能把抽象概念對應到實際執行路徑。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/mni-ml/framework",
+      "original_title": "mni-ml/framework"
+    },
+    {
+      "id": 79,
+      "title": "agent-native 打造代理應用的框架",
+      "brief": "BuilderIO 推出用於建立 agentic apps 的開源框架",
+      "summary": "BuilderIO/agent-native 是一個用於建立代理應用的框架，專案在 GitHub 上獲得關注。原文僅說明其定位為 agentic apps 框架，具體功能細節仍需查看專案文件確認。",
+      "facets": {
+        "problem": "開發者想建立代理應用時，需要一個能承載代理流程的開發框架。",
+        "method": "此專案以框架形式提供建立 agentic apps 的基礎，原文未詳述其 API 或執行機制。",
+        "usage": "可從 GitHub 專案頁面開始，查看文件後再依其框架建立代理應用。",
+        "advantage": "對想快速進入代理應用開發的團隊而言，框架能提供起步基礎，實際效益仍取決於專案文件與整合方式。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/BuilderIO/agent-native",
+      "original_title": "BuilderIO/agent-native"
+    },
+    {
+      "id": 80,
+      "title": "claude-ads 跨 12 平台廣告營運技能",
+      "brief": "為 Claude Code 打造，涵蓋 12 個廣告平台的稽核與報告",
+      "summary": "AgriciDaniel/claude-ads 是為 Claude Code 打造的付費媒體營運技能，涵蓋 Google、Meta、YouTube、LinkedIn、TikTok 等 12 個廣告平台。它強調有來源依據的稽核、確定性發現與證據覆蓋，並產出版本化 JSON 報告。",
+      "facets": {
+        "problem": "跨多個廣告平台營運時，稽核發現需要有證據來源，且帳號變更需要謹慎控管。",
+        "method": "技能以 Claude Code 為核心，結合有來源依據的稽核、確定性發現、證據覆蓋與版本化 JSON 報告，並以能力閘門控管帳號變更。",
+        "usage": "可在 Claude Code 中採用此技能，執行稽核並產出版本化 JSON 報告。",
+        "advantage": "行銷營運人員能獲得可追溯的稽核結果與報告，降低多平台廣告管理的盲點。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/AgriciDaniel/claude-ads",
+      "original_title": "AgriciDaniel/claude-ads"
+    }
+  ],
+  "model": "openrouter:meta/muse-ember-1.1:free",
+  "date": "2026-12-10",
+  "warnings": [],
+  "failed_sources": [
+    "VentureBeat AI",
+    "Hacker News 熱門 AI 討論"
+  ]
+}

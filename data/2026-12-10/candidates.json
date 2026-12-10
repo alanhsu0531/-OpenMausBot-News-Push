@@ -1,0 +1,825 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T10:39:12.975025+00:00",
+  "lookback_hours": 26,
+  "categories": {
+    "company": {
+      "name": "AI 科技公司新聞",
+      "items": [
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+          "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+          "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+          "published": "2026-12-10T02:00:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "The Verge AI",
+          "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]",
+          "published": "2026-12-09T23:19:04+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "英國發布國家資安行動計畫，將以AI代理人防禦網攻並建立失控AI應變機制",
+          "url": "https://www.ithome.com.tw/news/181209",
+          "summary": "英國政府於12月9日發布《國家資安行動計畫》（National Cyber Action Plan），預計於2028年前落實逾40項措施，以對抗網路攻擊、強化資安韌性及促進資安產業發展。英國將與資安業者合作，運用AI代理人執行資安防禦工作，並成立專責單位，處理失控或不安全的AI代理人系統所引發的資安事件。",
+          "published": "2026-12-10T06:12:04+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "AI 衝擊真人劇，中國演員收入銳減日薪掉到 3,000 元",
+          "url": "https://technews.tw/2026/12/10/ai-impacts-live-action-chinese-actors-income-plummets/",
+          "summary": "在短劇、AI 劇的競爭下，有中國演員透露自己片酬已從以往的日薪約人民幣數千元滑落至短劇時代的日薪 2,000 […]",
+          "published": "2026-12-10T10:10:56+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "Nvidia 季報稱台灣出貨「有可能」違反出口規定面臨大額罰款",
+          "url": "https://www.inside.com.tw/article/43135-nvidia-10-q-taiwan-shipments-review-fines-reasonably-possible-material-megaspeed-sec-doj-commerce",
+          "summary": "Nvidia 12 月 9 日補交延後的 10-Q 財報，說明正檢視台灣部分受管制產品出貨是否符合美國規定，可能面臨的罰款屬重大，但目前無法估計損失，SEC、司法部與商務部也在調查 Megaspeed 等相關事項。",
+          "published": "2026-12-10T10:32:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "OpenAI 官方部落格",
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+          "published": "2026-12-09T18:00:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "Google AI 官方部落格",
+          "title": "Try your Google AI Ultra plan in eligible coding agents",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+          "published": "2026-12-09T22:30:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "Nvidia just issued a slew of new warnings about problems with its business",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+          "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+          "published": "2026-12-10T00:38:14+00:00"
+        },
+        {
+          "category": "company",
+          "source": "The Verge AI",
+          "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+          "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+          "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed […]",
+          "published": "2026-12-09T18:20:18+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "OpenAI揭露AI推論耗電量，單次請求平均耗電可讓電視運作逾2分鐘",
+          "url": "https://www.ithome.com.tw/news/181193",
+          "summary": "OpenAI公布AI推論耗電與耗水研究，根據今年7月ChatGPT及Codex的實際請求紀錄與資料中心營運資料，估算單次請求平均耗電量為2.9瓦時（Wh），相當於電視運作逾2分鐘所需的電量，資料中心平均直接耗水量則為0.97毫升。",
+          "published": "2026-12-10T12:12:32+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "大啖 AI 無人化與智慧零售商機！普達系統 12/11 以底價 20.9 元競拍",
+          "url": "https://finance.technews.tw/2026/12/10/panel-pc/",
+          "summary": "普達系統為配合上櫃前公開承銷作業，預計 2026 年 12 月 29 日掛牌上櫃，本次公開承銷預計對外競價拍賣 […]",
+          "published": "2026-12-10T08:02:13+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "把 AI 錄音放進耳機盒！Nothing Ear (note) ，美國售價 199 美元起，訂閱方案同步公布",
+          "url": "https://www.inside.com.tw/article/43134-nothing-ear-note-ai-recording-earbuds-case-super-mic-essential-subscription-199-usd",
+          "summary": "Nothing 發表首款生產力硬體 Ear (note)，耳機充電盒內建 Super Mic 與錄音鍵，搭配 Essential 應用程式產生逐字稿與摘要，美國以 199 美元起的組合價推出，並公布 Free、Pro、Unlimited 三種訂閱方案。",
+          "published": "2026-12-10T10:03:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "OpenAI 官方部落格",
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+          "published": "2026-12-09T16:00:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "Google AI 官方部落格",
+          "title": "We’re co-designing an AI research assistant for policymakers.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+          "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+          "published": "2026-12-09T17:00:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "Former product chief at X launches trust infrastructure startup called Foil",
+          "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+          "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+          "published": "2026-12-09T22:26:39+00:00"
+        },
+        {
+          "category": "company",
+          "source": "The Verge AI",
+          "title": "The transition to post-quantum cryptography is urgent but confusing",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+          "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI findings that underscore \"weaknesses in some […]",
+          "published": "2026-12-09T17:34:17+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "Niantic Spatial推出空間智慧模型Vega，加速真實世界3D重建",
+          "url": "https://www.ithome.com.tw/news/181198",
+          "summary": "美國空間智慧業者Niantic Spatial周二（12/8）推出專為實體AI（Physical AI）打造的基礎模型Vega，整合3D空間重建及視覺定位能力，一般場域的重建速度平均提升15倍，城市級重建速度更提升逾500倍，主要鎖定工業巡檢、機器人導航及訓練等應用。",
+          "published": "2026-12-10T12:12:27+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "Anthropic 推出 Claude Explore 頁面，讓團隊取用同事打造的 AI 小工具",
+          "url": "https://technews.tw/2026/12/10/anthropics-new-explore-page-turns-claude-into-a-showroom-for-homemade-ai-apps/",
+          "summary": "人工智慧（AI）新創 Anthropic 美國時間 9 日宣布，Claude 推出「Explore」頁面，讓使 […]",
+          "published": "2026-12-10T08:00:55+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "Adobe FY26 營收 266.4 億美元，AI-first 營收逾 4.5 億美元，明年訂閱業務改分三類",
+          "url": "https://www.inside.com.tw/article/43133-adobe-fy26-ai-first-revenue-450-million-fy27-three-subscription-categories-creativity-productivity-cxo",
+          "summary": "Adobe 財報這次改分類，最直接的效果是讓投資人看到每一塊業務各自的成長速度。Adobe 給的 FY27 指引已經把三類分開寫，Creativity 訂閱營收大致持平，Productivity 預期高個位數成長。",
+          "published": "2026-12-10T10:00:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "OpenAI 官方部落格",
+          "title": "How much water and electricity does AI use?",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+          "published": "2026-12-09T09:00:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+          "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+          "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+          "published": "2026-12-09T22:19:32+00:00"
+        },
+        {
+          "category": "company",
+          "source": "The Verge AI",
+          "title": "Google is rolling out its Gemini AI agent for work",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+          "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning […]",
+          "published": "2026-12-09T14:30:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "Meta Muse AI代理人在臺灣上線，整合到FB、Messenger",
+          "url": "https://www.ithome.com.tw/news/181196",
+          "summary": "就在Google宣布擴大Gemini agent服務範圍及推出minis代理人預覽版後，Meta也宣布將個人版AI代理人Muse AI推向Facebook及Messenger，而且臺灣也可使用了。",
+          "published": "2026-12-10T12:12:25+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "聯發科整合台積電 CoWoS-L 與英特爾 EMIB 技術，AI 晶片封裝進入成本與良率競賽",
+          "url": "https://technews.tw/2026/12/10/mediatek-integrates-tsmcs-cowos-l-and-intels-emib-technologies/",
+          "summary": "外媒報導，IC 設計龍頭聯發科近期提交一項美國專利申請，提出將台積電 CoWoS-L 與英特爾 EMIB（Em […]",
+          "published": "2026-12-10T07:00:40+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "當 AI 算力走向邊緣端，為什麼機器人仍然需要雲端？AWS 解讀 Physical AI 商機",
+          "url": "https://www.inside.com.tw/article/43141-aws-reinvent-2026-physical-ai-cloud-edge-computing",
+          "summary": "隨著 AI 從數位世界走向物理世界，許多即時運算需求將轉移至邊緣端，但機器人的模型開發、模擬測試、持續學習，以及大規模部署的成本考量，仍可能為雲端服務業者創造新的成長動能。",
+          "published": "2026-12-10T09:43:00+00:00"
+        }
+      ]
+    },
+    "tools": {
+      "name": "AI 新工具",
+      "items": [
+        {
+          "category": "tools",
+          "source": "Product Hunt",
+          "title": "AI Search Console by Writesonic",
+          "url": "https://www.producthunt.com/products/writesonic-2",
+          "summary": "Search Console for ChatGPT: from mention to conversion Discussion | Link",
+          "published": "2026-12-10T06:01:27+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "liebridunin1973/meshmuse",
+          "url": "https://github.com/liebridunin1973/meshmuse",
+          "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+          "published": "2026-12-07T01:16:07+00:00",
+          "stars": 1422,
+          "language": null
+        },
+        {
+          "category": "tools",
+          "source": "Product Hunt",
+          "title": "Gemini Minis",
+          "url": "https://www.producthunt.com/products/g-suite-2",
+          "summary": "An agent model built for privacy and teamwork Discussion | Link",
+          "published": "2026-12-09T17:41:08+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "onuncapca1973/patchmind-free-api-for-blender",
+          "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+          "summary": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+          "published": "2026-12-07T11:16:52+00:00",
+          "stars": 714,
+          "language": null
+        },
+        {
+          "category": "tools",
+          "source": "Product Hunt",
+          "title": "Laminary",
+          "url": "https://www.producthunt.com/products/laminary",
+          "summary": "Each team's AI sees pending, in progress, and complete code Discussion | Link",
+          "published": "2026-12-09T14:08:48+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "erkamyaman/sleepytoken",
+          "url": "https://github.com/erkamyaman/sleepytoken",
+          "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+          "published": "2026-12-08T11:07:44+00:00",
+          "stars": 617,
+          "language": "Rust"
+        },
+        {
+          "category": "tools",
+          "source": "Product Hunt",
+          "title": "baton",
+          "url": "https://www.producthunt.com/products/baton-10",
+          "summary": "Keep coding when one Claude subscription runs out Discussion | Link",
+          "published": "2026-12-09T14:33:37+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "michaelheina/threejs-cinematic-skill-for-agents",
+          "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+          "summary": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + a full 64 s trailer example.",
+          "published": "2026-12-04T14:33:25+00:00",
+          "stars": 235,
+          "language": "JavaScript"
+        },
+        {
+          "category": "tools",
+          "source": "Product Hunt",
+          "title": "Tavus PAL Portal",
+          "url": "https://www.producthunt.com/products/tavus",
+          "summary": "In-person AI kiosk that talks, listens and takes orders Discussion | Link",
+          "published": "2026-12-09T17:58:32+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "nazribenla/jastxmarket",
+          "url": "https://github.com/nazribenla/jastxmarket",
+          "summary": "JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Trading Portal: https://www.jastxmarket.com/ |Born from the Core DNA of TradingView. Pioneering the AI Era of Global Quantitative Trading.",
+          "published": "2026-12-05T05:08:53+00:00",
+          "stars": 221,
+          "language": "TypeScript"
+        },
+        {
+          "category": "tools",
+          "source": "Product Hunt",
+          "title": "Encore",
+          "url": "https://www.producthunt.com/products/encore-3",
+          "summary": "Let your agent ship to production in your own cloud Discussion | Link",
+          "published": "2026-12-09T16:35:46+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "scarletdonorhovel/kiri-agent-extended",
+          "url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
+          "summary": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
+          "published": "2026-12-04T00:15:53+00:00",
+          "stars": 200,
+          "language": null
+        },
+        {
+          "category": "tools",
+          "source": "Product Hunt",
+          "title": "Dotmail by OpenAI",
+          "url": "https://www.producthunt.com/products/openai",
+          "summary": "Give your ChatGPT agent its own email address Discussion | Link",
+          "published": "2026-12-09T10:31:35+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "kuraneko1/gemini-desktop-commander-mcp",
+          "url": "https://github.com/kuraneko1/gemini-desktop-commander-mcp",
+          "summary": "Gemini に Desktop Commander を MCP 接続するための OAuth 認証プロキシと導入指南（トークン30日・リフレッシュ非ローテーション・承認ワンクリック化）",
+          "published": "2026-12-05T00:51:42+00:00",
+          "stars": 196,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "Product Hunt",
+          "title": "MiniMax Code",
+          "url": "https://www.producthunt.com/products/minimax",
+          "summary": "Coding harness and desktop agent built for token efficiency Discussion | Link",
+          "published": "2026-12-09T09:31:03+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "keirioriawy1989/freelane",
+          "url": "https://github.com/keirioriawy1989/freelane",
+          "summary": "Free AI API for developers: 13 top models behind one OpenAI-compatible endpoint. Chat right in PowerShell or set up OpenCode with every model in one command.",
+          "published": "2026-12-06T22:05:56+00:00",
+          "stars": 177,
+          "language": null
+        },
+        {
+          "category": "tools",
+          "source": "Product Hunt",
+          "title": "Paranormal Activity Monitor",
+          "url": "https://www.producthunt.com/products/paranormal-activity-monitor",
+          "summary": "Kill what your agent left running on your Mac. Discussion | Link",
+          "published": "2026-12-09T17:08:37+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "yoorrard/hangeul-gosu",
+          "url": "https://github.com/yoorrard/hangeul-gosu",
+          "summary": "한글(HWPX) 문서를 AI로 제작하고 점검하는 오픈소스 도구. 보고서·계획서·제안서·안내문의 표·도식·그래프를 한글 표와 도형으로 그리고, 쪽을 아래까지 채우고, 문장·수치·개인정보를 점검합니다. Claude 스킬, ChatGPT·Gemini·MCP 지원",
+          "published": "2026-12-06T13:43:54+00:00",
+          "stars": 130,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "Product Hunt",
+          "title": "camelRun by camelAI",
+          "url": "https://www.producthunt.com/products/camelai",
+          "summary": "Spin up reliable AI agents fast. Any model. $0 when idle. Discussion | Link",
+          "published": "2026-12-09T21:47:37+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "sahenjp/mekiki",
+          "url": "https://github.com/sahenjp/mekiki",
+          "summary": "Read-only OSS discovery, comparison, inspection, and anti-slopsquatting verification MCP server, CLI, and Agent Skill",
+          "published": "2026-12-04T17:18:46+00:00",
+          "stars": 129,
+          "language": "Rust"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "QuarkLocksmithDetect/AI-Engineering-Lab",
+          "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
+          "summary": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
+          "published": "2026-12-09T13:15:21+00:00",
+          "stars": 121,
+          "language": null
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
+          "url": "https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
+          "summary": "GPT Crawler collects website text into knowledge files that can be uploaded to a custom GPT or assistant.",
+          "published": "2026-12-09T13:15:11+00:00",
+          "stars": 117,
+          "language": null
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "NavyAccountant/AI-SDK-TypeScript-Toolkit",
+          "url": "https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit",
+          "summary": "AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents.",
+          "published": "2026-12-09T13:14:37+00:00",
+          "stars": 116,
+          "language": null
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "MayorBurst81/TanStack-AI-Toolkit",
+          "url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
+          "summary": "TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal experiences across AI providers.",
+          "published": "2026-12-09T13:14:34+00:00",
+          "stars": 116,
+          "language": null
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "PatrolNinjaVelocity/AI-SDK-App-Toolkit",
+          "url": "https://github.com/PatrolNinjaVelocity/AI-SDK-App-Toolkit",
+          "summary": "AI SDK helps TypeScript developers build provider-agnostic AI applications, generative interfaces, and agents.",
+          "published": "2026-12-09T13:14:57+00:00",
+          "stars": 116,
+          "language": null
+        }
+      ]
+    },
+    "research": {
+      "name": "ML / DL / NLP 新技術",
+      "items": [
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+          "url": "https://arxiv.org/abs/2612.15491v1",
+          "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to larger teacher models and broader task domains. We instead propose to contrast a strong teacher with a negatively steered version of itself, using a natural-language description encouraging undesirable behaviors. This removes the need for task-specific RL trainin…",
+          "published": "2026-12-09T18:59:52+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "On the science of autonomous research and discovery I",
+          "url": "https://arxiv.org/abs/2612.15488v1",
+          "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoretical models and realistic experiments (frontier LLMs hill-climbing real optimization tasks in a simple harness loop). Our theoretical model allows us to measure the dependence of performance on detail…",
+          "published": "2026-12-09T18:59:03+00:00"
+        },
+        {
+          "category": "research",
+          "source": "Hugging Face Daily Papers",
+          "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+          "url": "https://huggingface.co/papers/2612.13082",
+          "summary": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis. Yet in experimental science a sound argument is not enough: answers must be won at the bench from noisy, imperfect instruments under a finite budget, and reported with an error bar that covers the truth. Moving evaluation from reasoning to hands-on experimentation, we introduce OpticsLab, an interactive benchmark testing whether LLM agents can …",
+          "published": "2026-12-08T19:00:00+00:00",
+          "upvotes": 40
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (November 30 - December 6) - 2026",
+          "title": "MemRSI",
+          "url": "https://academy.dair.ai/papers/memrsi-learning-self-improving-memory-agents-via-recursive-policy-harness-evolut-2611.36706",
+          "summary": "Memory policies for personal agents are usually trained with RL inside a harness designed in advance. As the policy improves, its failure modes change, while the fixed harness keeps organizing interaction and feedback for the old ones. Researchers from Meta and colleagues introduce MemRSI, a framework in which a memory manager and the harness that trains it improve together.",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+          "url": "https://arxiv.org/abs/2612.15445v1",
+          "summary": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermediate decisions can also become overly prescriptive, narrowing what counts as a promising strategy to make progress. In AI research, even obtaining sufficient reliable, not noisy feedback is quite expensive. We introduce PESTO, or \"Paper-Extracted Surrogate Task Optimization\", an approach for improvi…",
+          "published": "2026-12-09T18:40:59+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+          "url": "https://arxiv.org/abs/2612.15470v1",
+          "summary": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillation pipelines rely on closed-source teachers and external 3D tools that sacrifice native reasoning. We trace this bottleneck to two root causes: conflating per-turn deliberation depth with cross-turn …",
+          "published": "2026-12-09T18:51:44+00:00"
+        },
+        {
+          "category": "research",
+          "source": "Hugging Face Daily Papers",
+          "title": "SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale",
+          "url": "https://huggingface.co/papers/2612.14240",
+          "summary": "Pixel-level abilities let a multimodal large language model (MLLM) perceive and refer to image regions. SAMTok shows that two discrete tokens can represent an object, enabling an unchanged MLLM to learn region understanding and mask generation through next-token prediction. However, its tokenizer requires mask inputs, its training data provide limited dense grounded descriptions, and balancing region understanding with mask generation remains challenging. We present SAMTok-v2 with four significant improvements: (1) A flexible-prompt object tokenizer maps point, box, and mask prompts to a shar…",
+          "published": "2026-12-08T19:00:00+00:00",
+          "upvotes": 29
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (November 30 - December 6) - 2026",
+          "title": "Typed-Decision Models",
+          "url": "https://academy.dair.ai/papers/small-heads-strong-decisions-a-controlled-study-of-typed-decision-models-2611.15592",
+          "summary": "Typed-decision models such as Jev read a text and answer structured questions about it (yes/no checks, choices among labelled options, graded scores) with a small readout on top of a language model. Open models in this category each pair a different readout with a different backbone, training mix, and recipe, so it is unclear which choices matter. This study re-implements five published readouts and trains all of them under one protocol with the same backbone, the same 15 public English sources, the same recipe, and the same seed.",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "Can Language Models Learn from Failures Alone at Test Time?",
+          "url": "https://arxiv.org/abs/2612.15433v1",
+          "summary": "Test-time training (TTT), where language models (LMs) undergo parameter updates during inference, has emerged as a promising approach for adapting LMs to individual problems. Prior work on problem-specific TTT often operates in hill-climbing settings, where candidate solutions can be evaluated with a fine-grained scalar reward. This paper asks: how far can test-time training go when learning only from failures, without such fine-grained feedback? We adapt a range of existing optimization methods to this regime and propose Controlled Redistribution (CoRed), which treats failure-only TTT as con…",
+          "published": "2026-12-09T18:33:24+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+          "url": "https://arxiv.org/abs/2612.15467v1",
+          "summary": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount of computation from the number of parameters. We observe that varying recurrence depth offers a range of accuracy-latency trade-offs, creating an opportunity to accommodate requests with diverse compute budgets. Exploiting this flexibility requires improving both model quality at target recurrence d…",
+          "published": "2026-12-09T18:50:22+00:00"
+        },
+        {
+          "category": "research",
+          "source": "Hugging Face Daily Papers",
+          "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+          "url": "https://huggingface.co/papers/2612.13254",
+          "summary": "Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Existing benchmarks for code generation at the repository level include the module layout or the function signature and types in the input document, or check the correctness of a submission against a reference solution. We introduce Spec2Repo to evaluate the ability of language models to generate cod…",
+          "published": "2026-12-08T19:00:00+00:00",
+          "upvotes": 28
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (November 30 - December 6) - 2026",
+          "title": "Self-Evolving Memory Failures",
+          "url": "https://academy.dair.ai/papers/where-self-evolving-memory-systems-lose-their-gains-failure-modes-of-the-evoluti-2611.39847",
+          "summary": "This paper tests the three assumptions behind self-evolving memory loops (evaluation finds failures, edits repair them, and accepted repairs persist) on three conversational memory benchmarks and finds that none fully holds. Rescoring an unchanged system changes which questions fail, so at least half of accepted single-step gains fall within evaluation noise, and edits to shared memory components break questions they do not target, while repairs decline toward noise level over rounds and regressions persist. Adding verified feedback, repair rounds, and paired acceptance to MemPro raises held-…",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "When English Says Only \"You\": Script and Social Register in LLM Generation",
+          "url": "https://arxiv.org/abs/2612.15419v1",
+          "summary": "Does requesting Latin-script romanization change the address register an LLM chooses when translating English \"you\"? We test eight models from five vendors on seven languages, with 242 message frames in three social contexts. Under the tested prompts, judges label romanized output as more familiar in every language; the instruction's friend cue may contribute. Judge-derived sensitivity does not detectably decrease in Telugu or Kannada (Telugu is exploratory), and increases in Hindi under both LLM judges. The predicted ordering by romanized volume reverses under the primary judge only. Urdu mo…",
+          "published": "2026-12-09T18:22:03+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+          "url": "https://arxiv.org/abs/2612.15466v1",
+          "summary": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean code that are far beyond the scale of human review. Is it a proof or a hack, and can we tell the difference? A highly intelligent system may discover ways of hijacking the verifier that we have never seen and may not anticipate. We propose the $D^2$ Test (Demonstration and Diversification), which det…",
+          "published": "2026-12-09T18:50:10+00:00"
+        },
+        {
+          "category": "research",
+          "source": "Hugging Face Daily Papers",
+          "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+          "url": "https://huggingface.co/papers/2612.15486",
+          "summary": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captured by the encoder, regardless of query density. We introduce CROSSBOW, an efficient, lightweight adapter that refines the representation of a frozen, pretrained reconstruction model and thereby enabling fine-grained high-resolution reconstruction. Our core innovation is to decouple high-resolution…",
+          "published": "2026-12-08T19:00:00+00:00",
+          "upvotes": 23
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (November 30 - December 6) - 2026",
+          "title": "ReAPO",
+          "url": "https://academy.dair.ai/papers/simplicity-is-enough-react-agents-for-prompt-optimization-2611.36061",
+          "summary": "ReAPO casts prompt optimization as a plain ReAct loop with tools to evaluate a prompt and reflect on its errors, with no population, mutation schedule, or search tree. Across multi-hop QA, math, fact verification, instruction following, privacy-conscious delegation, and real enterprise agent tasks, it matches or beats specialized prompt optimizers with 2-7x fewer evaluation rollouts and lower API cost on the public benchmarks. The authors report confidence intervals over several runs and show that single-run comparisons on small benchmarks can rank optimizers in the wrong order because LLM va…",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing",
+          "url": "https://arxiv.org/abs/2612.15402v1",
+          "summary": "Cross-lingual representation alignment aims to improve large language model (LLM) performance in low-resource languages by encoding semantically equivalent inputs similarly across languages. This approach is motivated by the observed correlation between performance gaps relative to English and differences in middle-layer representations. Common alignment objectives, such as distance-based and contrastive losses, reward complete match between the representations of parallel sentences without explicitly distinguishing task-relevant differences from language identity. In a controlled steering ex…",
+          "published": "2026-12-09T18:11:18+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
+          "url": "https://arxiv.org/abs/2612.15449v1",
+          "summary": "Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language model. In this work, we present an energy efficient, fast and scalable time-domain similarity search engine with three contributions. First, a reconfigurable chunk interconnect supports variable vector dimensions with multiple connection configurations, reducing transmission-gate count by 79.2% versus all-to-all connection for 16 CAM chunks with 4 max connection per row. Second, a top-1 selection ci…",
+          "published": "2026-12-09T18:43:20+00:00"
+        },
+        {
+          "category": "research",
+          "source": "Hugging Face Daily Papers",
+          "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+          "url": "https://huggingface.co/papers/2612.15485",
+          "summary": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence regions in feed-forward 3D foundation models. Such filtering, however, only removes distractors without recovering the static content they occlude, leaving holes in the reconstruction. We present DiFF3R, a feed-forward framework that approaches distractor-free reconstruction as a completion task, p…",
+          "published": "2026-12-08T19:00:00+00:00",
+          "upvotes": 19
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (November 30 - December 6) - 2026",
+          "title": "Nemotron Retrieval Models",
+          "url": "https://academy.dair.ai/papers/nemotron-3-5-embed-and-rerank-open-state-of-the-art-models-for-multimodal-and-mu-2612.02850",
+          "summary": "NVIDIA releases Nemotron 3.5 Embed and Rerank, a family of open-weight retrieval models at 8B and 1B sizes covering multilingual text retrieval, visual document retrieval, and reranking. The multimodal embedder adds document images while keeping its text embeddings unchanged, so existing text indexes still work, and the 1B models come from the 8B teachers through retrieval-aware pruning and distillation. The family reports state-of-the-art results on RTEB, on ViDoRe v3 among single-vector retrievers, and on ViDoRe v3.1 reranking, and adding the reranker raised accuracy while lowering token us…",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+          "url": "https://arxiv.org/abs/2612.15369v1",
+          "summary": "Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation after generation, and its accuracy on tasks with distributed information rises without answer labels. We ask what such a multi-agent system learns. We rebuild the RCI chain of He et al. (2026) with a 4B model and low-rank adapters on one consumer GPU, run four generations in two independent lineages, and write group accuracy as a sum over the number of private facts available to an agent. The di…",
+          "published": "2026-12-09T17:46:54+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+          "url": "https://arxiv.org/abs/2612.15448v1",
+          "summary": "Pretrained optimizers have shown promise in learning reusable search strategies across black-box optimization problems. However, existing pretrained optimizers primarily address unconstrained problems, while learning-based approaches to constrained multi-objective optimization problems (CMOPs) remain largely limited to specific search mechanisms. A key challenge in learning generalizable search strategies for CMOPs is that complex interactions between objectives and constraints require dynamically balancing feasibility, convergence, and diversity across different problems and search stages. T…",
+          "published": "2026-12-09T18:42:44+00:00"
+        },
+        {
+          "category": "research",
+          "source": "Hugging Face Daily Papers",
+          "title": "Exploring Visual Representations for World-Action Models",
+          "url": "https://huggingface.co/papers/2612.12528",
+          "summary": "In this paper, we study which visual representation a world-action model should use as its state, the space in which it predicts how a scene evolves and which actions to take. Specifically, we conduct a controlled study (VR4WAM) that varies only this space and trains more than 100 world-action models of the same architecture from scratch. We first compare single spaces, two reconstruction latents from video and image generators and four representation latents from pretrained encoders, and evaluate each in and out of domain: representation latents provide a better state, predominantly out of d…",
+          "published": "2026-12-08T19:00:00+00:00",
+          "upvotes": 15
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs",
+          "url": "https://arxiv.org/abs/2612.15368v1",
+          "summary": "Newly open-sourced research-level Lean 4 formalizations from Google DeepMind, OpenAI, Anthropic, and Teorth move neural theorem proving beyond self-contained competition problems, yet raw repositories remain unstratified, partially tainted by unfinished proofs, and flattened into isolated files. We introduce HyperLean, a unified multi-corpus Lean 4 AND-OR proof hypergraph, stratified dataset index, and hypergraph-guided training framework spanning 72 repository builds (17.24M declarations and 164.3M proof-premise records). We construct frozen whole-paper splits (train, val, test, and live-aud…",
+          "published": "2026-12-09T17:46:31+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "$π^2$-Flow: Analyzing and Improving $π$-Flow",
+          "url": "https://arxiv.org/abs/2612.15428v1",
+          "summary": "Few-step distillation of diffusion models is widely performed with distribution matching distillation (DMD), which achieves high visual quality at the cost of sample diversity. Recently, $π$-Flow has emerged as a promising alternative that preserves diversity by training a velocity policy to imitate the teacher along student-generated trajectories, yet it still lags behind DMD in visual quality, especially at 2 NFE. In this work, we show that this gap stems from state-dependent teacher reliability: while $π$-Flow queries the teacher at student-generated states, a diffusion teacher is reliable…",
+          "published": "2026-12-09T18:29:36+00:00"
+        }
+      ]
+    },
+    "lab": {
+      "name": "AI研究所",
+      "items": [
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "nexu-io/openmotion",
+          "url": "https://github.com/nexu-io/openmotion",
+          "summary": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
+          "published": "2026-05-11T09:40:38+00:00",
+          "stars": 19475,
+          "language": "TypeScript",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "NanmiCoder/cc-haha",
+          "url": "https://github.com/NanmiCoder/cc-haha",
+          "summary": "本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git worktrees, diffs, skills marketplace, multi-model, Computer Use, task-aware desktop pets; remote via WeChat, Feishu, DingTalk, Telegram, WhatsApp & H5.",
+          "published": "2026-03-31T17:30:14+00:00",
+          "stars": 15791,
+          "language": "TypeScript",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "mni-ml/framework",
+          "url": "https://github.com/mni-ml/framework",
+          "summary": "A machine learning library with a TypeScript API and Rust backend. CUDA and WebGPU compatibility. Built to understand how ML frameworks and models work internally.",
+          "published": "2026-01-08T00:45:53+00:00",
+          "stars": 1025,
+          "language": "Rust",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "BuilderIO/agent-native",
+          "url": "https://github.com/BuilderIO/agent-native",
+          "summary": "A framework for building agentic apps",
+          "published": "2026-03-12T14:57:10+00:00",
+          "stars": 7863,
+          "language": "TypeScript",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "AgriciDaniel/claude-ads",
+          "url": "https://github.com/AgriciDaniel/claude-ads",
+          "summary": "Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X): source-grounded audits, deterministic findings and evidence coverage, versioned JSON reports, and capability-gated account changes.",
+          "published": "2026-02-11T13:01:49+00:00",
+          "stars": 11675,
+          "language": "Python",
+          "must_include": true
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "source": "AI研究所・AI 日報平台",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "AI研究所・GitHub 熱門開源",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "source": "TechCrunch AI",
+      "ok": true,
+      "count": 17
+    },
+    {
+      "source": "The Verge AI",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "source": "VentureBeat AI",
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
+    },
+    {
+      "source": "iThome",
+      "ok": true,
+      "count": 11
+    },
+    {
+      "source": "科技新報",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "source": "數位時代",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "INSIDE",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "OpenAI 官方部落格",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "source": "Anthropic 官方新聞",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Google AI 官方部落格",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "source": "Product Hunt",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "source": "Hacker News Show HN",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Google DeepMind 部落格",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Hacker News 熱門 AI 討論",
+      "ok": false,
+      "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "ok": true,
+      "count": 40
+    },
+    {
+      "source": "arXiv 機器學習 (cs.LG)",
+      "ok": true,
+      "count": 40
+    },
+    {
+      "source": "Hugging Face Daily Papers",
+      "ok": true,
+      "count": 22
+    },
+    {
+      "source": "dair-ai AI Papers of the Week",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "source": "GitHub 新興專案",
+      "ok": true,
+      "count": 30
+    }
+  ]
+}
