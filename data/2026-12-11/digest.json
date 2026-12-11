@@ -1,0 +1,331 @@
+{
+  "headline": "AI走向合規驗證與本地部署，代理可靠性受檢視",
+  "items": [
+    {
+      "id": 3,
+      "title": "國科會臺南新資料中心鎖定PUE 1.25",
+      "brief": "臺南沙崙新算力中心2029年啟用，PUE目標1.25以下",
+      "summary": "國科會12月11日在臺南沙崙舉行「智慧創新算力中心」動土典禮，中心由國研院國網中心負責建置，預計2029年啟用。除了擴充國內AI與高效能運算資源，設計也將智慧節能納入規劃。這是台灣擴充AI算力的重要基礎建設。",
+      "facets": {
+        "event": "國科會12月11日在臺南沙崙舉行新資料中心動土典禮，中心由國研院國網中心負責建置，預計2029年啟用。",
+        "background": "目的在擴充國內AI與高效能運算資源，設計上將智慧節能納入規劃，而非僅增加機房規模。",
+        "impact": "完成後可增加國內AI與高效能運算算力供給，並以PUE不高於1.25為目標，有助降低單位算力用電壓力。",
+        "outlook": "後續值得觀察2029年啟用進度、實際PUE表現，以及綠建築與智慧建築雙鑽石級標準是否如期達成。"
+      },
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/181248",
+      "original_title": "國科會臺南新資料中心鎖定PUE 1.25以下，預計2029年啟用"
+    },
+    {
+      "id": 5,
+      "title": "輝達提晶片所有權保留防走私",
+      "brief": "輝達向眾議院提端到端合規，系統所有權由輝達保留",
+      "summary": "輝達執行長黃仁勳12月10日出席眾議院情報委員會閉門聽證，就與Alice Huang的關係與個人裝置管理道歉，並提出端到端合規出貨模式。方案重點是輝達保留供應給區域雲端業者的電腦系統所有權，Vera Rubin將只提供區域雲端業者。不過議員會後仍表示疑問未解，民主黨議員Jim Himes稱此為「反情報災難」，顯示國會對防走私成效仍有疑慮。",
+      "facets": {
+        "event": "黃仁勳12月10日出席眾議院情報委員會閉門聽證並道歉，提出輝達保留系統所有權的端到端合規出貨模式，Vera Rubin只供區域雲端業者。",
+        "background": "背景是外界對輝達晶片遭走私與轉用的疑慮升高，輝達需要向國會說明如何確保先進系統不被轉用。",
+        "impact": "若採行，區域雲端業者取得的是輝達保有所有權的系統而非買斷硬體，將改變先進AI晶片的交付與管控方式，也回應美國對晶片流向的國安關切。",
+        "outlook": "接下來要看此模式是否正式落地、適用範圍如何界定，以及國會議員所稱未解疑問能否在後續說明中釐清。"
+      },
+      "category": "company",
+      "source": "INSIDE",
+      "url": "https://www.inside.com.tw/article/43146-jensen-huang-house-intelligence-committee-apology-vera-rubin-end-to-end-compliance-model",
+      "original_title": "黃仁勳向眾議院道歉，提改善「租賃式」出口方案 ，Nvidia 保有所有權"
+    },
+    {
+      "id": 7,
+      "title": "Google更新SynthID推Verify API",
+      "brief": "SynthID可查C2PA憑證，Google另推Verify API",
+      "summary": "Google更新SynthID Detector，使其能檢查C2PA Content Credentials，並推出Verify AI API。這顯示Google正把浮水印偵測與內容憑證檢查結合，擴大AI內容驗證的依據。",
+      "facets": {
+        "event": "Google宣布更新SynthID Detector以檢查C2PA Content Credentials，並推出Verify AI API。",
+        "background": "Google此次將SynthID Detector與C2PA Content Credentials檢查放在同一更新中，並另推API產品。",
+        "impact": "媒體、平台與開發者可透過憑證與API核對內容來源，降低只靠浮水印偵測的盲點，並更容易把驗證接進產品流程。",
+        "outlook": "後續值得觀察Verify AI API的開放範圍、與C2PA憑證的互通程度，以及第三方採用情況。"
+      },
+      "category": "company",
+      "source": "Google AI 官方部落格",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "original_title": "New updates to SynthID Detector"
+    },
+    {
+      "id": 11,
+      "title": "美國封殺遠端取晶片 東南亞建設喊卡",
+      "brief": "美國限制中國遠端存取先進晶片，東南亞資料中心停擺",
+      "summary": "隨著美國限制中國企業透過海外資料中心遠端存取先進AI晶片，東南亞資料中心產業正面臨一波停擺。原本蓬勃發展的區域建設因此急喊卡，顯示管制已從硬體出口延伸到海外使用方式。",
+      "facets": {
+        "event": "美國限制中國企業透過海外資料中心遠端存取先進AI晶片後，東南亞多項資料中心建設急喊卡。",
+        "background": "背景是美國正封殺中國取得先進晶片的管道，管制對象從晶片本身擴大到海外資料中心的遠端存取。",
+        "impact": "東南亞資料中心業者面臨停擺壓力，跨國布局的合規成本上升，先進算力供應鏈的區域分工也可能重整。",
+        "outlook": "後續要觀察哪些建設恢復、哪些客戶被排除，以及業者如何調整遠端存取與身分驗證機制。"
+      },
+      "category": "company",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/11/southeast-asia-data-center-stopped/",
+      "original_title": "美封殺中國獲取晶片管道，東南亞資料中心多項建設急喊卡"
+    },
+    {
+      "id": 17,
+      "title": "Chrome與Edge停信P-256憑證",
+      "brief": "Chrome、Edge 2027年停信P-256憑證，後量子遷移提前",
+      "summary": "資安週報指出，繼AI研究引發密碼學安全疑慮後，專家研判若成果涉及橢圓曲線離散對數問題，P-256、secp256k1與Curve25519相關演算法都可能受衝擊。受此影響，Google與微軟宣布Chrome及Edge將自2027年3月15日起停止信任採用ECDSA P-256金鑰的CA憑證。同時Anthropic與OpenAI將後量子密碼學遷移時程提前至2027年上半年，Cloudflare也把全面轉型由2029年提前至2027年。",
+      "facets": {
+        "event": "Google與微軟宣布Chrome及Edge自2027年3月15日起停止信任採用ECDSA P-256金鑰的CA憑證；Anthropic、OpenAI與Cloudflare也提前後量子遷移時程。",
+        "background": "背景是AI研究引發密碼學疑慮，專家研判若涉及ECDLP，P-256、secp256k1及Curve25519相關演算法可能受衝擊，促使業者加速因應。",
+        "impact": "使用P-256憑證的網站與服務需提前更換憑證與金鑰，後量子密碼學轉型壓力從長期規劃變成近程工程排程。",
+        "outlook": "後續值得觀察2027年3月停信前的憑證更換進度，以及Anthropic、OpenAI在2027年上半年遷移的實際範圍。"
+      },
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/181237",
+      "original_title": "【資安週報】1207～1211，Chrome、Edge明年3月停止信任P-256 CA憑證，NemesIIS漏洞攻擊席捲全球"
+    },
+    {
+      "id": 27,
+      "title": "Cekura語音AI情緒智商基準",
+      "brief": "Cekura公開語音AI基準，幫團隊比較模型情緒理解能力",
+      "summary": "Cekura團隊過去兩年為領先的語音AI團隊執行評測，發現「該選哪個模型」是客戶最常問的問題，因此公開語音AI benchmarks網站。今日推出以情緒智商為重點的基準，讓團隊能比較不同模型的情緒理解能力。",
+      "facets": {
+        "problem": "語音AI團隊選模型時缺乏可比較的基準，尤其難以評估模型對情緒與語氣的理解差異。",
+        "method": "Cekura基於兩年來為語音AI團隊執行評測的經驗，公開benchmarks網站並推出情緒智商基準。",
+        "usage": "團隊可到benchmarks.cekura.ai查看基準結果，作為選型比較的起點，再用自家情境驗證。",
+        "advantage": "能用同一套基準比較不同模型，減少只憑印象或單一案例選型的盲目性。"
+      },
+      "category": "tools",
+      "source": "Hacker News Show HN",
+      "url": "https://news.ycombinator.com/item?id=50840628",
+      "original_title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI"
+    },
+    {
+      "id": 28,
+      "title": "一指令在Ollama裝好本機AI",
+      "brief": "一條指令檢查裝置並選最佳模型，離線在本機跑AI",
+      "summary": "51bodila/all-uncensored-ai主打在本機或手機上運行自己的AI，透過Ollama完成安裝與調校。使用者下一個指令後，工具會先檢查裝置、挑選排名最佳的模型，再自動安裝與調整設定。強調免費、離線與隱私，適合不想把資料送上雲端的個人使用情境。",
+      "facets": {
+        "problem": "想在本機或手機跑AI的人，常卡在選模型、裝Ollama與調校設定的門檻。",
+        "method": "工具以一條指令檢查裝置、挑選排名最佳的模型，並在Ollama中完成安裝與調校。",
+        "usage": "在本機或手機執行該指令即可開始，流程由工具依裝置狀況自動選模型與設定。",
+        "advantage": "免費、離線且資料留在本機，隱私較好，也省去手動比對模型與設定的時間。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "original_title": "51bodila/all-uncensored-ai"
+    },
+    {
+      "id": 33,
+      "title": "Exa 3.1加速AI代理搜尋",
+      "brief": "Exa 3.1主打更快搜尋與更大結構化索引，瞄準AI代理",
+      "summary": "Exa推出3.1版，主打為AI代理提供更快的搜尋，並擴大其結構化索引。對需要即時查資料的代理應用而言，搜尋速度與索引規模直接影響回應品質。",
+      "facets": {
+        "problem": "AI代理在執行任務時需要快速取得外部資訊，搜尋慢或索引不足會拖慢流程並降低答案完整度。",
+        "method": "Exa 3.1透過更快的搜尋機制與更大的結構化索引來支援代理查詢。",
+        "usage": "開發者可將Exa搜尋接進AI代理流程，作為代理查資料的搜尋層。",
+        "advantage": "代理能更快取得結構化結果，減少等待時間，讓多步驟任務更順暢。"
+      },
+      "category": "tools",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/exa-ai",
+      "original_title": "Exa 3.1"
+    },
+    {
+      "id": 37,
+      "title": "frugl本機微調1B模型免雲端GPU",
+      "brief": "frugl讓你在本機微調1B LLM，不必租雲端GPU",
+      "summary": "frugl主打在本機微調10億參數（1B）語言模型，不需要雲端GPU。對想用自有資料調整小模型、又不想負擔雲端運算成本的開發者而言，這降低了實驗門檻。",
+      "facets": {
+        "problem": "微調語言模型通常需要雲端GPU，個人開發者與小團隊容易受成本與環境限制。",
+        "method": "frugl讓使用者直接在本機微調1B LLM，避開雲端GPU需求。",
+        "usage": "在自己機器上準備資料並執行微調流程，即可開始調整1B模型。",
+        "advantage": "省去雲端GPU租用成本，資料也能留在本機，適合低成本試驗與客製化。"
+      },
+      "category": "tools",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/frugl-3",
+      "original_title": "frugl"
+    },
+    {
+      "id": 38,
+      "title": "iPhone離線跑Qwen大模型預覽",
+      "brief": "8GB iPhone離線跑Qwen4-35B-A3B，支援語音與文字聊天",
+      "summary": "TensorFold for iPhone主打離線語音與文字聊天，在8GB iPhone上運行Qwen4-35B-A3B，目前為預覽版。App採AGPL-3.0授權，TensorFold引擎採Apache 2.0。能在手機上離線運行此規模模型，顯示大模型在手機端離線運行的可行性。",
+      "facets": {
+        "problem": "手機AI聊天多半依賴雲端，離線可用性與隱私受限，且大模型難以塞進手機。",
+        "method": "TensorFold引擎讓Qwen4-35B-A3B能在8GB iPhone上離線運行，支援語音與文字聊天。",
+        "usage": "在iPhone安裝預覽版App即可試用，引擎與App分別採Apache 2.0與AGPL-3.0授權。",
+        "advantage": "不需連網即可聊天，資料留在裝置上，也證明大模型端側運行的可行性。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
+      "original_title": "ThinkOffApp/tensorfold-iphone"
+    },
+    {
+      "id": 52,
+      "title": "自我蒸餾為何讓推理崩塌",
+      "brief": "研究解析OPSD何時讓推理變短甚至崩塌，並與GRPO對比",
+      "summary": "On-policy self-distillation（OPSD）讓模型從獲得特權上下文（如標準答案）的自身副本學習，過去被報導能媲美甚至超越GRPO等可驗證獎勵強化學習，同時產生更短的推理。本文探討此方法何時、為何會出現思考崩塌，幫助理解其適用邊界。",
+      "facets": {
+        "research_problem": "OPSD雖能產生更短推理並在部分報導中媲美或超越GRPO，但其思考崩塌的條件與原因仍不清楚。",
+        "core_method": "核心方法是讓模型以獲得特權上下文的自身副本為教師進行自我蒸餾，本文進一步分析此機制何時導致推理崩塌。",
+        "results": "原文摘要僅提及OPSD過去被報導能媲美或超越GRPO並產生更短推理，原文未提供具體數據。",
+        "implication": "實務上使用自我蒸餾時需監控推理是否過度縮短或崩塌，不能只看答案正確率就假設方法穩定。"
+      },
+      "category": "research",
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "url": "https://arxiv.org/abs/2612.17319v1",
+      "original_title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models"
+    },
+    {
+      "id": 61,
+      "title": "部分重播修復多輪代理軌跡",
+      "brief": "用介入後的部分重播修復長程代理失敗，不必逐案手修",
+      "summary": "AI代理在真實應用中可靠性仍有限，多輪互動的失敗往往與上下文有關且難以逐案修復，錯誤還常出現在長程互動後段。本文提出介入式部分重播，針對出問題的片段進行修復。目標是降低長程任務失敗的修復成本，讓代理行為更可控。",
+      "facets": {
+        "research_problem": "多輪代理失敗具上下文依賴性，逐案修復耗時，且長程錯誤常在任務開始時難以預見。",
+        "core_method": "方法是對代理軌跡進行介入，並只重播出問題的部分片段來修復，而非從頭重跑整段任務。",
+        "results": "原文未提供具體數據。",
+        "implication": "對開發者而言，部分重播可望縮短除錯與修復時間，但何時介入、重播範圍如何界定仍需實務驗證。"
+      },
+      "category": "research",
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "url": "https://arxiv.org/abs/2612.17271v1",
+      "original_title": "Intervened partial replay for multi-turn agent trajectory repair"
+    },
+    {
+      "id": 64,
+      "title": "ReAPO用ReAct迴圈優化提示詞",
+      "brief": "ReAPO把提示詞優化變成ReAct迴圈，媲美專用優化器",
+      "summary": "ReAPO將提示詞優化重新定義為單純的ReAct迴圈，搭配可評估提示詞並反思錯誤的工具，不需族群、突變排程或搜尋樹。研究在多跳問答、數學、事實查核、指令遵循、隱私意識委派與企業代理任務中測試，宣稱能媲美或勝過專用提示詞優化器。",
+      "facets": {
+        "research_problem": "專用提示詞優化器常依賴族群、突變排程或搜尋樹，流程複雜且維護成本高。",
+        "core_method": "ReAPO把提示詞優化當成ReAct迴圈，用工具評估提示詞並反思錯誤，逐步改寫。",
+        "results": "研究涵蓋多跳問答、數學、事實查核、指令遵循、隱私委派與企業代理任務，結果媲美或勝過專用提示詞優化器，但原文未提供具體數據。",
+        "implication": "開發者可用更簡單的迴圈加工具來優化提示詞，減少自建搜尋演算法的負擔。"
+      },
+      "category": "research",
+      "source": "dair-ai Top AI Papers of the Week (November 30 - December 6) - 2026",
+      "url": "https://academy.dair.ai/papers/simplicity-is-enough-react-agents-for-prompt-optimization-2611.36061",
+      "original_title": "ReAPO"
+    },
+    {
+      "id": 73,
+      "title": "MiDiVLA用網路影片預訓練機器人",
+      "brief": "MiDiVLA從未標記網路影片學潛在動作，減少遙操作依賴",
+      "summary": "視覺-語言-動作（VLA）模型被視為通用機器人操作的重要路線，但仰賴大規模遙操作軌跡限制了擴展。MiDiVLA提出從未標記的網路影片中學習潛在動作，透過多尺度解耦的動態建模來預訓練。此方向若成立，可望大幅降低機器人學習的資料取得門檻。",
+      "facets": {
+        "research_problem": "VLA模型依賴大規模遙操作軌跡，資料取得昂貴且難以擴展到通用操作。",
+        "core_method": "MiDiVLA從未標記的網路影片學習潛在動作，以多尺度解耦動態建模進行預訓練。",
+        "results": "原文未提供具體數據。",
+        "implication": "若能用網路影片預訓練，機器人團隊可降低遙操作資料需求，但影片動作到實體操作的遷移仍需驗證。"
+      },
+      "category": "research",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://huggingface.co/papers/2612.16918",
+      "original_title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos"
+    },
+    {
+      "id": 75,
+      "title": "影片模型靠壓縮瑕疵作弊判方向",
+      "brief": "研究發現影片模型靠編解碼瑕疵判時間箭頭，而非真懂物理",
+      "summary": "判斷影片是正放還是倒放，是測試影片與世界模型時間理解的自然方法，稱為時間箭頭（Arrow of Time）。研究重新檢視此評測，發現非對稱的影片編解碼瑕疵會殘留在影片與其嵌入中，提供解題捷徑。換言之，模型可能靠壓縮痕跡作弊，而非真正理解時間與物理。",
+      "facets": {
+        "research_problem": "時間箭頭評測被用來檢驗影片與世界模型是否理解時間，但編解碼瑕疵可能讓模型走捷徑。",
+        "core_method": "研究重新檢視時間箭頭評測，並調查模型是否依賴非對稱編解碼瑕疵等捷徑線索。",
+        "results": "研究發現非對稱編解碼瑕疵會殘留在影片與嵌入中並提供捷徑，但原文未提供具體數據。",
+        "implication": "評估影片與世界模型時需排除編解碼捷徑，否則高分可能高估模型對時間與物理的真正理解。"
+      },
+      "category": "research",
+      "source": "arXiv 機器學習 (cs.LG)",
+      "url": "https://arxiv.org/abs/2612.17284v1",
+      "original_title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead"
+    },
+    {
+      "id": 76,
+      "title": "指Claude Code幫你改幾乎任何PC遊戲",
+      "brief": "讓Claude Code偵察逆向並生成模組素材",
+      "summary": "rehan-remade/universal-modder提供技能、工具與fal MCP，讓Claude Code能修改幾乎任何你擁有的PC遊戲。流程涵蓋偵察、逆向工程、fal生成的美術、3D與音訊、遊戲內測試與展示影片。對想快速做模組（mod）原型的人而言，這把原本繁瑣的流程包成代理可執行的步驟。",
+      "facets": {
+        "problem": "修改PC遊戲需要偵察、逆向、素材生成與測試等多種技能，門檻高且流程分散。",
+        "method": "專案結合技能、工具與fal MCP，讓Claude Code執行偵察、逆向工程、素材生成、遊戲內測試與展示影片製作。",
+        "usage": "將Claude Code指向遊戲並套用專案的技能與工具，即可開始mod流程。",
+        "advantage": "能用代理串起從分析到測試與展示的完整流程，加速模組原型製作。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/rehan-remade/universal-modder",
+      "original_title": "rehan-remade/universal-modder"
+    },
+    {
+      "id": 77,
+      "title": "DeepTutor終身個人化AI家教",
+      "brief": "DeepTutor主打終身個人化家教，開源文件與產品同步推出",
+      "summary": "HKUDS/DeepTutor以「終身個人化家教」為定位，GitHub星數達66,877。專案同時提供開源文件網站deeptutor.info與面向所有人的產品deeptutor.studio。其定位強調長期與個人化，而非單次問答。",
+      "facets": {
+        "problem": "學習工具多半只回答單一問題，難以依個人進度與需求提供長期、連續的個人化指導。",
+        "method": "DeepTutor以終身個人化家教為核心設計，並提供開源文件與產品入口供使用者依需求選擇。",
+        "usage": "可先看開源文件deeptutor.info了解用法，或直接使用deeptutor.studio產品體驗。",
+        "advantage": "個人化與長期陪伴的定位，有助學習者獲得連續回饋，而非每次從零開始提問。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/HKUDS/DeepTutor",
+      "original_title": "HKUDS/DeepTutor"
+    },
+    {
+      "id": 78,
+      "title": "讓代理用你已登入的Chrome",
+      "brief": "讓代理用已登入的真實Chrome，一句提示完成設定",
+      "summary": "browser-use/browser-harness讓Claude Code、Codex或Cursor能使用你已登入的真實Chrome瀏覽器。專案強調只需一句提示即可完成設定，並以MIT授權開源。對需要登入狀態才能執行的網頁任務而言，這省去了另開無頭瀏覽器重新登入的麻煩。",
+      "facets": {
+        "problem": "代理操作網頁時常需要登入狀態，重新登入或無頭瀏覽器會增加設定與驗證成本。",
+        "method": "browser-harness讓Claude Code、Codex或Cursor直接使用已登入的真實Chrome，並以一句提示完成設定。",
+        "usage": "用一句提示安裝設定後，即可讓支援的代理透過你的Chrome執行網頁任務。",
+        "advantage": "保留既有登入狀態，減少重複登入與授權摩擦，MIT授權也方便自行部署與修改。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/browser-use/browser-harness",
+      "original_title": "browser-use/browser-harness"
+    },
+    {
+      "id": 79,
+      "title": "一指令用代理複製爆紅影片流程",
+      "brief": "hypit用AI代理換臉、換詞與B-roll，一指令產100變體",
+      "summary": "hypit-ai/hypit主打用AI代理複製爆紅影片的完整工作流程，不只是改寫腳本。流程包含換臉、換台詞與更換B-roll，並宣稱可用一條指令產出100個變體。對短影音創作者而言，價值在於把選題後的製作流程自動化，而非保證觀看數。",
+      "facets": {
+        "problem": "爆紅影片的製作流程包含腳本、臉部、台詞與B-roll，逐項手作耗時且難以快速產出多版本。",
+        "method": "hypit以AI代理串起換臉、換詞與更換B-roll的完整工作流程，並以一條指令批量產出變體。",
+        "usage": "用一條指令啟動流程，輸入來源影片後即可產出多個變體版本。",
+        "advantage": "能快速測試不同版本，縮短短影音製作週期；專案宣稱的觀看效果仍需自行驗證。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/hypit-ai/hypit",
+      "original_title": "hypit-ai/hypit"
+    },
+    {
+      "id": 80,
+      "title": "一指令抽出網站完整設計系統",
+      "brief": "design-extract抽出DTCG權杖與多平台程式碼，附MCP伺服器",
+      "summary": "Manavarya09/design-extract能用一條指令抽出任何網站的完整設計系統，輸出DTCG tokens並區分語意、基礎與複合層級。專案提供給Claude Code、Cursor與Windsurf的MCP伺服器，並能輸出至iOS SwiftUI、Android Compose、Flutter、WordPress、Tailwind v4、Figma變數與shadcn/ui等。還包含CSS健康檢查、WCAG修復建議與Chrome擴充功能，採MIT授權。",
+      "facets": {
+        "problem": "想重建或沿用網站設計時，設計tokens、元件與規範常散落在程式碼中，難以完整抽出。",
+        "method": "專案以一條指令抽出完整設計系統，產生DTCG tokens與多層級tokens，並透過Playwright與MCP伺服器支援多平台輸出。",
+        "usage": "執行指令抽取網站後，可將結果輸出至SwiftUI、Compose、Flutter、WordPress、Tailwind v4、Figma或shadcn/ui。環境需Node 20以上，並搭配Playwright與Chrome擴充功能輔助。",
+        "advantage": "一次取得可跨平台使用的設計tokens與程式碼，還能檢查CSS健康與WCAG問題，降低重建成本。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/Manavarya09/design-extract",
+      "original_title": "Manavarya09/design-extract"
+    }
+  ],
+  "model": "openrouter:meta/muse-ember-1.1:free",
+  "date": "2026-12-11",
+  "warnings": [],
+  "failed_sources": [
+    "VentureBeat AI"
+  ]
+}
