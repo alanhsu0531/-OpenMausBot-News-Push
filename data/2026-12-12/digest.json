@@ -1,0 +1,331 @@
+{
+  "headline": "GPT-6.3 Astra原生影音登場，多模態代理加速落地",
+  "items": [
+    {
+      "id": 8,
+      "title": "GPT-6.3 Astra登場 原生理解影音",
+      "brief": "GPT-6.3 Astra首度原生處理影片與聲音，不再先轉圖文。",
+      "summary": "OpenAI推出新旗艦模型GPT-6.3 Astra，主打更有效率並首度原生感知音訊與影片。過去需先把動態與聲音拆成靜態圖像和文字轉錄，現在模型可直接處理這些資訊，顯示旗艦模型競爭正從文字轉向原生多模態。",
+      "facets": {
+        "event": "OpenAI推出GPT-6.3 Astra，稱其為新一代旗艦模型，並首度原生理解影片與音訊。",
+        "background": "以往處理影音需先透過工具把動態與聲音轉成靜態圖像和文字轉錄，資訊處理被拆成多個步驟。",
+        "impact": "模型可直接處理影音，有助提升多模態任務的效率，也提高旗艦模型的競爭門檻。",
+        "outlook": "後續值得觀察Astra在實際影音任務中的表現，以及與其他旗艦模型的效率與能力比較。"
+      },
+      "category": "company",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "original_title": "OpenAI says GPT-6.3 Astra now natively understands video and audio"
+    },
+    {
+      "id": 3,
+      "title": "中國駭客濫用AI框架 臺灣半導體受害",
+      "brief": "AI滲透測試框架ARTEX被濫用，近300個組織、近60個國家地區受害。",
+      "summary": "中國駭客組織Vapor Panda自10月下旬利用AI滲透測試工具ARTEX從事全球網路間諜活動，攻擊範圍擴大至近60個國家及地區、約290個組織。CrowdStrike指出，這是目前規模最大的AI自主攻擊活動之一，臺灣半導體與航運公司也在受害之列。",
+      "facets": {
+        "event": "Vapor Panda自10月下旬利用ARTEX發動攻擊，如今受害組織約290個，涵蓋近60個國家及地區。",
+        "background": "ARTEX原本是AI滲透測試框架，卻被駭客用於全球網路間諜活動，攻擊規模持續擴張。",
+        "impact": "臺灣半導體與航運公司受害顯示AI自主攻擊已直接衝擊關鍵產業，企業需正視AI工具被武器化的風險。",
+        "outlook": "後續應觀察攻擊是否繼續擴大，以及CrowdStrike揭露的入侵手法對防禦策略的影響。"
+      },
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/181231",
+      "original_title": "中國駭客濫用AI滲透測試框架ARTEX的攻擊規模擴大，近300個組織受害，其中包括臺灣半導體與航運公司"
+    },
+    {
+      "id": 9,
+      "title": "Google攜三星推Gemini智慧眼鏡開賣",
+      "brief": "Google與三星合作的Gemini智慧眼鏡開賣，首波在美國與韓國銷售。",
+      "summary": "Google宣布與三星合作、內建Gemini的新智慧眼鏡正式開賣，挑戰Meta Ray-Ban智慧眼鏡。產品並與Gentle Monster、Warby Parker合作，透過線上或實體店面銷售，首波於美國及韓國開賣。",
+      "facets": {
+        "event": "Google於週四（12/10）宣布，與三星合作且內建Gemini的智慧眼鏡正式開賣。",
+        "background": "此產品定位為挑戰Meta Ray-Ban智慧眼鏡，並結合Gentle Monster與Warby Parker兩家眼鏡品牌通路。",
+        "impact": "Google與三星把Gemini帶入眼鏡硬體，智慧眼鏡競爭從單一品牌擴大到生態與時尚通路合作。",
+        "outlook": "後續值得觀察美國與韓國首波銷售反應，以及Meta如何回應這波競爭。"
+      },
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/181230",
+      "original_title": "挑戰Meta，Google與三星合作的新智慧眼鏡正式開賣"
+    },
+    {
+      "id": 20,
+      "title": "單張照片預測死亡風險 AI勝傳統評估34%",
+      "brief": "丹麥醫療AI用單張手機照片預測死亡風險，精準度勝傳統急診評估34%。",
+      "summary": "丹麥最新醫療AI能用單張手機照片預測死亡風險，精準度比傳統急診評估高34%。研究把急診醫師的「臨床直覺」量化，顯示影像資訊可能成為急診風險評估的新線索。",
+      "facets": {
+        "event": "丹麥研究團隊開發醫療AI，可用單張手機照片預測死亡風險。",
+        "background": "急診醫師常憑經驗一眼判斷病患是否病危，研究試圖把這種臨床直覺量化。",
+        "impact": "精準度勝傳統急診評估34%，可能改變急診分級與風險篩檢的資訊來源。",
+        "outlook": "後續需觀察此方法在不同急診場景的驗證結果，以及臨床導入的限制。"
+      },
+      "category": "company",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/12/medical-ai-predicts-mortality-risk/",
+      "original_title": "單張手機照片就能預測死亡風險，丹麥最新醫療 AI 精準度勝傳統急診評估 34%"
+    },
+    {
+      "id": 11,
+      "title": "蓋茲批川普介入輝達決策 稱黃仁勳可取代",
+      "brief": "比爾蓋茲質疑川普介入企業人事決策，並認為輝達人才足以延續優勢。",
+      "summary": "在矽谷科技領袖相繼聲援黃仁勳之際，比爾蓋茲提出不同看法，直言黃仁勳並非無可取代。他也質疑川普政府介入企業人事決策，並認為NVIDIA有足夠人才延續技術優勢。",
+      "facets": {
+        "event": "比爾蓋茲公開質疑川普政府介入企業人事決策，並表示NVIDIA有足夠人才延續技術優勢。",
+        "background": "此言論出現在矽谷科技領袖相繼聲援黃仁勳、強調其不可取代的背景下。",
+        "impact": "爭論觸及創辦人依賴與政府介入公司治理的界線，可能影響外界對輝達領導延續性的看法。",
+        "outlook": "後續值得觀察輝達的人才深度如何被驗證，以及政府介入企業決策的爭議是否擴大。"
+      },
+      "category": "company",
+      "source": "INSIDE",
+      "url": "https://www.inside.com.tw/article/43157-bill-gates-jensen-huang-nvidia-trump-intervention",
+      "original_title": "黃仁勳無可取代？比爾蓋茲直言「No」，批川普介入 NVIDIA 董事會決策"
+    },
+    {
+      "id": 28,
+      "title": "MeshMuse用聊天指令在Blender建場景",
+      "brief": "MeshMuse橋接本機或雲端模型，用聊天在Blender建構場景。",
+      "summary": "MeshMuse是Blender的AI助理與MCP橋接工具，可讓本機或雲端模型透過聊天建立物件、材質與燈光。外部AI用戶端也能連接進來操作同一個Blender場景，適合想用自然語言搭場景的使用者試用。",
+      "facets": {
+        "problem": "專案想解決在Blender中以聊天指令建構場景的需求。",
+        "method": "透過MCP橋接本機或雲端模型，並讓外部AI用戶端連接同一個場景。",
+        "usage": "在Blender連接本機或雲端模型後，以聊天指令要求建立物件、材質與燈光。",
+        "advantage": "使用者可用自然語言操作Blender，也能讓外部AI用戶端共同連接與建構場景。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/liebridunin1973/meshmuse",
+      "original_title": "liebridunin1973/meshmuse"
+    },
+    {
+      "id": 34,
+      "title": "免安裝本機LLM聊天介面 一執行就開聊",
+      "brief": "可攜式Windows程式選GGUF檔即可在本機瀏覽器聊天，免雲端與金鑰。",
+      "summary": "local-llm-chat-ui是可攜式Windows執行檔，專門用來與本機GGUF模型聊天。使用者執行程式、選一個GGUF檔案，就能在localhost取得瀏覽器聊天介面，無需安裝、雲端或API金鑰。",
+      "facets": {
+        "problem": "想在本機使用GGUF模型時，常需要先安裝工具或設定雲端服務與API金鑰。",
+        "method": "以可攜式Windows執行檔在本機localhost提供瀏覽器聊天介面，直接載入GGUF模型。",
+        "usage": "在Windows執行程式後選擇GGUF檔案，即可開始聊天。",
+        "advantage": "免安裝、免雲端、免API金鑰，適合想快速在本機試用GGUF模型的使用者。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+      "original_title": "MANMAY01-bug/local-llm-chat-ui"
+    },
+    {
+      "id": 39,
+      "title": "多格式資料轉本體的Rust引擎",
+      "brief": "把文字、PDF、Office、影音轉成可驗證本體，並保留來源出處。",
+      "summary": "ontology-anything能把文字、PDF、Office、HWP、圖片、音訊與影片等資料，轉成經過驗證、以schema為基礎的本體，並保留provenance來源出處。它以無狀態Rust CLI、HTTP與gRPC引擎提供服務，適合需要把多格式資料整理成結構化知識的團隊。",
+      "facets": {
+        "problem": "多格式資料分散在文件、圖片與影音中，難以轉成可驗證且能追溯來源的結構化知識。",
+        "method": "以schema-grounded方式建立本體並保留provenance，透過無狀態Rust CLI、HTTP與gRPC引擎運作。",
+        "usage": "用Rust CLI或HTTP/gRPC引擎輸入文字、PDF、Office、圖片、音訊或影片資料進行轉換。",
+        "advantage": "產出有來源出處且可驗證的本體，有助後續檢索與知識應用時追溯依據。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/gogoymh/ontology-anything",
+      "original_title": "gogoymh/ontology-anything"
+    },
+    {
+      "id": 40,
+      "title": "一手資料變短紀錄片的代理技能",
+      "brief": "把一手資料做成短紀錄片，附可播放範例與本機FFmpeg審查器。",
+      "summary": "true-story-video是一個代理技能，能把一手資料轉成短紀錄片。專案附有可播放範例，並用本機FFmpeg審查器檢查成果，讓創作者能先看範例再套用到自己的資料。",
+      "facets": {
+        "problem": "把一手資料整理成短紀錄片，需要從素材到成片的轉換與檢查流程。",
+        "method": "以代理技能處理一手資料，並搭配本機FFmpeg審查器檢視成果。",
+        "usage": "套用此代理技能處理一手資料，產出短紀錄片後以本機審查器檢查。",
+        "advantage": "附可播放範例可供參考，本機審查也有助在發布前檢視影片成果。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/EH-bitcoin/true-story-video",
+      "original_title": "EH-bitcoin/true-story-video"
+    },
+    {
+      "id": 41,
+      "title": "GeminiDock變身零彈窗MCP子代理",
+      "brief": "把macOS Gemini.app改成零彈窗後台子代理，供編碼代理直接呼叫。",
+      "summary": "GeminiDock把macOS本機Gemini.app的任務模式，轉成純後台、零彈窗的CLI與MCP子代理。Antigravity、Codex、Claude Code與Cursor可直接呼叫它，讓既有編碼代理工作流多一個可調用的子代理。",
+      "facets": {
+        "problem": "專案想解決讓Gemini.app在其他代理中以零彈窗後台方式被呼叫的需求。",
+        "method": "把Gemini.app任務模式包裝成純後台、零彈窗的CLI與MCP子代理。",
+        "usage": "在macOS上設定後，於Antigravity、Codex、Claude Code或Cursor中直接呼叫。",
+        "advantage": "零彈窗後台執行，可讓編碼代理在不中斷畫面的情況下調用Gemini子代理。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "original_title": "hejingzhouai/geminidock"
+    },
+    {
+      "id": 51,
+      "title": "DeepMind新方法毫秒級緩解電網壅塞",
+      "brief": "CANOS-PST與CANOS-Switch協助電網營運商在毫秒級緩解壅塞。",
+      "summary": "Google DeepMind提出CANOS-PST與CANOS-Switch，協助電網營運商緩解電網壅塞。原文強調可在毫秒級緩解壅塞，凸顯即時反應速度是這項工作的重點。",
+      "facets": {
+        "research_problem": "電網壅塞需要能快速反應的緩解方法，以協助電網營運商即時處理。",
+        "core_method": "提出CANOS-PST與CANOS-Switch兩項方法，專門協助電網營運商緩解壅塞。",
+        "results": "原文未提供具體數據，僅提到可在毫秒級緩解電網壅塞。",
+        "implication": "對電網營運商而言，毫秒級反應具實務吸引力，但實際效果仍需看原文的部署條件與數據。"
+      },
+      "category": "research",
+      "source": "Google DeepMind 部落格",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "original_title": "Easing power grid congestion"
+    },
+    {
+      "id": 52,
+      "title": "演化策略大規模微調LLM 跳脫強化學習",
+      "brief": "論文探討以演化策略大規模微調LLM，作為強化學習之外的路線。",
+      "summary": "這篇在Hacker News引發討論的論文，探討以演化策略在大規模情境下微調LLM。標題明言要走在強化學習之外，顯示研究者正探索RL之外的微調可能。",
+      "facets": {
+        "research_problem": "現有LLM微調常與強化學習綁在一起，論文要問是否能走出另一條路。",
+        "core_method": "以演化策略進行大規模LLM微調，作為強化學習之外的嘗試。",
+        "results": "原文未提供具體數據。",
+        "implication": "若能在規模與成本上成立，可為LLM微調提供RL之外的選項，開發者需進一步檢視原文實驗條件。"
+      },
+      "category": "research",
+      "source": "Hacker News 熱門 AI 討論",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "original_title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning"
+    },
+    {
+      "id": 54,
+      "title": "SoPhy自我蒸餾 讓影片生成更符合物理",
+      "brief": "SoPhy探討用自我蒸餾從生成模型本身取得物理引導，改善影片物理合理性。",
+      "summary": "SoPhy針對影片擴散模型常生成視覺逼真、卻物理上不合理的動作與互動問題進行研究。過去方法多從另行預訓練的影片理解模型轉移知識，本文探討改用自我蒸餾從生成模型本身取得有用的物理引導。",
+      "facets": {
+        "research_problem": "影片擴散模型能生成視覺逼真的場景，卻常難以產生物理合理的運動與互動。",
+        "core_method": "探討以自我蒸餾從生成模型本身取得物理引導，而非依賴另行預訓練的影片理解模型。",
+        "results": "原文未提供具體數據。",
+        "implication": "對影片生成應用而言，物理合理性是重要限制，此方向需看原文如何驗證引導是否有效。"
+      },
+      "category": "research",
+      "source": "arXiv 機器學習 (cs.LG)",
+      "url": "https://arxiv.org/abs/2612.17344v1",
+      "original_title": "SoPhy: Physically Plausible Video Generation via Self-Distillation"
+    },
+    {
+      "id": 55,
+      "title": "MemRSI讓代理記憶與harness共同演化",
+      "brief": "MemRSI讓個人代理的記憶策略與harness一起調整，不再固定不變。",
+      "summary": "MemRSI針對個人代理的記憶策略而來。過去記憶策略通常在預先設計好的固定harness中以RL訓練，但策略進步後失敗模式會改變，固定harness仍用舊方式組織互動與回饋；Meta等研究者提出讓記憶管理者與harness共同調整的框架。",
+      "facets": {
+        "research_problem": "記憶策略在固定harness中訓練，但策略進步後失敗模式改變，舊harness仍用原方式組織互動與回饋。",
+        "core_method": "MemRSI讓記憶管理者與harness一起調整，使訓練環境隨記憶策略一起變化。",
+        "results": "原文未提供具體數據。",
+        "implication": "對開發個人代理的團隊而言，記憶與harness可能需要一起演化，但具體成效仍需看原文實驗。"
+      },
+      "category": "research",
+      "source": "dair-ai Top AI Papers of the Week (November 30 - December 6) - 2026",
+      "url": "https://academy.dair.ai/papers/memrsi-learning-self-improving-memory-agents-via-recursive-policy-harness-evolut-2611.36706",
+      "original_title": "MemRSI"
+    },
+    {
+      "id": 70,
+      "title": "ASSAY在代理失敗處測試harness編輯",
+      "brief": "ASSAY指出軌跡結果太晚才出現，難以定位代理在哪裡出錯、該改哪裡。",
+      "summary": "ASSAY處理自動harness演化中的測試難題：編輯提示詞、工具、記憶與控制邏輯時，常用失敗軌跡來引導修改並驗證效果。但軌跡結果只在最後出現，無法說明執行在哪裡出錯。論文主張在代理失敗的位置測試harness編輯，讓修改對準真正的失敗點。",
+      "facets": {
+        "research_problem": "軌跡結果只在執行結束時出現，無法指出代理在哪裡出錯，因此難以引導harness編輯與驗證。",
+        "core_method": "在代理失敗的位置測試harness編輯，而非只看整段軌跡的最終結果。",
+        "results": "原文未提供具體數據。",
+        "implication": "開發代理的團隊可把測試對準失敗點，較容易判斷某次編輯是否真的修復問題。"
+      },
+      "category": "research",
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "url": "https://arxiv.org/abs/2612.17171v1",
+      "original_title": "ASSAY: Testing Harness Edits Where the Agent Fails"
+    },
+    {
+      "id": 76,
+      "title": "KunAgent本機優先代理工作台",
+      "brief": "KunAgent以本機優先工作台整合編碼、寫作、設計、研究與自動化。",
+      "summary": "KunAgent是本機優先的AI代理工作台，涵蓋編碼、寫作、設計、研究與自動化。它以單一runtime同時支援桌面GUI與TUI，讓使用者在同一環境處理多種代理任務。",
+      "facets": {
+        "problem": "編碼、寫作、設計與研究等代理任務分散在不同工具，難以在同一工作台處理。",
+        "method": "以本機優先設計，用單一runtime同時支援桌面GUI與TUI。",
+        "usage": "在本機工作台中依任務使用編碼、寫作、設計、研究或自動化功能。",
+        "advantage": "本機優先且單一runtime，有助集中管理多種代理任務與操作介面。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/KunAgent/Kun",
+      "original_title": "KunAgent/Kun"
+    },
+    {
+      "id": 77,
+      "title": "DeepSeek-Reasonix可靠編碼代理",
+      "brief": "DeepSeek-Reasonix主打可靠處理複雜軟體工程任務的編碼代理。",
+      "summary": "DeepSeek-Reasonix定位為可靠的編碼代理，專門處理複雜的軟體工程任務。專案在GitHub熱門開源榜單上星數達35980，顯示開發者對能處理複雜工程任務的代理工具關注度高。",
+      "facets": {
+        "problem": "複雜軟體工程任務需要能穩定執行的編碼代理，而非只能處理簡單片段。",
+        "method": "以DeepSeek-Reasonix編碼代理執行複雜軟體工程任務，原文未提供更多技術細節。",
+        "usage": "將其用於複雜軟體工程任務的編碼代理工作，實際導入方式需看專案文件。",
+        "advantage": "專案主打可靠性，適合需要處理複雜工程任務的開發場景。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/esengine/DeepSeek-Reasonix",
+      "original_title": "esengine/DeepSeek-Reasonix"
+    },
+    {
+      "id": 78,
+      "title": "moli輕量快速的代理瀏覽器",
+      "brief": "moli以Rust打造，主打輕量、快速、高相容的代理headless瀏覽器。",
+      "summary": "moli是為AI代理打造的headless瀏覽器，以Rust建置。專案主打輕量、快速與高相容性，適合需要代理在無頭環境中瀏覽網頁的應用場景。",
+      "facets": {
+        "problem": "AI代理需要在無頭環境中瀏覽網頁，需要輕量且相容性高的瀏覽器基礎。",
+        "method": "以Rust打造headless瀏覽器，主打輕量、快速與高相容性。",
+        "usage": "讓AI代理以headless方式透過moli瀏覽網頁。",
+        "advantage": "其輕量、快速與高相容定位，有助代理瀏覽任務執行。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/lexmount/moli",
+      "original_title": "lexmount/moli"
+    },
+    {
+      "id": 79,
+      "title": "SolidCraft純Rust參數化3D CAD",
+      "brief": "純Rust開源參數化3D CAD，支援桌面、網頁與MCP自動化。",
+      "summary": "SolidCraft是開源的參數化3D CAD應用，以純Rust打造。它支援桌面、網頁與透過MCP自動化，讓CAD建模能接入代理與自動化工作流。",
+      "facets": {
+        "problem": "參數化3D CAD需要同時支援桌面、網頁與自動化操作。",
+        "method": "以純Rust打造參數化3D CAD，並透過MCP提供自動化介面。",
+        "usage": "在桌面或網頁使用SolidCraft，或透過MCP自動化操作。",
+        "advantage": "開源且跨桌面與網頁，MCP自動化也有助接入代理工作流。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/tangency-labs/solidcraft",
+      "original_title": "tangency-labs/solidcraft"
+    },
+    {
+      "id": 80,
+      "title": "agent-autoloop後台代理自己接活",
+      "brief": "讓命令列代理在後台自己接活跟進，只在拿不準時找人拍板。",
+      "summary": "agent-autoloop讓命令列代理能在後台自己接活、自己跟進到底。它平時不打擾使用者，只在遇到拿不準的事時發卡片找人拍板，適合想讓代理長時間自主推進任務的場景。",
+      "facets": {
+        "problem": "命令列代理若需人持續盯進度與處理不確定事項，會增加使用者負擔。",
+        "method": "讓代理在後台自行接活並跟進到底，遇到拿不準的事才發卡片請人拍板。",
+        "usage": "把任務交給後台運行的命令列代理，僅在收到卡片時介入決策。",
+        "advantage": "平時不打擾、關鍵時刻才找人，有助降低盯進度的成本。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/KKKKhazix/agent-autoloop",
+      "original_title": "KKKKhazix/agent-autoloop"
+    }
+  ],
+  "model": "openrouter:meta/muse-ember-1.1:free",
+  "date": "2026-12-12",
+  "warnings": [],
+  "failed_sources": [
+    "VentureBeat AI"
+  ]
+}
