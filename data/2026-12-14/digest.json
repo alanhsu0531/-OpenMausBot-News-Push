@@ -1,0 +1,332 @@
+{
+  "headline": "AI代理走進政府與開發現場，晶片成本戰同步升溫",
+  "items": [
+    {
+      "id": 4,
+      "title": "三星傳投資Rebellions 估值有望衝5兆",
+      "brief": "三星傳砸3000億韓元入股Rebellions，台灣技嘉參與AI伺服器開發。",
+      "summary": "三星電子傳出擬投資3000億韓元入股專攻AI推論晶片的韓國新創Rebellions，後者估值有望突破5兆韓元。Rebellions今年6月已在台灣成立公司，並與技嘉旗下技鋼科技攜手開發新一代AI伺服器，顯示台灣在這波布局中並非局外人。",
+      "facets": {
+        "event": "三星電子傳出擬砸3000億韓元入股韓國AI晶片新創Rebellions。",
+        "background": "Rebellions專攻AI推論晶片，台灣是其全球布局一環，今年6月已在台成立公司。",
+        "impact": "三星若完成投資，將擴大其在AI推論晶片領域的布局；Rebellions已在台灣成立公司並與技嘉旗下技鋼科技合作開發AI伺服器，台灣供應鏈角色值得關注。",
+        "outlook": "後續應觀察三星投資是否正式確認、Rebellions估值能否突破5兆韓元，以及與技鋼科技的新一代AI伺服器開發進展。"
+      },
+      "category": "company",
+      "source": "INSIDE",
+      "url": "https://www.inside.com.tw/article/43168-samsung-rebellions-ai-chip-investment",
+      "original_title": "三星傳砸 3,000 億韓元投資 Rebellions，這家韓國 AI 晶片新創與和碩、技嘉都有關"
+    },
+    {
+      "id": 6,
+      "title": "臺北推AI代理全府上線 8萬人無門檻使用",
+      "brief": "臺北訂2027年底前讓8萬人無門檻用AI代理人，先測4項應用。",
+      "summary": "臺北市政府訂下2027年底前達成「AI無門檻、人人都能用」的目標，範圍從約6萬名公務人員擴及學校教職員，規模約8萬人。資訊局正測試核銷智慧填單、資料比對、網站稽核與語音轉錄等4項AI代理人應用，作為走向全府部署的驗證場景。",
+      "facets": {
+        "event": "臺北市政府以2027年底前「AI無門檻、人人都能用」為目標，資訊局已著手測試4項AI代理人應用。",
+        "background": "市府約有6萬名公務人員，納入學校教職員後規模約8萬人，從資訊局內部實驗走向全府部署時，必須兼顧不同資訊能力與業務需求。",
+        "impact": "4項應用涵蓋核銷填單、資料比對、網站稽核與語音轉錄，若能順利推廣，將改變公務員日常行政作業方式，並考驗全府使用率。",
+        "outlook": "後續值得觀察4項測試成效，以及市府如何依推廣對象、時程與使用率決定擴大部署的節奏。"
+      },
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/179779",
+      "original_title": "【擴散篇】從4個Agent應用到全府8萬人，臺北市政府如何實現AI無門檻、人人都能用？"
+    },
+    {
+      "id": 8,
+      "title": "Anthropic遭控遊說操控監管 恐壓開源模型",
+      "brief": "Anthropic遭控遊說華府推低算力門檻，恐提高開源模型合規成本。",
+      "summary": "美國AI監管辯論出現「監管俘獲」疑慮，Anthropic遭控遊說華府操控AI監管。薩克斯指控，推動低算力門檻可能藉合規成本打壓開源模型並鞏固大型業者市場。",
+      "facets": {
+        "event": "Anthropic遭控遊說華府操控AI監管，薩克斯稱此舉恐藉合規門檻打壓開源模型。",
+        "background": "美國AI監管辯論聚焦監管俘獲疑慮，大型業者被指控遊說推動低算力門檻。",
+        "impact": "若合規門檻設計不當，新創與開源模型可能承擔更高合規成本，市場競爭與開源發展將受到影響。",
+        "outlook": "後續應觀察華府監管門檻的最終走向，以及相關指控是否出現更多證據或業者回應。"
+      },
+      "category": "company",
+      "source": "INSIDE",
+      "url": "https://www.inside.com.tw/article/43165-anthropic-david-sacks-ai-regulation-compute-threshold-open-source",
+      "original_title": "Anthropic 遭控遊說華府操控 AI 監管！薩克斯：恐藉合規門檻打壓開源模型"
+    },
+    {
+      "id": 18,
+      "title": "華為昇騰出貨逾百萬顆 營收衝1兆人民幣",
+      "brief": "華為昇騰晶片出貨逾百萬顆，徐直軍稱今年營收有望破1兆人民幣。",
+      "summary": "華為徐直軍表示，昇騰AI晶片出貨量已逾百萬顆，今年營收有望首度突破1兆人民幣。華為並預期2026年出貨突破100萬顆後，未來五年還將持續成長。",
+      "facets": {
+        "event": "華為徐直軍表示，昇騰AI晶片出貨量已逾百萬顆，今年營收有望首破1兆人民幣。",
+        "background": "華為預期昇騰晶片2026年出貨突破100萬顆後，未來五年還將成長，顯示其本土AI晶片布局持續擴大。",
+        "impact": "昇騰出貨規模擴大，意味中國AI晶片供應鏈的自主能力與產能成為區域競爭的重要變數。",
+        "outlook": "後續應觀察華為今年營收是否達標，以及昇騰出貨在未來五年的實際成長路徑。"
+      },
+      "category": "company",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/14/huawei-ascend-ai-chip-shipments/",
+      "original_title": "昇騰晶片出貨量已逾百萬顆！華為徐直軍：今年營收有望首破 1 兆人民幣"
+    },
+    {
+      "id": 22,
+      "title": "臺灣取得4大AI模型 找出2174個高風險漏洞",
+      "brief": "臺灣取得4大資安AI模型實測，找出2174個嚴重與高風險漏洞。",
+      "summary": "臺灣政府已取得Anthropic、OpenAI、Google與Microsoft四大先進資安AI模型，截至12月6日完成64次實測。實測找出2174個嚴重及高風險漏洞並著手修補，明年1月起將全面推動政府及關鍵CI原始碼漏洞挖掘。",
+      "facets": {
+        "event": "數位發展部長林宜敬12月13日透露，臺灣政府已陸續取得四大先進資安AI模型，截至12月6日完成64次實測並找出2174個嚴重及高風險漏洞。",
+        "background": "先進AI模型降低網路攻擊門檻，臺灣政府運用AI強化主動防禦，並已獲得美方同意取得相關模型。",
+        "impact": "漏洞在修補前即被找出，有助降低政府及關鍵CI的資安風險，但也凸顯AI降低攻擊門檻後的防禦壓力。",
+        "outlook": "後續應觀察明年1月全面推動的範圍、漏洞修補進度，以及64次實測後續是否擴大規模。"
+      },
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/181277",
+      "original_title": "臺灣政府取得4大先進AI模型，資安院已找出2,174個嚴重及高風險漏洞，明年1月起全面推動政府及關鍵CI原始碼漏洞挖掘"
+    },
+    {
+      "id": 30,
+      "title": "Antigravity分叉對話自帶Gemini金鑰",
+      "brief": "Antigravity新版可分叉對話，並自帶Gemini API金鑰使用。",
+      "summary": "Google Antigravity新版加入對話分叉，並支援使用者自帶Gemini API金鑰。開發者可在保留原對話的同時另闢分支嘗試不同做法，並自行管理API使用方式。",
+      "facets": {
+        "problem": "開發者想在既有對話上分叉嘗試不同方向，同時希望自行管理Gemini API金鑰，而非受限於單一使用方式。",
+        "method": "Google Antigravity新版加入對話分叉功能，並支援自帶Gemini API key。",
+        "usage": "更新至新版後，從既有對話分叉並填入自己的Gemini API金鑰即可使用。",
+        "advantage": "可保留原對話並另開分支比較不同做法，也能自行掌握API用量。"
+      },
+      "category": "tools",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/google-antigravity",
+      "original_title": "Google Antigravity v2.39.0"
+    },
+    {
+      "id": 34,
+      "title": "droidpod把備用Android變代理真手機",
+      "brief": "droidpod把備用Android手機變遠端MCP伺服器，讓代理用真手機。",
+      "summary": "droidpod讓AI代理擁有一支真實手機，可把備用Android裝置變成遠端MCP伺服器。專案強調只需一個APK，不需要PC，也不需要root。",
+      "facets": {
+        "problem": "AI代理需要真實手機環境才能操作Android裝置，但傳統做法可能需要額外電腦或高權限設定。",
+        "method": "droidpod把備用Android手機透過單一APK變成遠端MCP伺服器，無需PC、無需root。",
+        "usage": "在備用Android手機安裝APK後，即可讓AI代理透過MCP連接並使用這支手機。",
+        "advantage": "不需額外電腦或root權限，就能讓代理在真實Android裝置上工作，部署門檻較低。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/HyunSeob/droidpod",
+      "original_title": "HyunSeob/droidpod"
+    },
+    {
+      "id": 35,
+      "title": "mirabase讓檔案變代理共享記憶",
+      "brief": "mirabase讓人與AI代理在同一處共享檔案、知識與記憶。",
+      "summary": "mirabase定位為代理版Dropbox，主張檔案進、記憶出。人員與AI代理可在同一處共享檔案、知識與記憶，每個代理也能取得精確上下文。",
+      "facets": {
+        "problem": "人員與多個AI代理分散在不同工具中，檔案、知識與記憶難以共享，代理也容易拿到不精確的上下文。",
+        "method": "mirabase以類似Dropbox的方式集中檔案，讓檔案轉為共享知識與記憶，並為每個代理提供精確上下文。",
+        "usage": "把檔案放入mirabase後，人員與代理可在同一空間共享檔案與知識，依需求取用上下文。",
+        "advantage": "檔案進、記憶出，可減少重複整理與上下文錯置，讓多代理協作更一致。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/mirabase/mirabase",
+      "original_title": "mirabase/mirabase"
+    },
+    {
+      "id": 36,
+      "title": "GCPU把AI代理作業系統搬進GPU跑",
+      "brief": "GCPU宣稱把AI代理作業系統完全放在GPU內運行。",
+      "summary": "GCPU宣稱是為AI代理設計的作業系統，且完全在GPU內運行。這個概念把代理執行環境直接搬進GPU，但原文未提供效能數據或部署細節。",
+      "facets": {
+        "problem": "AI代理需要專屬執行環境來運行與調度工作，GCPU主張把這套環境直接放在GPU內。",
+        "method": "GCPU是為AI代理設計的作業系統，宣稱完全在GPU內運行。",
+        "usage": "原文未提供具體安裝步驟，建議依GitHub專案說明部署與啟動。",
+        "advantage": "代理執行環境與GPU整合在同一處，概念上更貼近AI代理的運算需求，但實際效能仍待實測驗證。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/Generated-Computers/GCPU",
+      "original_title": "Generated-Computers/GCPU"
+    },
+    {
+      "id": 39,
+      "title": "freemux幫AI IDE省額度自動分派任務",
+      "brief": "freemux把簡單任務分派給其他工具，幫你省AI IDE高價額度。",
+      "summary": "freemux想幫使用者節省高價AI IDE額度。它透過Rust MCP server、CLI與TUI，讓Antigravity、Claude Desktop或Codex成為管理者，把簡單與中等任務分派給其他工具。",
+      "facets": {
+        "problem": "Antigravity、Claude Desktop或Codex等高價AI IDE的額度有限，簡單與中等任務也可能消耗premium credits。",
+        "method": "freemux透過一個Rust MCP server、CLI與TUI，讓既有IDE成為管理者，把簡單與中等任務分派給OpenCode、Kilo、Gemini CLI、Claude與Codex等工具。",
+        "usage": "依專案說明安裝Rust MCP server、CLI或TUI並連接既有IDE，即可開始分派任務。",
+        "advantage": "能節省premium AI IDE credits，把例行任務交給其他工具，保留高價額度給重要工作。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/adam0307a/freemux",
+      "original_title": "adam0307a/freemux"
+    },
+    {
+      "id": 51,
+      "title": "EigenMark讓影像浮水印抗裁切編輯",
+      "brief": "EigenMark為擴散影像設計抗編輯、運算上不可偵測的浮水印。",
+      "summary": "EigenMark研究擴散模型影像的穩健浮水印，目標是同時抗編輯並在運算上不可偵測。裁切縮放等編輯雖保留畫面內容，卻會大幅擾動回復的潛在表示，讓既有偵測變得困難。",
+      "facets": {
+        "research_problem": "擴散模型影像浮水印在裁切縮放等編輯後，畫面內容雖仍可見，回復的潛在表示卻大幅擾動，導致偵測困難。",
+        "core_method": "EigenMark結合密碼學、訊號處理與擴散理論，設計穩健且運算上不可偵測的影像浮水印方案。",
+        "results": "原文未提供具體數據",
+        "implication": "若能通過完整實驗驗證，可用於AI生成影像溯源與內容驗證，但對各種編輯攻擊的穩健性仍需進一步確認。"
+      },
+      "category": "research",
+      "source": "arXiv 機器學習 (cs.LG)",
+      "url": "https://arxiv.org/abs/2612.19030v1",
+      "original_title": "EigenMark : Robust and Undetectable Image Watermarking"
+    },
+    {
+      "id": 53,
+      "title": "理由帳本幫LLM改行程不漏連動項目",
+      "brief": "理由帳本記錄修訂依據，幫開放模型處理使用者改期與連動更新。",
+      "summary": "Keep the Receipts研究使用者改主意時的對話修訂問題，例如把3月3日改到3月5日必須連動更新巴士、旅館與演唱會日期。研究提出SGD-RA與理由帳本，協助開放模型接近前沿模型在對話修訂上的表現。",
+      "facets": {
+        "research_problem": "使用者改主意時，助理必須同步更新連動的日期與項目、保留其他資訊，並在使用者改回原日期時保持正確。",
+        "core_method": "研究提出SGD-RA修訂增強對話設定，並以理由帳本記錄修訂依據，協助開放模型處理對話修訂。",
+        "results": "原文未提供具體數據",
+        "implication": "對行程、預訂與多輪任務代理有實務價值，可減少改期時的連動錯誤，但帳本維護的一致性是關鍵限制。"
+      },
+      "category": "research",
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "url": "https://arxiv.org/abs/2612.18963v1",
+      "original_title": "Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision"
+    },
+    {
+      "id": 61,
+      "title": "LOrE點出推理鏈探索收縮問題",
+      "brief": "LOrE針對推理鏈越長越不探索新方向的探索收縮問題提出解法。",
+      "summary": "CMU研究發現，思維鏈越長，越多運算花在精煉已試過的方法，而非探索新方向。研究將此現象稱為探索收縮，並提出LOrE來處理推理過程中的探索問題。",
+      "facets": {
+        "research_problem": "拉長思維鏈雖能增加測試時運算，但越來越多運算花在精煉已試過的方法，而非探索新方向，研究稱此為探索收縮。",
+        "core_method": "CMU研究提出LOrE，針對探索收縮問題調整LLM推理過程，原文片段未完整說明其學習方式。",
+        "results": "原文未提供具體數據",
+        "implication": "這提醒推理模型設計不應只拉長思考時間，也要兼顧探索多樣性，對運算預算分配有啟發。"
+      },
+      "category": "research",
+      "source": "dair-ai Top AI Papers of the Week (December 7 - December 13) - 2026",
+      "url": "https://academy.dair.ai/papers/training-language-models-to-orchestrate-their-own-exploration-2612.13552",
+      "original_title": "LOrE"
+    },
+    {
+      "id": 73,
+      "title": "HarnessTax同模型換外殼成本差2.1倍",
+      "brief": "同模型換harness成功率變化小，但Claude Code成本可達Pi的2.1倍。",
+      "summary": "HarnessTax比較8個模型在Claude Code、Codex與Pi三種編程代理外殼上的表現與成本。結果顯示harness幾乎不改變成功率，卻大幅改變成本，Claude Fable 5使用Claude Code的成本可達Pi的2.1倍。",
+      "facets": {
+        "research_problem": "同一模型搭配不同編程代理外殼時，成功率與成本的變化常被混在一起評估，難以判斷工具選擇的真正代價。",
+        "core_method": "研究以8個模型在Claude Code、Codex與Pi三種生產harness上，測試SWE-bench Lite、Terminal-Bench 2.0與4.0及Terminal-Bench Science 0.1。",
+        "results": "固定模型時，harness幾乎不改變成功率卻大幅改變成本；Claude Fable 5在Terminal-Bench 4.0使用Claude Code的成本是Pi的2.1倍。",
+        "implication": "選編程代理時應同時評估harness成本，不能只看模型分數；不過結論來自特定基準與模型組合，實際任務仍需驗證。"
+      },
+      "category": "research",
+      "source": "dair-ai Top AI Papers of the Week (December 7 - December 13) - 2026",
+      "url": "https://academy.dair.ai/papers/harnesstax-how-much-does-the-harness-matter-for-coding-agents-2612.05657",
+      "original_title": "HarnessTax"
+    },
+    {
+      "id": 74,
+      "title": "語言能量稅：非英文用AI更耗token",
+      "brief": "研究形式化語言能量稅：非拉丁文字語言用AI可能更耗token與成本。",
+      "summary": "語言能量稅研究指出，多語言LLM對不同語言使用者並不公平。阿拉伯語、印度語言、中日韓文字等非拉丁文字使用者，可能需要更多token、有效上下文更短且輸出品質較低。",
+      "facets": {
+        "research_problem": "多語言LLM對不同語言使用者造成結構性不平等，非拉丁文字語言可能需要更多token、有效上下文更短且輸出品質較低。",
+        "core_method": "研究將此差異形式化為語言能量稅，從tokenization、提示語言與推論成本角度分析不平等。",
+        "results": "原文未提供具體數據",
+        "implication": "多語言產品應按語言測量token用量、上下文與成本，而非只用英文基準評估；但各語言的量化差距仍待原文完整數據確認。"
+      },
+      "category": "research",
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "url": "https://arxiv.org/abs/2612.18774v1",
+      "original_title": "The Language Energy Tax: Tokenization, Prompt Language, and Inference Cost in Multilingual LLMs"
+    },
+    {
+      "id": 75,
+      "title": "2GB RAM跑Gemma 4大模型",
+      "brief": "M系列MacBook以約2GB RAM執行Gemma 4 26B-A4B推論。",
+      "summary": "turbo-fieldfare在GitHub上引發關注，宣稱可在約2GB RAM內執行Gemma 4 26B-A4B推論。專案支援M系列MacBook，主打降低大型模型本機推論的記憶體門檻。",
+      "facets": {
+        "problem": "大型模型在記憶體有限的MacBook上難以本機推論，部署門檻高。",
+        "method": "turbo-fieldfare宣稱讓Gemma 4 26B-A4B在約2GB RAM內推論，並支援M系列MacBook。",
+        "usage": "在M系列MacBook依GitHub專案說明部署，即可嘗試本機推論。",
+        "advantage": "若如專案宣稱，可大幅降低本機執行26B級模型的記憶體門檻。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/drumih/turbo-fieldfare",
+      "original_title": "drumih/turbo-fieldfare"
+    },
+    {
+      "id": 76,
+      "title": "DeltaForce OBS鎖頭插件主打骨骼識別",
+      "brief": "DeltaForce OBS鎖頭插件主打骨骼識別、平滑自瞄與壓槍抑制。",
+      "summary": "DeltaForce-OBS-Locker是三角洲行動的OBS鎖頭插件，宣稱支援電腦與手機端。專案主打基於OBS渲染注入的精準骨骼識別、平滑自瞄與壓槍抑制，並宣稱能穩定過檢與提升擊殺效率。",
+      "facets": {
+        "problem": "專案宣稱要解決遊戲中瞄準與骨骼識別不穩定的問題，並提升擊殺效率。",
+        "method": "DeltaForce-OBS-Locker基於OBS渲染注入，支援電腦與手機端，並主打精準骨骼識別、平滑自瞄與壓槍抑制。",
+        "usage": "依專案說明在OBS環境中使用，電腦端與手機端皆為其宣稱支援的範圍。",
+        "advantage": "專案宣稱可穩定過檢並提升擊殺效率，但實際效果與遊戲規則風險仍需使用者自行評估。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/ace-trump-tech/DeltaForce-OBS-Locker",
+      "original_title": "ace-trump-tech/DeltaForce-OBS-Locker"
+    },
+    {
+      "id": 77,
+      "title": "OmniGet下載已購課程供代理呼叫",
+      "brief": "OmniGet可下載已購課程與影音，並讓代理透過本機MCP使用帳號。",
+      "summary": "OmniGet是開源免費下載器，可處理YouTube、音樂與已購課程。更特別的是它提供本機MCP伺服器，讓Claude Code、Codex與Cursor能使用已登入帳號、內建瀏覽器與檔案。",
+      "facets": {
+        "problem": "YouTube、音樂與已購課程分散在不同平台，下載管理不便，AI代理也難以使用已登入帳號與本機檔案。",
+        "method": "OmniGet是免費開源下載器，支援YouTube、音樂與Hotmart、Udemy、Kiwify等已購課程，並提供本機MCP伺服器讓Claude Code、Codex與Cursor呼叫已登入帳號、內建瀏覽器與檔案。",
+        "usage": "在Windows、macOS或Linux安裝OmniGet後，連接Claude Code、Codex或Cursor，即可透過本機MCP使用其資源。",
+        "advantage": "同一工具兼顧影音課程下載與代理存取，且開源跨平台，讓代理能運用既有登入狀態工作。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/tonhowtf/omniget",
+      "original_title": "tonhowtf/omniget"
+    },
+    {
+      "id": 78,
+      "title": "utopia開源企業世界模型引關注",
+      "brief": "utopia宣稱是全球首個開源企業世界模型，細節仍待專案文件說明。",
+      "summary": "utopia在GitHub上宣稱是全球首個開源企業世界模型。原文未提供架構、應用場景或使用方式，實際能力仍待專案文件與實測驗證。",
+      "facets": {
+        "problem": "專案定位為企業世界模型，但原文未說明它具體要解決的企業場景或任務。",
+        "method": "utopia宣稱是全球首個開源企業世界模型，原文未提供架構或技術細節。",
+        "usage": "原文未提供使用方式，可關注GitHub專案後續文件與範例再評估導入。",
+        "advantage": "開源形式有助企業與開發者共同檢視這類世界模型，但實際能力仍待文件與實測驗證。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/deeplethe/utopia",
+      "original_title": "deeplethe/utopia"
+    },
+    {
+      "id": 79,
+      "title": "CloakBrowser主打通過偵測測試",
+      "brief": "CloakBrowser主打隱形Chromium，宣稱通過50多項偵測測試。",
+      "summary": "CloakBrowser是主打隱形Chromium的開源專案，定位為Playwright的直接替換方案。專案宣稱通過所有機器人偵測測試，並以原始碼層級指紋修補通過50多項測試。",
+      "facets": {
+        "problem": "自動化瀏覽器容易被網站的機器人偵測攔截，影響Playwright自動化流程穩定性。",
+        "method": "CloakBrowser以原始碼層級指紋修補打造隱形Chromium，定位為Playwright的直接替換方案，專案宣稱通過50多項測試。",
+        "usage": "將Playwright程式改用CloakBrowser作為瀏覽器核心，依專案說明完成替換即可測試。",
+        "advantage": "專案宣稱通過所有機器人偵測測試，可降低自動化被攔截的機率，且替換成本相對低。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/CloakHQ/CloakBrowser",
+      "original_title": "CloakHQ/CloakBrowser"
+    }
+  ],
+  "model": "openrouter:meta/muse-ember-1.1:free",
+  "date": "2026-12-14",
+  "warnings": [],
+  "failed_sources": [
+    "VentureBeat AI",
+    "Hacker News 熱門 AI 討論"
+  ]
+}
