@@ -1,0 +1,332 @@
+{
+  "headline": "算力主權與電腦代理加速落地",
+  "items": [
+    {
+      "id": 1,
+      "title": "輝達暫停部分AI晶片對中國出貨",
+      "brief": "輝達暫停多款AI晶片對中國出貨，儘管現行法規允許銷售",
+      "summary": "輝達據報暫停向中國出貨多款AI晶片，但這些晶片在現行美國出口管制法規下原本允許銷售。此舉顯示晶片供應商在法規許可與市場風險之間採取更保守的出貨策略，後續中國客戶的算力取得與供應鏈布局值得關注。",
+      "facets": {
+        "event": "輝達暫停多款AI晶片對中國的出貨，儘管相關晶片依現行美國出口管制法規仍可合法銷售。",
+        "background": "在現行美國出口管制法規下，這些晶片技術上仍可銷售，但輝達選擇暫停出貨。",
+        "impact": "此舉可能影響中國市場的AI晶片供應與相關業者採購安排，也凸顯地緣政治對晶片貿易的影響。",
+        "outlook": "後續應觀察輝達是否恢復出貨、管制規則是否變化，以及中國買方是否轉向其他供應來源。"
+      },
+      "category": "company",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "original_title": "Nvidia reportedly pauses AI chip shipments to China"
+    },
+    {
+      "id": 3,
+      "title": "臺灣十年建2GW主權AI算力",
+      "brief": "國科會拚十年建至少2GW主權AI算力，帶動千億美元投資",
+      "summary": "國科會揭露「臺灣智慧國家行動方案」，規畫未來十年透過公私協力建置至少2GW先進算力基礎設施，並帶動1,000億美元投資。政府約投入一成資金，其餘引進民間與國際資金，並自2027年起優先推動智慧醫療與中小微企業智慧化。",
+      "facets": {
+        "event": "國科會於12月13日揭露臺灣智慧國家行動方案，目標十年建置至少2GW主權AI算力基礎設施。",
+        "background": "此方案接續政府AI新十大建設，規畫政府投入約一成資金，至少九成由民間及國際資金支應。",
+        "impact": "大規模算力建設可望帶動投資與產業升級，並建立跨算力中心資源調度與服務介接機制。",
+        "outlook": "自2027年起將優先推動智慧醫療及中小微企業智慧化兩大應用領域，後續執行進度與資金到位情況值得追蹤。"
+      },
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/181351",
+      "original_title": "國科會揭臺灣智慧國家行動方案，拚十年建置至少2GW主權AI算力基礎設施、帶動千億美元投資"
+    },
+    {
+      "id": 15,
+      "title": "英國命WhatsApp開放其他AI代理",
+      "brief": "英國CMA要求Meta在調查期間允許WhatsApp接入競爭AI代理",
+      "summary": "英國競爭與市場管理局（CMA）命令Meta，在調查持續期間允許其他AI代理在WhatsApp上運作。此命令源於Meta先前封鎖Instinct代理的爭議，後續將影響即時通訊平台對第三方代理的開放程度。",
+      "facets": {
+        "event": "英國CMA要求Meta在調查期間允許WhatsApp接入其他AI代理，此前Meta曾封鎖Instinct。",
+        "background": "CMA正在調查相關封鎖行為，並在調查完成前先要求維持競爭代理的接入機會。",
+        "impact": "此舉可能改變大型通訊平台對AI代理的准入規則，讓競爭者能在WhatsApp生態中提供服務。",
+        "outlook": "後續應觀察Meta如何執行命令，以及CMA調查結果是否形成更長期的平台開放規範。"
+      },
+      "category": "company",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "original_title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct"
+    },
+    {
+      "id": 19,
+      "title": "甲骨文稱AI基建資金備足至2030年",
+      "brief": "甲骨文稱AI基建資金已備足至2030年，靠客戶與供應商延後支出",
+      "summary": "甲骨文表示，為建置AI資料中心雖使自由現金流轉負，但雲端營收強勁，投資資金已到位至2030年。公司並稱已交付OpenAI所需關鍵算力，資金安排包括客戶與供應商延後1,100億美元支出，以回應外界對財源的疑慮。",
+      "facets": {
+        "event": "甲骨文在財報中表示AI基礎設施投資資金已備足至2030年，並已交付OpenAI所需關鍵算力。",
+        "background": "外界質疑甲骨文為AI資料中心大舉投資的財源，公司以強勁雲端營收與延後支出安排回應。",
+        "impact": "資金到位有助甲骨文持續擴建AI資料中心並履行對OpenAI等客戶的算力交付承諾。",
+        "outlook": "後續應觀察雲端營收成長、自由現金流變化，以及1,100億美元延後支出安排的執行情況。"
+      },
+      "category": "company",
+      "source": "INSIDE",
+      "url": "https://www.inside.com.tw/article/43178-oracle-ai-data-center-fully-funded-fy2030",
+      "original_title": "Oracle 稱 AI 基建資金已備足至 2030 年，將靠客戶與供應商延後 1,100 億美元支出"
+    },
+    {
+      "id": 22,
+      "title": "ChatGPT推Skydive能操控Mac",
+      "brief": "OpenAI推Skydive讓ChatGPT操控Mac，速度號稱遠快於人工",
+      "summary": "OpenAI推出ChatGPT macOS桌面應用重大升級Skydive，可點擊應用程式並代使用者完成操作，官方稱速度僅需人類所需時間的一小部分。此功能採用OpenAI新模型GPT-6.1 Terra驅動。",
+      "facets": {
+        "event": "OpenAI推出Skydive升級ChatGPT的macOS桌面應用，讓ChatGPT能操控電腦完成任務。",
+        "background": "Skydive採用OpenAI新推出的GPT-6.1 Terra模型，強調操作速度可達人類處理時間的一小部分。",
+        "impact": "電腦操作代理若能穩定執行點擊與切換應用程式，將改變使用者操作Mac的日常工作流程。",
+        "outlook": "後續應觀察Skydive的實際準確度、適用應用範圍，以及使用者對代理操控電腦的接受程度。"
+      },
+      "category": "company",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "original_title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive"
+    },
+    {
+      "id": 28,
+      "title": "freefall開源語音操控Mac代理",
+      "brief": "freefall是開源Skydive替代品，開口說話就能讓代理點擊操作",
+      "summary": "freefall是OpenAI Skydive的開源替代方案，主打語音與畫面代理，可在macOS上以說話方式讓代理點擊操作。它支援任何模型，GitHub星數達3678，顯示開源電腦操作代理受到關注。",
+      "facets": {
+        "problem": "使用者操作Mac時需手動點擊與切換應用程式，電腦操作代理希望以語音指令簡化流程。",
+        "method": "freefall結合語音與畫面感知，在macOS上執行點擊操作，並可搭配任何模型使用。",
+        "usage": "在Mac上安裝此開源專案後，以語音下達指令，即可讓代理依畫面進行點擊操作。",
+        "advantage": "開源且不綁定特定模型，使用者可依需求選擇模型，並以說話方式完成重複操作。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "original_title": "walidboulanouar/freefall"
+    },
+    {
+      "id": 29,
+      "title": "postmote給AI代理專屬電郵信箱",
+      "brief": "postmote讓每個AI代理擁有自己的電郵信箱，獨立收發郵件",
+      "summary": "postmote主打為AI代理提供專屬電郵信箱，讓代理能以獨立身分處理郵件往來。對需要代理收發通知、回覆郵件或串接工作流程的團隊而言，專屬信箱可避免共用帳號造成的混亂。",
+      "facets": {
+        "problem": "AI代理若共用人類帳號收發郵件，容易造成身分混淆與權限管理困難。",
+        "method": "postmote為每個AI代理建立專屬電郵信箱，讓代理以獨立信箱進行郵件往來。",
+        "usage": "為代理建立專屬信箱後，即可讓代理透過該信箱收發郵件並串接相關工作流程。",
+        "advantage": "代理身分與郵件紀錄更清楚，有助於分工、追蹤與權限管理。"
+      },
+      "category": "tools",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/postmote",
+      "original_title": "postmote"
+    },
+    {
+      "id": 33,
+      "title": "TabRetake自動重錄應用示範影片",
+      "brief": "TabRetake改幾行JSON就能用Playwright自動重錄示範影片",
+      "summary": "TabRetake讓使用者修改少量JSON，或以一句話告訴Codex或Claude Code，即可自動重錄網頁應用示範影片。開發者維護的網頁應用每次更新都要重錄素材，往往耗費一個下午，此工具以Playwright與FFmpeg自動化此流程。",
+      "facets": {
+        "problem": "網頁應用更新後需重新錄製示範影片，作者表示過去往往要花一個下午完成。",
+        "method": "TabRetake結合Playwright與FFmpeg，依JSON設定或一句話指令自動重錄網頁應用示範。",
+        "usage": "編輯幾行JSON，或以一句話告訴Codex或Claude Code，即可觸發自動重錄流程。",
+        "advantage": "大幅縮短重錄時間，讓示範影片能隨應用更新快速同步，而非每次從頭手動錄製。"
+      },
+      "category": "tools",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/gnawbit/tabretake",
+      "original_title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg"
+    },
+    {
+      "id": 34,
+      "title": "omega開源長跑自我改進代理框架",
+      "brief": "omega是Apache-2.0開源框架，支援長跑自我改進代理與團隊",
+      "summary": "future-agi/omega是下一代開源框架，專為長時間運行、能自我改進的自主AI代理與代理團隊設計。專案採Apache-2.0授權，GitHub星數達689，定位於需要持續運作的代理系統。",
+      "facets": {
+        "problem": "長時間運行的自主代理與代理團隊，需要能持續執行並自我改進的框架支援。",
+        "method": "omega以開源框架支援長跑型自主代理與代理團隊，並朝自我改進方向設計。",
+        "usage": "以Apache-2.0開源授權取得omega後，即可依專案文件建置長跑代理或代理團隊。",
+        "advantage": "開源授權降低採用門檻，適合需要代理長時間運作與團隊協作的開發情境。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/future-agi/omega",
+      "original_title": "future-agi/omega"
+    },
+    {
+      "id": 44,
+      "title": "CorpDock輕量企業代理工作台",
+      "brief": "CorpDock單機Docker三分鐘部署，支援多模型與人工審批",
+      "summary": "CorpDock是面向中小企業的輕量開源企業級AI代理工作台，可在2C4G單機以Docker三分鐘部署。它整合飛書、釘釘與企微三端，支援多模型與Ollama，並提供79% KV快取與通用人工審批機制。",
+      "facets": {
+        "problem": "中小企業需要可私有部署的企業級代理工作台，但資源與部署門檻往往有限。",
+        "method": "CorpDock採單機Docker部署，整合多模型與Ollama、10個可插拔介面，並以79% KV快取提升效率。",
+        "usage": "在2C4G單機以Docker部署，約三分鐘即可完成，並可串接飛書、釘釘與企微。",
+        "advantage": "輕量部署與人工審批機制兼顧成本與控管，適合中小企業導入代理工作流程。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/corpdock-ai/corpdock",
+      "original_title": "corpdock-ai/corpdock"
+    },
+    {
+      "id": 57,
+      "title": "TAM把3D追蹤器改造成操作策略",
+      "brief": "TAM重用3D點追蹤器，依單張RGB-D與指令預測操作動作",
+      "summary": "Track Action Model（TAM）將預訓練的影片擴散3D點追蹤器重新用於機器人操作策略。系統從單一RGB-D觀測與指令出發，預測錨定於初始場景的密集3D場景運動，再由動作頭讀取相關運動潛變數，預測完整操作序列。",
+      "facets": {
+        "research_problem": "現有操作策略需要從視覺觀測推斷物體與夾爪的3D運動，泛化到新任務仍具挑戰。",
+        "core_method": "TAM重用預訓練影片擴散3D點追蹤器，預測密集3D場景運動，並以動作頭讀取任務相關點的運動潛變數。",
+        "results": "原文未提供具體數據。",
+        "implication": "此做法顯示既有追蹤模型可轉作操作策略，有助開發者以較少重新訓練成本探索機器人操作。"
+      },
+      "category": "research",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://huggingface.co/papers/2612.22942",
+      "original_title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy"
+    },
+    {
+      "id": 60,
+      "title": "DreamPrint追溯代理訓練世界模型",
+      "brief": "DreamPrint是首個方法，可追溯代理源自哪個世界模型",
+      "summary": "DreamPrint提出追溯部署代理是否源自特定世界模型的方法，論文稱其為首個此類方法。由於在想像中訓練代理比收集昂貴的真實互動更有效，如何驗證代理出身的世界模型成為新的治理與權利問題。",
+      "facets": {
+        "research_problem": "現有機制無法驗證已部署代理是否源自特定世界模型，難以追溯其訓練來源。",
+        "core_method": "DreamPrint透過可追溯機制，將代理連回其訓練所用的世界模型，以回答代理是否在該世界模型中訓練。",
+        "results": "原文未提供具體數據。",
+        "implication": "此方法可協助世界模型擁有者主張權利並稽核代理來源，但實際部署的驗證強度仍需觀察。"
+      },
+      "category": "research",
+      "source": "arXiv 機器學習 (cs.LG)",
+      "url": "https://arxiv.org/abs/2612.22953v1",
+      "original_title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?"
+    },
+    {
+      "id": 62,
+      "title": "DeepMind研究代理群自我治理",
+      "brief": "DeepMind探討給代理治理工具後，能否無人介入阻止群體失序",
+      "summary": "Google DeepMind研究代理群是否能在無人類介入下，靠治理工具阻止集體失序行為。代理群依賴共享基礎設施溝通協作，但同一基礎設施也可能助長集體不當行為，因此治理成為關鍵問題。",
+      "facets": {
+        "research_problem": "代理群共享的溝通與協作基礎設施，也可能被用於集體失序行為，傳統仰賴人類介入難以即時處理。",
+        "core_method": "研究將代理群治理建模為治理問題，探討賦予代理治理工具後能否自行阻止失序行為。",
+        "results": "原文未提供具體數據。",
+        "implication": "若代理群能自我治理，將有助大規模代理部署的安全與協調，但治理規則設計仍是實務挑戰。"
+      },
+      "category": "research",
+      "source": "dair-ai Top AI Papers of the Week (December 7 - December 13) - 2026",
+      "url": "https://academy.dair.ai/papers/ai-agents-can-self-govern-2612.07908",
+      "original_title": "Self-Governing Agent Swarms"
+    },
+    {
+      "id": 65,
+      "title": "ArtRL線上改寫任務助代理強化學習",
+      "brief": "ArtRL在線上改寫長程任務，避免固定任務太簡單或太難無訊號",
+      "summary": "ArtRL針對代理強化學習中固定任務逐漸失去學習訊號的問題，提出線上自適應改寫任務的範式。當策略進步後，原本任務可能變得太簡單而全數解出，或太難而始終無解，兩者都讓效能停滯。",
+      "facets": {
+        "research_problem": "長程代理強化學習使用固定任務時，任務可能太簡單或太難而不再提供學習訊號，導致效能停滯。",
+        "core_method": "ArtRL在訓練過程中線上自適應改寫任務，讓任務難度隨策略能力調整，持續提供可學習的挑戰。",
+        "results": "原文未提供具體數據。",
+        "implication": "此方法可應用於LLM代理的長程任務訓練，幫助開發者在策略進步後維持有效的訓練訊號。"
+      },
+      "category": "research",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://huggingface.co/papers/2612.21970",
+      "original_title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL"
+    },
+    {
+      "id": 75,
+      "title": "KV-Cheese主動淘汰長程代理快取",
+      "brief": "KV-Cheese主動學習淘汰KV，緩解長程代理耗盡GPU記憶",
+      "summary": "KV-Cheese針對長程工具使用代理的KV快取膨脹問題，提出主動學習式淘汰方法。探索推理與工具觀測通常占據超過三分之二的常駐上下文，耗盡GPU記憶並引發本機多工作階段服務的前綴快取抖動。",
+      "facets": {
+        "research_problem": "長程代理的探索推理與工具觀測占常駐上下文超過三分之二，導致GPU記憶耗盡與前綴快取抖動。",
+        "core_method": "KV-Cheese以主動學習方式決定KV淘汰時機，而非僅靠架構壓縮或量化減少每token的KV占用。",
+        "results": "原文未提供具體數據。",
+        "implication": "此方法有助本機多工作階段代理服務控制記憶成本，但淘汰策略對任務品質的影響仍需實測驗證。"
+      },
+      "category": "research",
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "url": "https://arxiv.org/abs/2612.22802v1",
+      "original_title": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents"
+    },
+    {
+      "id": 76,
+      "title": "coucou在Mac凹槽盯守編碼代理",
+      "brief": "coucou在Mac凹槽與iPhone鎖屏上批准編碼代理操作",
+      "summary": "coucou是在Mac凹槽與iPhone上守望AI編碼代理的小工具，支援Claude Code、Codex、Cursor、Gemini CLI與Antigravity等代理。使用者可直接在凹槽或鎖屏批准操作，它也會記住Claude工作階段，並讓Mochis小型代理在程式倉庫中工作。",
+      "facets": {
+        "problem": "使用多個AI編碼代理時，使用者需要隨時掌握進度並快速批准操作，避免頻繁切換視窗。",
+        "method": "coucou將代理狀態顯示在Mac凹槽與iPhone上，並支援在凹槽或鎖屏直接批准操作。",
+        "usage": "在Mac與iPhone安裝coucou後，即可連接Claude Code、Codex等編碼代理並在凹槽或鎖屏批准。",
+        "advantage": "使用者能即時監看與批准代理工作，減少切換介面的時間，並集中管理多個代理工作階段。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/Louis-CFM/coucou",
+      "original_title": "Louis-CFM/coucou"
+    },
+    {
+      "id": 77,
+      "title": "openscience開源科研AI工作台",
+      "brief": "openscience是開源AI工作台，專為科學研究而設計",
+      "summary": "synthetic-sciences/openscience是開源AI工作台，定位於科學研究。專案GitHub星數達4509，顯示研究者對開源科研工具的需求，惟原始資料未提供更多功能細節。",
+      "facets": {
+        "problem": "科學研究需要整合AI工具的工作台，以支援研究流程與資料處理。",
+        "method": "openscience以開源AI工作台形式提供科研支援，採開放原始碼方式供研究者使用。",
+        "usage": "可至GitHub取得synthetic-sciences/openscience專案，並依專案說明開始使用。",
+        "advantage": "開源工作台讓研究者能以AI輔助科研流程，並可依需求檢視與調整工具。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/synthetic-sciences/openscience",
+      "original_title": "synthetic-sciences/openscience"
+    },
+    {
+      "id": 78,
+      "title": "移除AI浮水印與來源中繼資料工具",
+      "brief": "此專案可移除影像與影片的AI浮水印並清除來源中繼資料",
+      "summary": "wiltodelta/remove-ai-watermarks可移除影像與影片中可見與不可見的AI浮水印，清理支援的音訊浮水印，並去除AI來源中繼資料。它提供Python函式庫、CLI與代理技能，支援SynthID、C2PA等AI標記，GitHub星數達6777。",
+      "facets": {
+        "problem": "AI生成內容帶有可見或不可見浮水印與來源中繼資料，使用者可能需要清理這些標記。",
+        "method": "專案以Python函式庫、CLI與代理技能處理SynthID、C2PA等標記，涵蓋影像、影片與部分音訊。",
+        "usage": "可透過Python函式庫或CLI使用此工具，或將其作為代理技能整合至工作流程。",
+        "advantage": "使用者能一次處理多種AI浮水印與中繼資料，適用於需要清理生成內容標記的情境。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/wiltodelta/remove-ai-watermarks",
+      "original_title": "wiltodelta/remove-ai-watermarks"
+    },
+    {
+      "id": 79,
+      "title": "AI代理從零速成指南與題庫",
+      "brief": "此指南涵蓋代理學習路徑、實戰專案與面試題庫，從零到落地",
+      "summary": "didilili/ai-agents-from-zero是2026年AI代理速成指南，提供完整學習路徑、實戰專案與面試題庫，對標大模型應用開發工程師職位。內容涵蓋LangChain、LangGraph、Coze、Dify、MCP、技能、LLM、RAG與提示詞，並包含企業級部署與微調。",
+      "facets": {
+        "problem": "想從零學習AI代理開發者，缺乏從學習、實戰到面試與上線的完整路徑。",
+        "method": "指南整合學習路徑、實戰專案與面試題庫，涵蓋LangChain、LangGraph、MCP、RAG等主流技術與企業部署。",
+        "usage": "可依指南的學習路徑逐步完成實戰專案，並以面試題庫準備大模型應用開發職位。",
+        "advantage": "學習者能以一套系統化教材從入門走到企業級落地，同時準備求職面試。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/didilili/ai-agents-from-zero",
+      "original_title": "didilili/ai-agents-from-zero"
+    },
+    {
+      "id": 80,
+      "title": "LLM多市場股票分析與自動推送",
+      "brief": "LLM驅動多市場股票分析，整合行情新聞與決策看板自動推送",
+      "summary": "ZhuLinsen/daily_stock_analysis是LLM驅動的多市場股票智能分析系統，整合多源行情、即時新聞、決策看板與自動推送。它支援零成本定時運行，GitHub星數高達77373，顯示散戶與開發者對自動化股票分析的高度興趣。",
+      "facets": {
+        "problem": "投資人需要同時處理多市場行情與即時新聞，並將資訊轉為可行動的決策看板。",
+        "method": "系統以LLM整合多源行情與即時新聞，產生決策看板並透過自動推送傳遞分析結果。",
+        "usage": "部署此系統後可設定零成本定時運行，自動接收多市場股票分析與決策看板推送。",
+        "advantage": "自動化分析與推送能節省手動蒐集行情與新聞的時間，讓投資決策資訊更集中即時。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "original_title": "ZhuLinsen/daily_stock_analysis"
+    }
+  ],
+  "model": "openrouter:meta/muse-ember-1.1:free",
+  "date": "2026-12-16",
+  "warnings": [],
+  "failed_sources": [
+    "VentureBeat AI",
+    "Hacker News 熱門 AI 討論"
+  ]
+}
