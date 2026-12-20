@@ -1,294 +1,294 @@
-# ☀️ AI 科技早報｜2026-12-19（週六）
+# ☀️ AI 科技早報｜2026-12-20（週日）
 
-**20 則精選**　·　閱讀約 16 分鐘
+**20 則精選**　·　閱讀約 15 分鐘
 
-> 💡 **今日焦點**　Mistral 5 與 OpenAI 語音功能領軍 AI 新聞
+> 💡 **今日焦點**　Anthropic 市值破 2 兆美元，AI 商業化加速但安全與評估漏洞浮現
 
 ### 📋 今日導覽
 
-- 🏢 **公司動態**　① Mistral 5 開放權重模型發表　② ChatGPT 語音控制擴至 Windows 版　③ AI 耗水新方法揭發電耗水占七成　④ Xcode 正式整合 GitHub Copilot　⑤ TeamT5 指 AI 加速亞太供應鏈資安威脅
-- 🛠️ **新工具**　⑥ 開源推理引擎單卡跑 Mistral Nano　⑦ rustyard 開源 Rust 軟體商店　⑧ creator-distill 建立 AI 知識庫　⑨ agentrail 開源 AI 代理體驗分析平台　⑩ svgdiagram 讓 AI 代理本地繪製 SVG 圖表
-- 🔬 **新技術**　⑪ ESPA 讓消費級裝置運行兆參數個人助理　⑫ AutoCV-Bench 評估前沿模型自主解決視覺問題　⑬ FormalGen 多代理框架推動科學形式化推理　⑭ 文字嵌入維度縮減方法系統研究　⑮ 人機共作框架量測 AI 與人類如何共適應
-- 🧪 **AI研究所**　⑯ 本地程式碼持續圖譜 MCP 工具　⑰ SurrogateShield 隱私護欄工具　⑱ t3code 跨裝置控制 Claude 與 Codex　⑲ openpencil 開源 AI 原生向量設計工具　⑳ google/agents-cli AI 代理部署工具
+- 🏢 **公司動態**　① Anthropic 市值首破 2 兆美元 納入那斯達克 100　② Google 推 Gemini Helium 稱開發成本降 20%~30%　③ 緯創砸 223 億元擴大 AI 布局 訂單能見度到 2028　④ 微軟後量子轉型提前 2027 年底前導入混合加密　⑤ 華為 AI 晶片擴產遇 HBM 瓶頸 客戶自備記憶體
+- 🛠️ **新工具**　⑥ bob：單檔 1MB 無依賴 3D 建模渲染給 AI 代理　⑦ craft-flow：Antigravity 免 API key 創意工作室　⑧ gamedev-craft：AI 編碼代理的遊戲開發實戰指南　⑨ stocks-agent：LLM 交易代理基準與排行榜　⑩ well-architected：任務關鍵軟體架構框架與 CLI
+- 🔬 **新技術**　⑪ Intelligence as a Resource：DeepMind 重構 AI 治理本體論　⑫ AutoSim：Sakana AI 讓科學模擬自動化　⑬ Curse of Corpus：PRM 評估獎勵不看推理的 verifier　⑭ Prefix-Cache Thrashing：LLM 代理服務的快取震盪界限　⑮ Negotiation-Based Attacks：代理協商成攻擊面
+- 🧪 **AI研究所**　⑯ linger：完全跑在 PC 的開源個人代理　⑰ git-lrc：commit 即微型 AI 程式碼審查　⑱ magpie：跨平台 AI 訂閱額度池化自動接力　⑲ ai-website-cloner-template：一條命令克隆網站　⑳ google/artemis：自然語言 Android 自動化 99%+ 成功率
 
 ---
 
 ## 🏢 AI 科技公司新聞
 
-### ① Mistral 5 開放權重模型發表
+### ① Anthropic 市值首破 2 兆美元 納入那斯達克 100
 
-Mistral 於 12 月 17 日推出 Mistral 5 Nano 與 Flash 2 開放權重模型，宣稱總參數 422B 的 Flash 追平 DeepSeek 最新模型，Nano 可在單張 NVIDIA Hopper 晶片上運行。此舉讓開放權重模型競爭再度升溫，對開發者與企業部署自有 AI 模型具有直接影響。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **📌 事件** | Mistral 於 12 月 17 日發表 Mistral 5 Nano 與 Flash 2 兩款開放權重模型，宣稱 422B 參數的 Flash 版追平 DeepSeek 最新模型，Nano 版可在單張 NVIDIA Hopper GPU 跑動。 |
-| **🧭 背景** | 開放權重大模型競爭激烈，DeepSeek 近期以高效能模型受矚，Mistral 希望以更輕量部署門檻與競爭性效能搶佔開發者與企業市場。 |
-| **🌊 影響** | 若屬實，將降低企業自建大模型的硬體門檻，對封閉式 API 模型構成替代壓力，也可能加速開放權重模型在邊緣與私有雲的採用。 |
-| **🔭 後續觀察** | 值得觀察第三方基準測試是否驗證其效能主張，以及開發者實際部署後的延遲與推理成本表現。 |
-
-🔗 [閱讀原文](https://www.inside.com.tw/article/43214-mistral-5-nano-flash-open-weight-deepseek)　·　`INSIDE`
-
-### ② ChatGPT 語音控制擴至 Windows 版
-
-OpenAI 宣布 ChatGPT 桌面程式的 Skydive 語音控制模式現已登陸 Windows，此前僅於 macOS 推出，並暫時開放給更多較經濟的訂閱方案使用。使用者可透過語音操控電腦，標誌著 AI 桌面代理功能跨平台擴張。
+人工智慧公司 Anthropic 週五股價大漲 12%，市值首度突破 2 兆美元，截至美東時間 2026 年 12 月 18 日收盤創下里程碑。納入那斯達克 100 指數更為其增添成長動能。這是 AI 商業化熱潮下資本市場追捧頭部業者的最新指標。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **📌 事件** | OpenAI 將 Skydive 語音控制功能從 macOS 擴展至 Windows 版 ChatGPT 桌面程式，並暫時開放給更多訂閱方案使用。 |
-| **🧭 背景** | Skydive 此前僅針對 Pro 方案用戶推出，OpenAI 希望透過擴大平台支援與訂閱門檻，讓更多使用者體驗語音操控電腦的 AI 代理功能。 |
-| **🌊 影響** | Windows 用戶群龐大，此舉可能加速 AI 語音桌面代理的普及，也迫使競爭對手在跨平台語音操控方面加快腳步。 |
-| **🔭 後續觀察** | 值得觀察 Windows 版的穩定性與系統權限表現，以及 OpenAI 是否會將該功能納入免費方案長期提供。 |
+| **📌 事件** | Anthropic 週五股價大漲 12%，市值首度突破 2 兆美元，並納入那斯達克 100 指數，截至美東時間 2026 年 12 月 18 日收盤。 |
+| **🧭 背景** | 生成式 AI 商業化加速，資本市場持續追捧頭部 AI 業者，推升估值與指數地位。 |
+| **🌊 影響** | 納入那斯達克 100 將吸引指數型被動資金，鞏固 Anthropic 在 AI 軍備競賽中的資本優勢，對 OpenAI、Google 等競爭對手形成壓力。 |
+| **🔭 後續觀察** | 接下來可觀察市值能否站穩 2 兆美元，以及財報與新產品發表對股價的支撐力道。 |
 
-🔗 [閱讀原文](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control)　·　`The Verge AI`
+🔗 [閱讀原文](https://finance.technews.tw/2026/12/19/anthropics-market-cap-surpasses-2-trillion/)　·　`科技新報`
 
-### ③ AI 耗水新方法揭發電耗水占七成
+### ② Google 推 Gemini Helium 稱開發成本降 20%~30%
 
-Sustainable AI Group 公布新的 AI 用水足跡衡量方法，將發電與晶片製造耗水納入計算，發現典型 AI 對話任務中發電環節耗水占比高達 73%，遠高於資料中心冷卻的 23%。這改變以往僅關注資料中心冷卻的觀點。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **📌 事件** | Sustainable AI Group 於 12 月 17 日公布新 AI 用水足跡衡量方法，並納入既有 CLEER 工具，估算發電與晶片製造耗水。 |
-| **🧭 背景** | 以往 AI 耗水討論多聚焦資料中心冷卻，忽略發電過程與晶片製造的隱性耗水，導致總體用水足跡被低估。 |
-| **🌊 影響** | 促使企業與政策制定者重新評估 AI 基礎設施的環境成本，特別是台灣等缺水風險地區的資料中心建設與電力規劃。 |
-| **🔭 後續觀察** | 值得觀察此衡量方法是否被業界採用，以及是否會影響未來 AI 資料中心的選址與能源政策。 |
-
-🔗 [閱讀原文](https://www.ithome.com.tw/news/181483)　·　`iThome`
-
-### ④ Xcode 正式整合 GitHub Copilot
-
-GitHub 宣布 Apple 開發環境 Xcode 正式整合 GitHub Copilot，開發者升級至 Xcode 27.3 後無需額外安裝延伸套件，即可直接委派 AI 代理人分析專案、撰寫程式碼及跨檔案修改。這大幅降低 macOS/iOS 開發者使用 AI 程式輔助的門檻。
+Google 近日發表 Gemini Helium 模型，鎖定除錯、多步驟辦公任務等大量工作，聲稱可將部分程式開發成本降低 20%~30%。官方表示程式開發回合速度也有提升。此舉瞄準企業降低開發與辦公自動化成本的需求。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **📌 事件** | GitHub 與 Apple 合作，讓 Xcode 27.3 正式內建 GitHub Copilot，無需額外安裝延伸套件即可使用。 |
-| **🧭 背景** | 此前 Claude 與 Codex 已進入程式開發流程，Apple 與 GitHub 此舉是將 AI 程式助理更深層整合至原生開發工具，回應開發者對無縫體驗的需求。 |
-| **🌊 影響** | 大量 macOS 與 iOS 開發者可直接在 Xcode 使用 AI 程式編寫與重構功能，可能改變 Apple 生態系統的程式開發習慣，也對其他 IDE 構成競爭壓力。 |
-| **🔭 後續觀察** | 值得觀察 Xcode 內建 Copilot 的程式碼品質與隱私設定，以及 Apple 是否會進一步推出自有 AI 開發工具。 |
+| **📌 事件** | Google 近日發表 Gemini Helium 模型，鎖定除錯與多步驟辦公任務，聲稱可將部分程式開發成本降低 20%~30%。 |
+| **🧭 背景** | 企業積極尋求更低成本的程式開發與辦公自動化，模型效率與價格成為競爭焦點。 |
+| **🌊 影響** | 若開發回合速度與成本降幅屬實，將衝擊既有程式開發工具與雲端服務的定價生態。 |
+| **🔭 後續觀察** | 實際效能與成本節省有待第三方實測，後續定價策略與企業導入進度值得留意。 |
 
-🔗 [閱讀原文](https://www.ithome.com.tw/news/181478)　·　`iThome`
+🔗 [閱讀原文](https://technews.tw/2026/12/19/google-gemini-helium-model-cuts-dev-costs/)　·　`科技新報`
 
-### ⑤ TeamT5 指 AI 加速亞太供應鏈資安威脅
+### ③ 緯創砸 223 億元擴大 AI 布局 訂單能見度到 2028
 
-TeamT5 杜浦數位安全技術長李庭閣在 2026 威脅分析師高峰會指出，AI 加速亞太資安攻擊，IT 服務商與電信業者因掌握客戶帳號與維運權限，成為攻擊目標與跳板。這凸顯供應鏈安全成為關鍵防線。
+代工大廠緯創資通於 18 日召開董事會，通過多項海內外策略投資及資本支出案，累計投入金額達新台幣 223.45 億元，擴大全球 AI 布局。公司訂單能見度直達 2028 年，顯示 AI 硬體長線需求穩固。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **📌 事件** | TeamT5 在 2026 威脅分析師高峰會發表亞太威脅情勢分析，指出 AI 加速攻擊，IT 與電信供應鏈成為攻擊跳板。 |
-| **🧭 背景** | 企業系統雖未直接對外開放，但維護廠商擁有系統存取權限，一旦這些廠商受害，攻擊者可利用維運管道進入客戶系統，AI 則加快攻擊自動化與規模。 |
-| **🌊 影響** | 提醒台灣企業與電信業者加強對第三方維運廠商的權限管理與監控，供應鏈資安防護將成為優先投資領域。 |
-| **🔭 後續觀察** | 值得觀察各國對關鍵基礎設施供應鏈的監管力道，以及 AI 驅動攻擊工具是否會進一步降低入侵門檻。 |
+| **📌 事件** | 緯創資通 18 日召開董事會，通過多項海內外策略投資及資本支出案，累計約新台幣 223.45 億元。 |
+| **🧭 背景** | AI 硬體需求強勁，代工廠競相擴產以搶占伺服器與算力商機。 |
+| **🌊 影響** | 訂單能見度直達 2028 年，顯示 AI 供應鏈長線需求穩固，也強化台廠在全球 AI 硬體的地位。 |
+| **🔭 後續觀察** | 後續可觀察擴產進度、資本支出執行效率與毛利率變化。 |
 
-🔗 [閱讀原文](https://www.ithome.com.tw/news/181485)　·　`iThome`
+🔗 [閱讀原文](https://finance.technews.tw/2026/12/19/wistron-splashes-nt22-3-billion-to-expand-global-ai-footprint/)　·　`科技新報`
+
+### ④ 微軟後量子轉型提前 2027 年底前導入混合加密
+
+為因應 AI 與量子運算對現有密碼系統構成的威脅，微軟宣布加速轉型，目標於 2027 年底前為關鍵產品導入混合式密碼技術，以強化資安防護。期限提前將壓縮企業與硬體業者的準備時程。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **📌 事件** | Microsoft 宣布加速後量子密碼轉型，目標 2027 年底前為關鍵產品導入混合式密碼技術。 |
+| **🧭 背景** | AI 與量子運算對現有加密技術的威脅加速浮現，業界遷移壓力持續升高。 |
+| **🌊 影響** | 提前期限將帶動後量子遷移服務、密碼硬體與資安檢測需求，企業須加速盤點密碼資產。 |
+| **🔭 後續觀察** | 其他雲端與軟體業者是否跟進，以及 2027 年前的過渡期風險值得關注。 |
+
+🔗 [閱讀原文](https://www.inside.com.tw/article/43217-microsoft-post-quantum-cryptography-deadline)　·　`INSIDE`
+
+### ⑤ 華為 AI 晶片擴產遇 HBM 瓶頸 客戶自備記憶體
+
+華為 AI 晶片擴產遭遇高頻寬記憶體（HBM）瓶頸，客戶被要求自備記憶體。背景是美國持續收緊對中國 HBM 的出口管制，加上輝達部分合規 AI 晶片對中國市場的出貨變化，加劇供應緊張。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **📌 事件** | 華為 AI 晶片擴產遭遇 HBM 瓶頸，客戶被要求自備記憶體。 |
+| **🧭 背景** | 美國持續收緊對中國高頻寬記憶體（HBM）的出口管制，加上輝達部分合規 AI 晶片對中國市場出貨生變，供應更加吃緊。 |
+| **🌊 影響** | 華為 AI 晶片出貨與中國 AI 算力建置受阻，客戶自備記憶體墊高成本，記憶體供應鏈面臨重組。 |
+| **🔭 後續觀察** | 中國能否突破 HBM 自產、出口管制後續走向，將決定中國 AI 硬體自主進度。 |
+
+🔗 [閱讀原文](https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion/)　·　`科技新報`
 
 ---
 
 ## 🛠️ AI 新工具
 
-### ⑥ 開源推理引擎單卡跑 Mistral Nano
+### ⑥ bob：單檔 1MB 無依賴 3D 建模渲染給 AI 代理
 
-chonk.cpp 是開源推理引擎，號稱在單張 RTX 3090 上運行 Mistral 5 Nano (95B) 可達每秒 107.9 個 token，適合個人開發者在消費級顯卡上部署大語言模型。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **🎯 問題** | 大語言模型推理通常需要高階顯卡與昂貴硬體，個人開發者難以在本地低成本運行大型模型。 |
-| **⚙️ 方法** | 透過 C++ 編寫的輕量推理引擎，針對 Mistral 5 Nano 進行優化，在單張消費級顯卡上達成高 token 輸出速率。 |
-| **🚀 用法** | 可從 GitHub 專案 V3sr/chonk.cpp 下載原始碼編譯，載入 Mistral 5 Nano 模型後即可在本地運行推理。 |
-| **✨ 優勢** | 無需雲端 API 費用，單張 RTX 3090 即可獲得可用的推理速度，降低個人與小團隊部署大模型的門檻。 |
-
-🔗 [閱讀原文](https://github.com/V3sr/chonk.cpp)　·　`Hacker News Show HN`
-
-### ⑦ rustyard 開源 Rust 軟體商店
-
-rustyard 是免費開源的 Rust 應用商店與套件管理工具，包含 REST API 與開放註冊表，並內建 MCP 伺服器讓 AI 代理可發現與安裝 Rust 應用，適合開發者管理本地 Rust 軟體。
+GitHub 新興專案 bob 提供 3D modeling、lighting 與 path tracing for AI agents，整個工具只有一個 1.08 MB 的檔案且無任何依賴。代理因此能直接在流程中產出 3D 場景與渲染結果。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🎯 問題** | Rust 應用缺乏統一的開源套件管理與商店平台，AI 代理也難以自動發現與安裝 Rust 軟體。 |
-| **⚙️ 方法** | 提供開源 App Store 與套件管理器，搭配 REST API 與 MCP 伺服器，讓 AI 代理可透過標準介面操作 Rust 應用註冊與安裝。 |
-| **🚀 用法** | 開發者可從 GitHub 專案 rustyardorg/rustyard 取得程式碼，自行部署或使用其 REST API 與 MCP 伺服器整合至 AI 代理流程。 |
-| **✨ 優勢** | 完全開源且免費，避免廠商鎖定，並讓 AI 代理能標準化地管理 Rust 應用生命週期。 |
+| **🎯 問題** | AI 代理難以直接產出高品質 3D 場景，現有 3D 工具笨重且依賴眾多。 |
+| **⚙️ 方法** | bob 以單一 1.08 MB、無依賴的檔案提供建模、打光與路徑追蹤，專為 AI 代理設計。 |
+| **🚀 用法** | 從 GitHub 取得專案後，在代理工作流程中呼叫使用，無需複雜安裝。 |
+| **✨ 優勢** | 輕量無依賴，代理可快速生成 3D 內容並渲染，大幅降低整合門檻。 |
 
-🔗 [閱讀原文](https://github.com/rustyardorg/rustyard)　·　`GitHub 新興專案`
+🔗 [閱讀原文](https://github.com/Bndrwe/bob)　·　`GitHub 新興專案`
 
-### ⑧ creator-distill 建立 AI 知識庫
+### ⑦ craft-flow：Antigravity 免 API key 創意工作室
 
-creator-distill 是開源專案，能將 YouTube 創作者的頻道內容轉換為可重複使用、可更新的 Markdown 知識庫，讓 AI 代理能以結構化方式檢索創作者的影片資訊與內容。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **🎯 問題** | AI 代理難以從散落在 YouTube 的影片中提取結構化知識，且缺乏可持續更新的知識庫格式。 |
-| **⚙️ 方法** | 自動擷取 YouTube 頻道內容，轉換為 Markdown 格式，並支援定期更新，讓 AI 代理可將其當作知識來源。 |
-| **🚀 用法** | 從 GitHub 專案 n4wmachine/creator-distill 取得工具，指定 YouTube 頻道即可產出 Markdown 知識庫，接入 AI 代理的檢索流程。 |
-| **✨ 優勢** | 將影片內容結構化為文字知識庫，降低 AI 代理處理多媒體內容的複雜度，並支援持續同步更新。 |
-
-🔗 [閱讀原文](https://github.com/n4wmachine/creator-distill)　·　`GitHub 新興專案`
-
-### ⑨ agentrail 開源 AI 代理體驗分析平台
-
-agentrail 是開源的 Agent Experience (AX) 平台，協助產品團隊觀察 AI 代理如何發現、選擇與使用自家產品，並找出代理在使用過程中卡住的環節，以優化介面與文件。
+GitHub 新興專案 craft-flow 是 AI-native creative studio for Google Antigravity，可使用 Google Flow 額度生成圖片與影片，無需 API key 或 Chrome 擴充套件。圖層、SVG 文字與時間軸可在本地編輯，Lyria 4 音樂生成處於預覽。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🎯 問題** | AI 代理在使用第三方產品時常因文件不清或介面不友善而卡住，開發者缺乏可觀測的方式來診斷這些失敗點。 |
-| **⚙️ 方法** | 提供開源平台記錄 AI 代理與產品的互動流程，分析代理在發現、選擇、使用各階段的行為，並標記卡點。 |
-| **🚀 用法** | 從 GitHub 專案 agentrail-co/agentrail 部署平台，將自家產品介面與文件接入，即可開始觀察 AI 代理的使用路徑。 |
-| **✨ 優勢** | 幫助產品團隊以 AI 代理的視角優化產品可用性，降低代理失敗率，提升 AI 代理對自家服務的採用意願。 |
+| **🎯 問題** | 在 Google Antigravity 環境生成圖片與影片，通常需要 API key 或 Chrome 擴充套件，流程繁瑣。 |
+| **⚙️ 方法** | 直接用 Google Flow 額度生成圖片與影片，並在本地編輯圖層、SVG 文字與時間軸，Lyria 4 音樂生成提供預覽。 |
+| **🚀 用法** | 開啟 craft-flow 並登入 Google Flow 額度即可生成，無需 API key 或擴充套件。 |
+| **✨ 優勢** | 免憑證即可生成，本地編輯保留素材控制權，並可預覽音樂生成。 |
 
-🔗 [閱讀原文](https://github.com/agentrail-co/agentrail)　·　`GitHub 新興專案`
+🔗 [閱讀原文](https://github.com/ZSeven-W/craft-flow)　·　`GitHub 新興專案`
 
-### ⑩ svgdiagram 讓 AI 代理本地繪製 SVG 圖表
+### ⑧ gamedev-craft：AI 編碼代理的遊戲開發實戰指南
 
-svgdiagram 是開源專案，提供超過 1073 種出版級 SVG 圖表範本，支援 CLI、stdio MCP 伺服器與 JS SDK，讓 AI 代理能從 JSON 在本地渲染圖表，無需雲端 API。
+GitHub 新興專案 gamedev-craft 提供 practical game development skills and guidelines for AI coding agents，內容來自實際打造並上架遊戲的經驗教訓。專案相容 Claude Code、Codex 及其他 AI 代理。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🎯 問題** | AI 代理產出圖表時常依賴雲端繪圖服務，缺乏本地、可程式化且格式統一的 SVG 圖表生成方式。 |
-| **⚙️ 方法** | 以 JSON 作為輸入格式，搭配豐富的 SVG 圖表範本庫，透過 CLI、MCP 伺服器與 JS SDK 讓 AI 代理在本地渲染圖表。 |
-| **🚀 用法** | 從 GitHub 專案 tonyzedginidze/svgdiagram 安裝工具，透過 CLI 或 MCP 伺服器將 JSON 輸入轉換為 SVG 圖表。 |
-| **✨ 優勢** | 本地渲染避免資料外洩與雲端費用，並提供統一的出版級圖表格式，適合需要自動產出報告與視覺化的 AI 流程。 |
+| **🎯 問題** | AI 編碼代理缺乏實戰遊戲開發指引，常產出無法上架的作品。 |
+| **⚙️ 方法** | 整理實際開發並發佈遊戲的經驗，形成技能與指南，相容 Claude Code、Codex 等代理。 |
+| **🚀 用法** | 將指南提供給 AI 編碼代理作為開發依據，或在專案中參考其規範。 |
+| **✨ 優勢** | 讓代理產出更接近可發佈品質的遊戲，減少人工修復成本。 |
 
-🔗 [閱讀原文](https://github.com/tonyzedginidze/svgdiagram)　·　`GitHub 新興專案`
+🔗 [閱讀原文](https://github.com/ndragun92/gamedev-craft)　·　`GitHub 新興專案`
+
+### ⑨ stocks-agent：LLM 交易代理基準與排行榜
+
+GitHub 新興專案 stocks-agent 是一個 benchmark and leaderboard for LLM trading agents on US stocks，特色是新聞按發布的分鐘重播，還原當時的資訊環境。這讓交易代理的決策評估更貼近真實時序。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | LLM 交易代理的績效難以公平比較，資訊時序會影響決策評估。 |
+| **⚙️ 方法** | 建立基準與排行榜，新聞按發布分鐘重播，還原當時的資訊環境。 |
+| **🚀 用法** | 在該專案測試交易代理並查看排行榜，GitHub 上即可取得。 |
+| **✨ 優勢** | 避免後見之明，公平衡量代理在真實時序下的美股交易能力。 |
+
+🔗 [閱讀原文](https://github.com/yyexee/stocks-agent)　·　`GitHub 新興專案`
+
+### ⑩ well-architected：任務關鍵軟體架構框架與 CLI
+
+GitHub 新興專案 well-architected 是完整的 architectural framework for mission-critical software，包含原則、參考、決策紀錄、SLI 與錯誤預算、確定性檢查、工具、護欄與 CLI。框架涵蓋區域失效、資料毀損、超載與身分遭竄改等極端情境。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | 任務關鍵軟體在設計、驗證與維運缺乏統一框架，難以防範區域失效、資料毀損、超載與身分遭竄改等極端故障。 |
+| **⚙️ 方法** | 提供原則、決策紀錄、SLI 與錯誤預算、確定性檢查、工具、護欄與 CLI，貫穿設計到維運。 |
+| **🚀 用法** | 導入框架與 CLI 至專案，依決策紀錄與檢查項逐步落地。 |
+| **✨ 優勢** | 系統化涵蓋極端故障模式，提升軟體韌性與可驗證性。 |
+
+🔗 [閱讀原文](https://github.com/DrHazemAli/well-architected)　·　`GitHub 新興專案`
 
 ---
 
 ## 🔬 ML / DL / NLP 新技術
 
-### ⑪ ESPA 讓消費級裝置運行兆參數個人助理
+### ⑪ Intelligence as a Resource：DeepMind 重構 AI 治理本體論
 
-ESPA 是一個以兆參數模型驅動的私人助理，透過將輸入標記切塊並將模型權重分散至消費級筆電與手機，強化本地推理能力，減少對雲端推理的隱私疑慮。
+dair-ai 本週精選論文中，Google DeepMind 的「Intelligence as a Resource」指出，AI 安全、經濟與治理討論常把 AI 系統視為類生物心智或單一理性代理，兩種預設都會扭曲威脅模型、經濟分析與治理處方。論文提出另類本體論，將 intelligence 視為資源重新框定分析。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🧩 問題** | 頂尖個人助理模型通常需雲端推理，引發隱私疑慮；在消費級裝置上運行兆參數模型受限於記憶體與運算資源。 |
-| **💡 核心方法** | 將輸入標記分塊並將模型權重分散至整個裝置，以提升消費級筆電與手機的有效推理容量。 |
+| **🧩 問題** | 現有 AI 安全、經濟與治理討論把 AI 視為類生物心智或單一理性代理，兩種預設都扭曲威脅模型、經濟分析與治理處方。 |
+| **💡 核心方法** | Google DeepMind 提出另類本體論，將 intelligence 視為資源來重新框定分析。 |
 | **📊 成果** | 原文未提供具體數據。 |
-| **🛠️ 實務意義** | 讓開發者能在本地裝置部署更大型個人助理模型，適合隱私敏感場景，但裝置硬體規格仍是瓶頸。 |
+| **🛠️ 實務意義** | 幫助政策制定者與研究者避開擬人化或單一代理的預設偏差，重新設計治理與風險架構。 |
 
-🔗 [閱讀原文](https://huggingface.co/papers/2612.29160)　·　`Hugging Face Daily Papers`
+🔗 [閱讀原文](https://academy.dair.ai/papers/intelligence-as-a-resource-2612.04545)　·　`dair-ai 每週精選論文`
 
-### ⑫ AutoCV-Bench 評估前沿模型自主解決視覺問題
+### ⑫ AutoSim：Sakana AI 讓科學模擬自動化
 
-AutoCV-Bench 引入 46 個應用層級電腦視覺問題，研究前沿模型是否能自主建立可部署的視覺系統，而非僅作為預測器，評估模型在工程實作上的自主能力。
+dair-ai 本週精選論文中，Sakana AI 研究團隊提出 AutoSim。科學常在理論與測量不一致時進步，但數學模型或電腦模擬傳統上靠人工撰寫；ML 可自動擬合物理測量，結果卻是只預測不解釋的黑箱。AutoSim 試圖在落差出現時自動建構模擬。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🧩 問題** | 前沿模型語義理解強，但在精度要求高的視覺推理任務上仍不可靠，且大規模使用成本高，缺乏自主建立視覺系統的評估標準。 |
-| **💡 核心方法** | 建立 46 個應用層級電腦視覺基準，測試前沿模型能否自主設計與部署可執行的視覺系統。 |
+| **🧩 問題** | 科學理論（數學模型或電腦模擬）傳統上靠人工撰寫；ML 可自動擬合測量，但結果是無法解釋的黑箱。 |
+| **💡 核心方法** | Sakana AI 研究團隊提出 AutoSim，在理論與測量出現落差時自動建構模擬，兼顧擬合與可解釋性。 |
 | **📊 成果** | 原文未提供具體數據。 |
-| **🛠️ 實務意義** | 協助開發者評估模型在電腦視覺工程中的自主能力，但目前僅為基準測試，實際部署仍需人工驗證。 |
+| **🛠️ 實務意義** | 加速科學發現流程，讓 AI 產出可解釋的理論模型，而非只會預測的黑箱。 |
 
-🔗 [閱讀原文](https://huggingface.co/papers/2612.29408)　·　`Hugging Face Daily Papers`
+🔗 [閱讀原文](https://academy.dair.ai/papers/programmatic-discovery-of-physical-dynamics-2612.11280)　·　`dair-ai 每週精選論文`
 
-### ⑬ FormalGen 多代理框架推動科學形式化推理
+### ⑬ Curse of Corpus：PRM 評估獎勵不看推理的 verifier
 
-FormalGen 是 MIT 研究人員提出的多代理框架，探討 AI 能否像數學證明一樣，在物理科學中建構、組合與測試可由檢查器驗證的形式化表示，推動科學發現的形式化。
+arXiv 論文「Curse of Corpus: Do Models Reason Beyond Counting and Composition?」指出，過程獎勵模型（PRM）常以 step-level AUROC 評估，在 absorbing-label 慣例（第一個錯誤步驟及其後全標錯）下，這個數字可以獎勵一個完全不讀推理、只知道步驟位置的 verifier。 pooled 多個語料庫後問題依然存在。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🧩 問題** | AI 在科學發現中多為黑箱預測，缺乏可由檢查器驗證的形式化推理，難以像數學證明般提供可信的發現過程。 |
-| **💡 核心方法** | 使用多代理架構讓 AI 在物理科學領域建構、組合與測試物理實在的表徵，並透過形式化檢查器驗證。 |
+| **🧩 問題** | PRM 以 step-level AUROC 評估，在 absorbing-label 慣例下，只看步驟位置不看推理的 verifier 也能得高分，指標失真。 |
+| **💡 核心方法** | 檢視 pooled corpora 評估如何獎勵 counting 與 composition 之外的捷徑，戳破指標與真實推理能力的落差。 |
 | **📊 成果** | 原文未提供具體數據。 |
-| **🛠️ 實務意義** | 為科學研究提供可驗證的 AI 推理路徑，但形式化物理知識的難度高，適用於結構化較強的科學領域。 |
+| **🛠️ 實務意義** | PRM 基準與推理評估需重新設計，否則會獎勵作弊型 verifier，削弱評估可信度。 |
 
-🔗 [閱讀原文](https://arxiv.org/abs/2611.41809)　·　`dair-ai 每週精選論文`
+🔗 [閱讀原文](https://arxiv.org/abs/2612.29403v1)　·　`arXiv 機器學習 (cs.LG)`
 
-### ⑭ 文字嵌入維度縮減方法系統研究
+### ⑭ Prefix-Cache Thrashing：LLM 代理服務的快取震盪界限
 
-本文系統研究文字嵌入的事後降維方法，探討如何在降低維度的同時保留檢索、分群與語義搜尋效能，以解決高維向量在大規模應用中的儲存與效率挑戰。
+arXiv 論文研究多輪 LLM 代理服務的 prefix-cache thrashing 問題：代理每輪重送不斷增長的上下文，依賴 GPU prefix cache 略過冗餘 prefill，負載超過引擎全失誤吞吐量後，穩態服務需要高 KV-cache 命中率。在 SGLang 與 vLLM 的 FCFS 排程下，200 個 session 的 1 分鐘 surge 即引發持續的快取震盪。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🧩 問題** | 文字嵌入通常有數百至數千維，在大規模檢索與儲存時造成顯著的儲存成本與效率瓶頸。 |
-| **💡 核心方法** | 系統比較不同的事後降維技術，評估其對下游 NLP 任務的影響，尋找在維度與效能之間的最佳平衡。 |
+| **🧩 問題** | 多輪 LLM 代理每輪重送增長中的上下文，依賴 GPU prefix cache；負載超過臨界值後服務穩態需要高命中率，快取震盪導致服務不穩。 |
+| **💡 核心方法** | 分析 prefix-cache thrashing 的穩定性界限，提出准入控制（admission control）機制。 |
+| **📊 成果** | 在 SGLang 與 vLLM 的 FCFS 排程下，200 個 session 的 1 分鐘 surge 引發持續 KV-cache thrashing。 |
+| **🛠️ 實務意義** | 代理服務部署須納入准入控制與快取管理，否則短暫流量尖峰會造成持續服務不穩，影響 vLLM、SGLang 營運調校。 |
+
+🔗 [閱讀原文](https://arxiv.org/abs/2612.29390v1)　·　`arXiv 機器學習 (cs.LG)`
+
+### ⑮ Negotiation-Based Attacks：代理協商成攻擊面
+
+arXiv 論文研究 LLM 代理日益代表用戶行動，服務端也部署自己的代理，雙方在多輪對話中互動。用戶資訊是否分享取決於任務，用戶代理無法簡單拒絕敏感請求，必須在對話中判斷任務允許什麼。論文提出 negotiation-based attacks，利用協商過程操弄這個判斷。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **🧩 問題** | 代理間多輪協商中，用戶資訊是否分享取決於任務，代理無法簡單拒絕敏感請求，攻擊者可利用協商誘導洩密。 |
+| **💡 核心方法** | 提出 negotiation-based attacks，在多輪協商對話中操弄任務判斷來誘導洩露用戶資訊。 |
 | **📊 成果** | 原文未提供具體數據。 |
-| **🛠️ 實務意義** | 協助開發者壓縮向量資料庫尺寸，降低檢索系統成本，但過度降維可能損害語義精確度。 |
+| **🛠️ 實務意義** | 部署代表用戶的代理需防範協商式社交工程，資訊共享決策必須在對話中動態判斷，安全設計面臨新挑戰。 |
 
-🔗 [閱讀原文](https://arxiv.org/abs/2612.29450v1)　·　`arXiv 自然語言處理 (cs.CL)`
-
-### ⑮ 人機共作框架量測 AI 與人類如何共適應
-
-本文提出新的人機共作數學框架，衡量人類與 AI 團隊如何共同適應，發現人機團隊平均優於單人，但不及較強的單一成員，強調共適應而非單方面讓步的重要性。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **🧩 問題** | 現有人機團隊研究多聚焦最終表現，缺乏量測雙方如何共同適應的框架，且團隊表現常不及最佳單一成員。 |
-| **💡 核心方法** | 提出新數學框架，基於 106 個實驗的元分析，量測人類與 AI 在共作中的共適應過程。 |
-| **📊 成果** | 元分析發現人機團隊平均優於單人 (Hedges' g = 0.64)，但不及較強的單一人類或 AI (g = -0.23)。 |
-| **🛠️ 實務意義** | 提示系統設計應鼓勵人與 AI 共同學習與適應，而非僅讓一方讓步，適用於協同決策與輔助系統開發。 |
-
-🔗 [閱讀原文](https://arxiv.org/abs/2612.29398v1)　·　`arXiv 機器學習 (cs.LG)`
+🔗 [閱讀原文](https://arxiv.org/abs/2612.29325v1)　·　`arXiv 自然語言處理 (cs.CL)`
 
 ---
 
 ## 🧪 AI研究所
 
-### ⑯ 本地程式碼持續圖譜 MCP 工具
+### ⑯ linger：完全跑在 PC 的開源個人代理
 
-codebase-memory-mcp 是開源專案，為開發者與 AI 代理提供本地程式碼智慧，透過持續圖譜連接程式碼、文件與基礎設施，並提供 CBM Lens、MCP 工具與變更感知測試選擇。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **🎯 問題** | 開發者與 AI 代理難以快速理解大型程式碼庫的依賴關係與變更影響，缺乏持續的程式碼知識圖譜。 |
-| **⚙️ 方法** | 建立持續程式碼圖譜，整合程式碼、文件與基礎設施，並透過 MCP 工具與 CBM Lens 讓 AI 代理查詢與分析。 |
-| **🚀 用法** | 從 GitHub 專案 DeusData/codebase-memory-mcp 安裝，連接專案程式碼與文件，即可透過 MCP 工具讓 AI 代理存取程式碼智慧。 |
-| **✨ 優勢** | 提升 AI 代理對程式碼庫的理解深度，支援變更感知測試，減少重構與除錯時間。 |
-
-🔗 [閱讀原文](https://github.com/DeusData/codebase-memory-mcp)　·　`AI研究所・GitHub 熱門開源`
-
-### ⑰ SurrogateShield 隱私護欄工具
-
-SurrogateShield 是隱私優先的 LLM 與 RAG 管線護欄，能即時偵測、編輯與重建敏感個人識別資料，並防禦對抗攻擊，保護使用者隱私。
+GitHub 熱門開源專案 simplexai-labs/linger（星數 7022）是 An Open-Source Personal Agent That Runs Fully on Your PC。目標是透過高效的 model–harness co-design，讓強大本地 AI 走進日常電腦，打破大廠對 AI 的壟斷。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🎯 問題** | LLM 與 RAG 系統處理使用者輸入時可能洩漏敏感個人識別資料，且易受對抗攻擊操縱，缺乏即時隱私防護。 |
-| **⚙️ 方法** | 即時偵測與編輯敏感 PII 資料，並以重建方式保留語義脈絡，同時加入對抗攻擊防禦機制。 |
-| **🚀 用法** | 從 GitHub 專案 sherwinvishesh/SurrogateShield 取得，將其插入 LLM 或 RAG 管線作為輸入輸出護欄。 |
-| **✨ 優勢** | 在不犧牲模型實用性的前提下降低隱私洩漏風險，適合處理敏感資料的企業 AI 應用。 |
+| **🎯 問題** | 個人 AI 代理多綁定大廠雲端，隱私與自主性受限。 |
+| **⚙️ 方法** | 透過模型與 harness 協同設計，讓日常電腦也能高效運行強大的本地 AI。 |
+| **🚀 用法** | 從 GitHub 取得專案，在個人 PC 上安裝並運行自己的代理。 |
+| **✨ 優勢** | 完全本地執行、擺脫大廠綁定，人人都能擁有自己的代理。 |
 
-🔗 [閱讀原文](https://github.com/sherwinvishesh/SurrogateShield)　·　`AI研究所・GitHub 熱門開源`
+🔗 [閱讀原文](https://github.com/simplexai-labs/linger)　·　`AI研究所・GitHub 熱門開源`
 
-### ⑱ t3code 跨裝置控制 Claude 與 Codex
+### ⑰ git-lrc：commit 即微型 AI 程式碼審查
 
-t3code 是開源專案，號稱是從任何電腦或手機控制 Claude Code、Codex 等程式碼助理的最佳方式，讓開發者可跨裝置進行 AI 程式開發。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **🎯 問題** | 開發者常需要在不同裝置之間切換，但 Claude Code 與 Codex 等 AI 程式助理缺乏統一的跨裝置遠端控制方式。 |
-| **⚙️ 方法** | 提供跨裝置控制介面，讓使用者從電腦或手機遠端操作 Claude Code、Codex 等程式碼助理。 |
-| **🚀 用法** | 從 GitHub 專案 pingdotgg/t3code 下載安裝，連接目標裝置後即可從手機或其他電腦控制 AI 程式助理。 |
-| **✨ 優勢** | 打破裝置限制，讓開發者能隨時隨地透過行動裝置管理 AI 程式開發流程。 |
-
-🔗 [閱讀原文](https://github.com/pingdotgg/t3code)　·　`AI研究所・GitHub 熱門開源`
-
-### ⑲ openpencil 開源 AI 原生向量設計工具
-
-openpencil 是開源的 AI 原生向量設計工具，號稱全球首個支援並行代理團隊的設計工具，採用 Design-as-Code 方式，可將提示詞直接在即時畫布上轉為 UI。
+GitHub 熱門開源專案 HexmosTech/git-lrc（星數 1498）提供 Free, Micro AI Code Reviews That Run on Git Commit。每次提交程式碼時自動觸發輕量審查，讓小型變更也能獲得即時回饋。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🎯 問題** | 傳統向量設計工具缺乏 AI 原生工作流與多代理協作能力，設計師難以直接將提示詞轉為即時 UI。 |
-| **⚙️ 方法** | 採用 Design-as-Code 架構，支援多個 AI 代理團隊在即時畫布上並行設計，將自然語言提示詞直接轉換為向量 UI。 |
-| **🚀 用法** | 從 GitHub 專案 ZSeven-W/openpencil 取得工具，在即時畫布上輸入提示詞即可生成 UI 設計。 |
-| **✨ 優勢** | 開源免費且支援代理團隊協作，適合希望以 AI 輔助進行 UI 設計與原型開發的團隊。 |
+| **🎯 問題** | 程式碼審查耗時，小型提交常缺乏即時回饋。 |
+| **⚙️ 方法** | 在 git commit 時自動執行微型 AI 程式碼審查。 |
+| **🚀 用法** | 安裝後每次 commit 自動觸發審查，GitHub 可取得。 |
+| **✨ 優勢** | 免費輕量、即時回饋，不中斷開發流程。 |
 
-🔗 [閱讀原文](https://github.com/ZSeven-W/openpencil)　·　`AI研究所・GitHub 熱門開源`
+🔗 [閱讀原文](https://github.com/HexmosTech/git-lrc)　·　`AI研究所・GitHub 熱門開源`
 
-### ⑳ google/agents-cli AI 代理部署工具
+### ⑱ magpie：跨平台 AI 訂閱額度池化自動接力
 
-google/agents-cli 是開源 CLI 與技能集，旨在將任何程式開發助理轉變為在 Google Cloud 上建立、評估與部署 AI 代理的專家，降低 AI 代理上雲的複雜度。
+GitHub 熱門開源專案 yetone/magpie（星數 50502）Pool every plan you pay for — Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等，並可在 Claude Code、Codex、Claude Desktop 等任何代理中使用。當一個額度用完，下一個自動接上。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🎯 問題** | 開發者在 Google Cloud 上建立、評估與部署 AI 代理時面臨多個服務與設定，缺乏統一的命令列工具與最佳實踐。 |
-| **⚙️ 方法** | 提供 CLI 與預設技能，封裝 Google Cloud 上 AI 代理建立與部署的流程，讓程式開發助理可直接操作。 |
-| **🚀 用法** | 從 GitHub 專案 google/agents-cli 安裝 CLI，搭配程式開發助理使用，即可在 Google Cloud 上建立與部署 AI 代理。 |
-| **✨ 優勢** | 簡化 AI 代理在 Google Cloud 上的部署流程，適合希望快速將 AI 代理上雲的開發團隊。 |
+| **🎯 問題** | 多平台 AI 訂閱額度分散，單一額度用完就中斷工作。 |
+| **⚙️ 方法** | 將各平台付費額度集中池化，可在任何代理使用，額度用完自動切換下一個接棒。 |
+| **🚀 用法** | 連接各平台帳號與常用代理，由 magpie 統一調度額度。 |
+| **✨ 優勢** | 提高訂閱使用率、避免中斷，跨代理自由調配。 |
 
-🔗 [閱讀原文](https://github.com/google/agents-cli)　·　`AI研究所・GitHub 熱門開源`
+🔗 [閱讀原文](https://github.com/yetone/magpie)　·　`AI研究所・GitHub 熱門開源`
+
+### ⑲ ai-website-cloner-template：一條命令克隆網站
+
+GitHub 熱門開源專案 JCodesMore/ai-website-cloner-template（星數 41325）Clone any website with one command using AI coding agents。把過去手動抓取與重構網站前端的工作，簡化成單一指令交給 AI 編碼代理執行。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | 複製網站前端需手動抓取與重構，耗時費力。 |
+| **⚙️ 方法** | 一條命令搭配 AI 編碼代理自動克隆網站。 |
+| **🚀 用法** | 下指令讓 AI 編碼代理執行克隆，GitHub 提供模板。 |
+| **✨ 優勢** | 快速複製網站結構，加速專案起手。 |
+
+🔗 [閱讀原文](https://github.com/JCodesMore/ai-website-cloner-template)　·　`AI研究所・GitHub 熱門開源`
+
+### ⑳ google/artemis：自然語言 Android 自動化 99%+ 成功率
+
+GitHub 熱門開源專案 google/artemis（星數 19208）的 ARTEMIS turns natural-language instructions into reliable Android automation。它自動執行端到端工作流程、擷取日誌，並與 Antigravity、Codex、Claude Code 等 AI 編碼助理整合，在 AndroidWorld 基準達到 99%+ 成功率。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | Android 自動化腳本脆弱，難以用自然語言可靠驅動。 |
+| **⚙️ 方法** | 將自然語言指令轉為可靠 Android 自動化，自動執行端到端工作流程並擷取日誌，整合 AI 編碼助理。 |
+| **🚀 用法** | 透過 Antigravity、Codex、Claude Code 等助理使用 ARTEMIS 驅動 Android 自動化，GitHub 可取得。 |
+| **✨ 優勢** | AndroidWorld 基準成功率達 99% 以上，可靠且可融入開發流程。 |
+
+🔗 [閱讀原文](https://github.com/google/artemis)　·　`AI研究所・GitHub 熱門開源`
 
 ---
 
-*⚠️ 今日抓取失敗的來源：VentureBeat AI、Hacker News 熱門 AI 討論*
+*⚠️ 今日抓取失敗的來源：VentureBeat AI*
 
-*🤖 由 openrouter:nvidia/nemotron-3.5-super-vl:free 整理　·　產生於 2026-12-19 09:37（台灣時間）*
+*🤖 由 openrouter:prime-intellect/intellect-4:free 整理　·　產生於 2026-12-20 09:52（台灣時間）*

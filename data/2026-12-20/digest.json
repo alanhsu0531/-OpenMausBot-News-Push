@@ -1,0 +1,331 @@
+{
+  "headline": "Anthropic 市值破 2 兆美元，AI 商業化加速但安全與評估漏洞浮現",
+  "items": [
+    {
+      "id": 17,
+      "title": "Anthropic 市值首破 2 兆美元 納入那斯達克 100",
+      "brief": "Anthropic 週五股價大漲 12%，市值首度突破 2 兆美元並納入那斯達克 100 指數。",
+      "summary": "人工智慧公司 Anthropic 週五股價大漲 12%，市值首度突破 2 兆美元，截至美東時間 2026 年 12 月 18 日收盤創下里程碑。納入那斯達克 100 指數更為其增添成長動能。這是 AI 商業化熱潮下資本市場追捧頭部業者的最新指標。",
+      "facets": {
+        "event": "Anthropic 週五股價大漲 12%，市值首度突破 2 兆美元，並納入那斯達克 100 指數，截至美東時間 2026 年 12 月 18 日收盤。",
+        "background": "生成式 AI 商業化加速，資本市場持續追捧頭部 AI 業者，推升估值與指數地位。",
+        "impact": "納入那斯達克 100 將吸引指數型被動資金，鞏固 Anthropic 在 AI 軍備競賽中的資本優勢，對 OpenAI、Google 等競爭對手形成壓力。",
+        "outlook": "接下來可觀察市值能否站穩 2 兆美元，以及財報與新產品發表對股價的支撐力道。"
+      },
+      "category": "company",
+      "source": "科技新報",
+      "url": "https://finance.technews.tw/2026/12/19/anthropics-market-cap-surpasses-2-trillion/",
+      "original_title": "Anthropic 市值突破 2 兆美元！納入那斯達克 100 指數再添成長動能"
+    },
+    {
+      "id": 22,
+      "title": "Google 推 Gemini Helium 稱開發成本降 20%~30%",
+      "brief": "Google 發表 Gemini Helium 模型，鎖定除錯與多步驟辦公任務，聲稱可降低部分程式開發成本 20%~30%。",
+      "summary": "Google 近日發表 Gemini Helium 模型，鎖定除錯、多步驟辦公任務等大量工作，聲稱可將部分程式開發成本降低 20%~30%。官方表示程式開發回合速度也有提升。此舉瞄準企業降低開發與辦公自動化成本的需求。",
+      "facets": {
+        "event": "Google 近日發表 Gemini Helium 模型，鎖定除錯與多步驟辦公任務，聲稱可將部分程式開發成本降低 20%~30%。",
+        "background": "企業積極尋求更低成本的程式開發與辦公自動化，模型效率與價格成為競爭焦點。",
+        "impact": "若開發回合速度與成本降幅屬實，將衝擊既有程式開發工具與雲端服務的定價生態。",
+        "outlook": "實際效能與成本節省有待第三方實測，後續定價策略與企業導入進度值得留意。"
+      },
+      "category": "company",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/19/google-gemini-helium-model-cuts-dev-costs/",
+      "original_title": "Google 推出 Gemini Helium 模型，稱可將部分程式開發成本降低 20%~30%"
+    },
+    {
+      "id": 15,
+      "title": "緯創砸 223 億元擴大 AI 布局 訂單能見度到 2028",
+      "brief": "緯創 18 日董事會通過海內外投資與資本支出案，累計約新台幣 223.45 億元，訂單能見度直達 2028 年。",
+      "summary": "代工大廠緯創資通於 18 日召開董事會，通過多項海內外策略投資及資本支出案，累計投入金額達新台幣 223.45 億元，擴大全球 AI 布局。公司訂單能見度直達 2028 年，顯示 AI 硬體長線需求穩固。",
+      "facets": {
+        "event": "緯創資通 18 日召開董事會，通過多項海內外策略投資及資本支出案，累計約新台幣 223.45 億元。",
+        "background": "AI 硬體需求強勁，代工廠競相擴產以搶占伺服器與算力商機。",
+        "impact": "訂單能見度直達 2028 年，顯示 AI 供應鏈長線需求穩固，也強化台廠在全球 AI 硬體的地位。",
+        "outlook": "後續可觀察擴產進度、資本支出執行效率與毛利率變化。"
+      },
+      "category": "company",
+      "source": "科技新報",
+      "url": "https://finance.technews.tw/2026/12/19/wistron-splashes-nt22-3-billion-to-expand-global-ai-footprint/",
+      "original_title": "緯創豪砸 223 億元擴大全球 AI 布局，訂單能見度直達 2028 年"
+    },
+    {
+      "id": 9,
+      "title": "微軟後量子轉型提前 2027 年底前導入混合加密",
+      "brief": "微軟宣布加速後量子密碼轉型，目標 2027 年底前為關鍵產品導入混合式密碼技術。",
+      "summary": "為因應 AI 與量子運算對現有密碼系統構成的威脅，微軟宣布加速轉型，目標於 2027 年底前為關鍵產品導入混合式密碼技術，以強化資安防護。期限提前將壓縮企業與硬體業者的準備時程。",
+      "facets": {
+        "event": "Microsoft 宣布加速後量子密碼轉型，目標 2027 年底前為關鍵產品導入混合式密碼技術。",
+        "background": "AI 與量子運算對現有加密技術的威脅加速浮現，業界遷移壓力持續升高。",
+        "impact": "提前期限將帶動後量子遷移服務、密碼硬體與資安檢測需求，企業須加速盤點密碼資產。",
+        "outlook": "其他雲端與軟體業者是否跟進，以及 2027 年前的過渡期風險值得關注。"
+      },
+      "category": "company",
+      "source": "INSIDE",
+      "url": "https://www.inside.com.tw/article/43217-microsoft-post-quantum-cryptography-deadline",
+      "original_title": "AI 加速威脅現有加密技術，Microsoft 將後量子密碼技術轉型期限提前至 2027 年"
+    },
+    {
+      "id": 24,
+      "title": "華為 AI 晶片擴產遇 HBM 瓶頸 客戶自備記憶體",
+      "brief": "華為 AI 晶片擴產遭遇 HBM 瓶頸，客戶被要求自備記憶體，供應鏈壓力升高。",
+      "summary": "華為 AI 晶片擴產遭遇高頻寬記憶體（HBM）瓶頸，客戶被要求自備記憶體。背景是美國持續收緊對中國 HBM 的出口管制，加上輝達部分合規 AI 晶片對中國市場的出貨變化，加劇供應緊張。",
+      "facets": {
+        "event": "華為 AI 晶片擴產遭遇 HBM 瓶頸，客戶被要求自備記憶體。",
+        "background": "美國持續收緊對中國高頻寬記憶體（HBM）的出口管制，加上輝達部分合規 AI 晶片對中國市場出貨生變，供應更加吃緊。",
+        "impact": "華為 AI 晶片出貨與中國 AI 算力建置受阻，客戶自備記憶體墊高成本，記憶體供應鏈面臨重組。",
+        "outlook": "中國能否突破 HBM 自產、出口管制後續走向，將決定中國 AI 硬體自主進度。"
+      },
+      "category": "company",
+      "source": "科技新報",
+      "url": "https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion/",
+      "original_title": "華為 AI 晶片擴產遭遇 HBM 瓶頸，客戶被要求自備記憶體"
+    },
+    {
+      "id": 27,
+      "title": "bob：單檔 1MB 無依賴 3D 建模渲染給 AI 代理",
+      "brief": "bob 以單一 1.08 MB 無依賴檔案，為 AI 代理提供 3D 建模、打光與路徑追蹤。",
+      "summary": "GitHub 新興專案 bob 提供 3D modeling、lighting 與 path tracing for AI agents，整個工具只有一個 1.08 MB 的檔案且無任何依賴。代理因此能直接在流程中產出 3D 場景與渲染結果。",
+      "facets": {
+        "problem": "AI 代理難以直接產出高品質 3D 場景，現有 3D 工具笨重且依賴眾多。",
+        "method": "bob 以單一 1.08 MB、無依賴的檔案提供建模、打光與路徑追蹤，專為 AI 代理設計。",
+        "usage": "從 GitHub 取得專案後，在代理工作流程中呼叫使用，無需複雜安裝。",
+        "advantage": "輕量無依賴，代理可快速生成 3D 內容並渲染，大幅降低整合門檻。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/Bndrwe/bob",
+      "original_title": "Bndrwe/bob"
+    },
+    {
+      "id": 28,
+      "title": "craft-flow：Antigravity 免 API key 創意工作室",
+      "brief": "craft-flow 是 Google Antigravity 的原生創意工作室，用 Flow 額度生成圖片影片，免 API key。",
+      "summary": "GitHub 新興專案 craft-flow 是 AI-native creative studio for Google Antigravity，可使用 Google Flow 額度生成圖片與影片，無需 API key 或 Chrome 擴充套件。圖層、SVG 文字與時間軸可在本地編輯，Lyria 4 音樂生成處於預覽。",
+      "facets": {
+        "problem": "在 Google Antigravity 環境生成圖片與影片，通常需要 API key 或 Chrome 擴充套件，流程繁瑣。",
+        "method": "直接用 Google Flow 額度生成圖片與影片，並在本地編輯圖層、SVG 文字與時間軸，Lyria 4 音樂生成提供預覽。",
+        "usage": "開啟 craft-flow 並登入 Google Flow 額度即可生成，無需 API key 或擴充套件。",
+        "advantage": "免憑證即可生成，本地編輯保留素材控制權，並可預覽音樂生成。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/ZSeven-W/craft-flow",
+      "original_title": "ZSeven-W/craft-flow"
+    },
+    {
+      "id": 30,
+      "title": "gamedev-craft：AI 編碼代理的遊戲開發實戰指南",
+      "brief": "gamedev-craft 整理實際開發並發佈遊戲的經驗，作為 AI 編碼代理的遊戲開發指南。",
+      "summary": "GitHub 新興專案 gamedev-craft 提供 practical game development skills and guidelines for AI coding agents，內容來自實際打造並上架遊戲的經驗教訓。專案相容 Claude Code、Codex 及其他 AI 代理。",
+      "facets": {
+        "problem": "AI 編碼代理缺乏實戰遊戲開發指引，常產出無法上架的作品。",
+        "method": "整理實際開發並發佈遊戲的經驗，形成技能與指南，相容 Claude Code、Codex 等代理。",
+        "usage": "將指南提供給 AI 編碼代理作為開發依據，或在專案中參考其規範。",
+        "advantage": "讓代理產出更接近可發佈品質的遊戲，減少人工修復成本。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/ndragun92/gamedev-craft",
+      "original_title": "ndragun92/gamedev-craft"
+    },
+    {
+      "id": 31,
+      "title": "stocks-agent：LLM 交易代理基準與排行榜",
+      "brief": "stocks-agent 建立 LLM 美股交易代理的基準與排行榜，新聞按發布分鐘重播。",
+      "summary": "GitHub 新興專案 stocks-agent 是一個 benchmark and leaderboard for LLM trading agents on US stocks，特色是新聞按發布的分鐘重播，還原當時的資訊環境。這讓交易代理的決策評估更貼近真實時序。",
+      "facets": {
+        "problem": "LLM 交易代理的績效難以公平比較，資訊時序會影響決策評估。",
+        "method": "建立基準與排行榜，新聞按發布分鐘重播，還原當時的資訊環境。",
+        "usage": "在該專案測試交易代理並查看排行榜，GitHub 上即可取得。",
+        "advantage": "避免後見之明，公平衡量代理在真實時序下的美股交易能力。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/yyexee/stocks-agent",
+      "original_title": "yyexee/stocks-agent"
+    },
+    {
+      "id": 32,
+      "title": "well-architected：任務關鍵軟體架構框架與 CLI",
+      "brief": "well-architected 提供任務關鍵軟體的架構框架，涵蓋設計、驗證與維運並附 CLI。",
+      "summary": "GitHub 新興專案 well-architected 是完整的 architectural framework for mission-critical software，包含原則、參考、決策紀錄、SLI 與錯誤預算、確定性檢查、工具、護欄與 CLI。框架涵蓋區域失效、資料毀損、超載與身分遭竄改等極端情境。",
+      "facets": {
+        "problem": "任務關鍵軟體在設計、驗證與維運缺乏統一框架，難以防範區域失效、資料毀損、超載與身分遭竄改等極端故障。",
+        "method": "提供原則、決策紀錄、SLI 與錯誤預算、確定性檢查、工具、護欄與 CLI，貫穿設計到維運。",
+        "usage": "導入框架與 CLI 至專案，依決策紀錄與檢查項逐步落地。",
+        "advantage": "系統化涵蓋極端故障模式，提升軟體韌性與可驗證性。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/DrHazemAli/well-architected",
+      "original_title": "DrHazemAli/well-architected"
+    },
+    {
+      "id": 37,
+      "title": "Intelligence as a Resource：DeepMind 重構 AI 治理本體論",
+      "brief": "DeepMind 論文主張把 AI 視為資源而非心智或單一代理，避免扭曲威脅模型與治理分析。",
+      "summary": "dair-ai 本週精選論文中，Google DeepMind 的「Intelligence as a Resource」指出，AI 安全、經濟與治理討論常把 AI 系統視為類生物心智或單一理性代理，兩種預設都會扭曲威脅模型、經濟分析與治理處方。論文提出另類本體論，將 intelligence 視為資源重新框定分析。",
+      "facets": {
+        "research_problem": "現有 AI 安全、經濟與治理討論把 AI 視為類生物心智或單一理性代理，兩種預設都扭曲威脅模型、經濟分析與治理處方。",
+        "core_method": "Google DeepMind 提出另類本體論，將 intelligence 視為資源來重新框定分析。",
+        "results": "原文未提供具體數據。",
+        "implication": "幫助政策制定者與研究者避開擬人化或單一代理的預設偏差，重新設計治理與風險架構。"
+      },
+      "category": "research",
+      "source": "dair-ai Top AI Papers of the Week (December 7 - December 13) - 2026",
+      "url": "https://academy.dair.ai/papers/intelligence-as-a-resource-2612.04545",
+      "original_title": "Intelligence as a Resource"
+    },
+    {
+      "id": 40,
+      "title": "AutoSim：Sakana AI 讓科學模擬自動化",
+      "brief": "Sakana AI 提出 AutoSim，在理論與測量不一致時自動建構可解釋的模擬。",
+      "summary": "dair-ai 本週精選論文中，Sakana AI 研究團隊提出 AutoSim。科學常在理論與測量不一致時進步，但數學模型或電腦模擬傳統上靠人工撰寫；ML 可自動擬合物理測量，結果卻是只預測不解釋的黑箱。AutoSim 試圖在落差出現時自動建構模擬。",
+      "facets": {
+        "research_problem": "科學理論（數學模型或電腦模擬）傳統上靠人工撰寫；ML 可自動擬合測量，但結果是無法解釋的黑箱。",
+        "core_method": "Sakana AI 研究團隊提出 AutoSim，在理論與測量出現落差時自動建構模擬，兼顧擬合與可解釋性。",
+        "results": "原文未提供具體數據。",
+        "implication": "加速科學發現流程，讓 AI 產出可解釋的理論模型，而非只會預測的黑箱。"
+      },
+      "category": "research",
+      "source": "dair-ai Top AI Papers of the Week (December 7 - December 13) - 2026",
+      "url": "https://academy.dair.ai/papers/programmatic-discovery-of-physical-dynamics-2612.11280",
+      "original_title": "AutoSim"
+    },
+    {
+      "id": 47,
+      "title": "Curse of Corpus：PRM 評估獎勵不看推理的 verifier",
+      "brief": "論文戳破 PRM 的 step-level AUROC 指標漏洞：只看步驟位置、不讀推理也能得高分。",
+      "summary": "arXiv 論文「Curse of Corpus: Do Models Reason Beyond Counting and Composition?」指出，過程獎勵模型（PRM）常以 step-level AUROC 評估，在 absorbing-label 慣例（第一個錯誤步驟及其後全標錯）下，這個數字可以獎勵一個完全不讀推理、只知道步驟位置的 verifier。 pooled 多個語料庫後問題依然存在。",
+      "facets": {
+        "research_problem": "PRM 以 step-level AUROC 評估，在 absorbing-label 慣例下，只看步驟位置不看推理的 verifier 也能得高分，指標失真。",
+        "core_method": "檢視 pooled corpora 評估如何獎勵 counting 與 composition 之外的捷徑，戳破指標與真實推理能力的落差。",
+        "results": "原文未提供具體數據。",
+        "implication": "PRM 基準與推理評估需重新設計，否則會獎勵作弊型 verifier，削弱評估可信度。"
+      },
+      "category": "research",
+      "source": "arXiv 機器學習 (cs.LG)",
+      "url": "https://arxiv.org/abs/2612.29403v1",
+      "original_title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?"
+    },
+    {
+      "id": 51,
+      "title": "Prefix-Cache Thrashing：LLM 代理服務的快取震盪界限",
+      "brief": "研究發現 SGLang 與 vLLM 在 FCFS 排程下，200 個 session 的 1 分鐘 surge 就引發持續 KV-cache thrashing。",
+      "summary": "arXiv 論文研究多輪 LLM 代理服務的 prefix-cache thrashing 問題：代理每輪重送不斷增長的上下文，依賴 GPU prefix cache 略過冗餘 prefill，負載超過引擎全失誤吞吐量後，穩態服務需要高 KV-cache 命中率。在 SGLang 與 vLLM 的 FCFS 排程下，200 個 session 的 1 分鐘 surge 即引發持續的快取震盪。",
+      "facets": {
+        "research_problem": "多輪 LLM 代理每輪重送增長中的上下文，依賴 GPU prefix cache；負載超過臨界值後服務穩態需要高命中率，快取震盪導致服務不穩。",
+        "core_method": "分析 prefix-cache thrashing 的穩定性界限，提出准入控制（admission control）機制。",
+        "results": "在 SGLang 與 vLLM 的 FCFS 排程下，200 個 session 的 1 分鐘 surge 引發持續 KV-cache thrashing。",
+        "implication": "代理服務部署須納入准入控制與快取管理，否則短暫流量尖峰會造成持續服務不穩，影響 vLLM、SGLang 營運調校。"
+      },
+      "category": "research",
+      "source": "arXiv 機器學習 (cs.LG)",
+      "url": "https://arxiv.org/abs/2612.29390v1",
+      "original_title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving"
+    },
+    {
+      "id": 58,
+      "title": "Negotiation-Based Attacks：代理協商成攻擊面",
+      "brief": "論文提出 negotiation-based attacks，在多輪協商中操弄任務判斷誘導代理洩露用戶資訊。",
+      "summary": "arXiv 論文研究 LLM 代理日益代表用戶行動，服務端也部署自己的代理，雙方在多輪對話中互動。用戶資訊是否分享取決於任務，用戶代理無法簡單拒絕敏感請求，必須在對話中判斷任務允許什麼。論文提出 negotiation-based attacks，利用協商過程操弄這個判斷。",
+      "facets": {
+        "research_problem": "代理間多輪協商中，用戶資訊是否分享取決於任務，代理無法簡單拒絕敏感請求，攻擊者可利用協商誘導洩密。",
+        "core_method": "提出 negotiation-based attacks，在多輪協商對話中操弄任務判斷來誘導洩露用戶資訊。",
+        "results": "原文未提供具體數據。",
+        "implication": "部署代表用戶的代理需防範協商式社交工程，資訊共享決策必須在對話中動態判斷，安全設計面臨新挑戰。"
+      },
+      "category": "research",
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "url": "https://arxiv.org/abs/2612.29325v1",
+      "original_title": "Negotiation-Based Attacks on Language Model Agents"
+    },
+    {
+      "id": 60,
+      "title": "linger：完全跑在 PC 的開源個人代理",
+      "brief": "linger 是開源個人代理，完全在使用者 PC 上運行，打破大廠對 AI 的壟斷。",
+      "summary": "GitHub 熱門開源專案 simplexai-labs/linger（星數 7022）是 An Open-Source Personal Agent That Runs Fully on Your PC。目標是透過高效的 model–harness co-design，讓強大本地 AI 走進日常電腦，打破大廠對 AI 的壟斷。",
+      "facets": {
+        "problem": "個人 AI 代理多綁定大廠雲端，隱私與自主性受限。",
+        "method": "透過模型與 harness 協同設計，讓日常電腦也能高效運行強大的本地 AI。",
+        "usage": "從 GitHub 取得專案，在個人 PC 上安裝並運行自己的代理。",
+        "advantage": "完全本地執行、擺脫大廠綁定，人人都能擁有自己的代理。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/simplexai-labs/linger",
+      "original_title": "simplexai-labs/linger"
+    },
+    {
+      "id": 61,
+      "title": "git-lrc：commit 即微型 AI 程式碼審查",
+      "brief": "git-lrc 在 git commit 時自動執行免費的微型 AI 程式碼審查。",
+      "summary": "GitHub 熱門開源專案 HexmosTech/git-lrc（星數 1498）提供 Free, Micro AI Code Reviews That Run on Git Commit。每次提交程式碼時自動觸發輕量審查，讓小型變更也能獲得即時回饋。",
+      "facets": {
+        "problem": "程式碼審查耗時，小型提交常缺乏即時回饋。",
+        "method": "在 git commit 時自動執行微型 AI 程式碼審查。",
+        "usage": "安裝後每次 commit 自動觸發審查，GitHub 可取得。",
+        "advantage": "免費輕量、即時回饋，不中斷開發流程。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/HexmosTech/git-lrc",
+      "original_title": "HexmosTech/git-lrc"
+    },
+    {
+      "id": 62,
+      "title": "magpie：跨平台 AI 訂閱額度池化自動接力",
+      "brief": "magpie 把 Claude、ChatGPT、Copilot 等付費額度集中池化，可在任何代理使用，用完自動接力。",
+      "summary": "GitHub 熱門開源專案 yetone/magpie（星數 50502）Pool every plan you pay for — Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等，並可在 Claude Code、Codex、Claude Desktop 等任何代理中使用。當一個額度用完，下一個自動接上。",
+      "facets": {
+        "problem": "多平台 AI 訂閱額度分散，單一額度用完就中斷工作。",
+        "method": "將各平台付費額度集中池化，可在任何代理使用，額度用完自動切換下一個接棒。",
+        "usage": "連接各平台帳號與常用代理，由 magpie 統一調度額度。",
+        "advantage": "提高訂閱使用率、避免中斷，跨代理自由調配。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/yetone/magpie",
+      "original_title": "yetone/magpie"
+    },
+    {
+      "id": 63,
+      "title": "ai-website-cloner-template：一條命令克隆網站",
+      "brief": "ai-website-cloner-template 用一條命令搭配 AI 編碼代理自動克隆任何網站。",
+      "summary": "GitHub 熱門開源專案 JCodesMore/ai-website-cloner-template（星數 41325）Clone any website with one command using AI coding agents。把過去手動抓取與重構網站前端的工作，簡化成單一指令交給 AI 編碼代理執行。",
+      "facets": {
+        "problem": "複製網站前端需手動抓取與重構，耗時費力。",
+        "method": "一條命令搭配 AI 編碼代理自動克隆網站。",
+        "usage": "下指令讓 AI 編碼代理執行克隆，GitHub 提供模板。",
+        "advantage": "快速複製網站結構，加速專案起手。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/JCodesMore/ai-website-cloner-template",
+      "original_title": "JCodesMore/ai-website-cloner-template"
+    },
+    {
+      "id": 64,
+      "title": "google/artemis：自然語言 Android 自動化 99%+ 成功率",
+      "brief": "ARTEMIS 把自然語言指令轉為可靠 Android 自動化，AndroidWorld 基準成功率 99% 以上。",
+      "summary": "GitHub 熱門開源專案 google/artemis（星數 19208）的 ARTEMIS turns natural-language instructions into reliable Android automation。它自動執行端到端工作流程、擷取日誌，並與 Antigravity、Codex、Claude Code 等 AI 編碼助理整合，在 AndroidWorld 基準達到 99%+ 成功率。",
+      "facets": {
+        "problem": "Android 自動化腳本脆弱，難以用自然語言可靠驅動。",
+        "method": "將自然語言指令轉為可靠 Android 自動化，自動執行端到端工作流程並擷取日誌，整合 AI 編碼助理。",
+        "usage": "透過 Antigravity、Codex、Claude Code 等助理使用 ARTEMIS 驅動 Android 自動化，GitHub 可取得。",
+        "advantage": "AndroidWorld 基準成功率達 99% 以上，可靠且可融入開發流程。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/google/artemis",
+      "original_title": "google/artemis"
+    }
+  ],
+  "model": "openrouter:prime-intellect/intellect-4:free",
+  "date": "2026-12-20",
+  "warnings": [],
+  "failed_sources": [
+    "VentureBeat AI"
+  ]
+}
