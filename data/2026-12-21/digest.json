@@ -1,0 +1,331 @@
+{
+  "headline": "OpenAI 聲稱攻克千禧年獎難題，Meta 釋出低成本語音模型",
+  "items": [
+    {
+      "id": 2,
+      "title": "OpenAI 宣稱解決千禧年獎難題",
+      "brief": "OpenAI 聲稱攻克數學千禧年獎難題，若屬實將是 AI 里程碑。",
+      "summary": "OpenAI 宣稱已解決數學界最難的千禧年獎問題之一，該難題曾困擾頂尖數學家數十年。若經驗證屬實，這將是 AI 領域又一突破性成就，進一步顯示生成式 AI 在科學研究上的潛力。",
+      "facets": {
+        "event": "OpenAI 宣稱其 AI 系統解決了一項數學千禧年獎難題，具體時間未詳，但聲明已發表。",
+        "background": "千禧年獎問題是數學界最難的未解難題之一，過往多依賴人類數學家長期鑽研，AI 能突破將代表推理能力重大躍進。",
+        "impact": "若屬實，可能促使數學與科學界重新審視 AI 角色，也加劇對 AI 研究領導權的競爭。",
+        "outlook": "值得觀察該成果是否經同行評審驗證，以及 OpenAI 是否公開技術細節與模型。"
+      },
+      "category": "company",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "original_title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics"
+    },
+    {
+      "id": 6,
+      "title": "Meta 開放即時語音模型 Muse",
+      "brief": "Meta 釋出 Muse Realtime Voice，語音評測與 Gemini 4 Live 同分且成本低 66%。",
+      "summary": "Meta 開放開發者透過 Meta Model API 使用即時語音模型 Muse Realtime Voice，讓 AI 代理人具備語音對話能力。模型支援非同步任務委派，可將查詢與推理交給後端模型，同時持續與使用者對話，且成本比競爭對手低六成六。",
+      "facets": {
+        "event": "Meta 開放開發者使用即時語音模型 Muse Realtime Voice，並可透過 Meta Model API 整合至既有 AI 代理人。",
+        "background": "為回應語音介面需求與降低語音 AI 成本，Meta 推出支援語音輸入與語音回應的模型，並與 Gemini 4 Live 進行評測比較。",
+        "impact": "降低開發者建立語音對話代理人的門檻與成本，可能壓迫其他語音模型供應商的定價。",
+        "outlook": "觀察開發者採用率，以及 Meta 是否進一步開放模型權重或更多語言支援。"
+      },
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/181486",
+      "original_title": "Meta開放Muse即時語音模型，語音評測與Gemini 4 Live同分且成本低66%"
+    },
+    {
+      "id": 9,
+      "title": "OpenCode 棄 Electron 改用 Rust 原生介面",
+      "brief": "OpenCode 2.6 捨棄 Electron 改用 Rust 框架 Rune，安裝檔縮小最多 40%。",
+      "summary": "開源 AI 程式開發工具 OpenCode 發布 2.6.0 版，桌面應用不再使用 Electron 與 Chromium，改採 Rust 開發的原生介面框架 Rune。此舉讓安裝檔最多縮小 40%，並支援 GPU 與 CPU 算繪。",
+      "facets": {
+        "event": "OpenCode 2.6.0 版將桌面應用從 Electron 架構遷移至 Rust 原生框架 Rune。",
+        "background": "Electron 需載入 Chromium 瀏覽器引擎，體積大且資源佔用高，團隊希望透過原生介面提升效能與降低安裝體積。",
+        "impact": "為開發者提供更輕量的 AI 程式開發桌面工具，也可能啟發其他 Electron 應用遷移至 Rust。",
+        "outlook": "觀察 Rune 框架的生態成熟度，以及 OpenCode 是否維持跨平台相容性與外掛支援。"
+      },
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/181482",
+      "original_title": "開源AI程式開發工具OpenCode捨棄Electron，改採Rust原生介面框架"
+    },
+    {
+      "id": 12,
+      "title": "Vanta 收購 AI 資安新創 Pillar Security",
+      "brief": "資安治理平台 Vanta 併購以色列 AI 資安新創 Pillar Security，強化代理安全測試。",
+      "summary": "資安治理與法規遵循平台 Vanta 宣布併購以色列 AI 資安新創 Pillar Security，並計畫將其 AI 安全測試與執行階段防護技術納入自家平台。此舉強化 Vanta 對 AI 代理安全的防護能力。",
+      "facets": {
+        "event": "Vanta 於 11 月簽約併購 AI 資安新創 Pillar Security，將其技術納入資安治理平台。",
+        "background": "隨著 AI 代理廣泛應用，執行階段安全與合規成為企業關注重點，Vanta 透過併購快速補強相關能力。",
+        "impact": "提升企業對 AI 代理安全防護的整體管理能力，也顯示 AI 資安併購市場活絡。",
+        "outlook": "觀察 Pillar 技術整合後的產品上線時間，以及對 Vanta 現有客戶的價值提升。"
+      },
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/181300",
+      "original_title": "資安治理平臺業者Vanta併購Pillar Security，強化AI代理安全測試與執行階段防護能力"
+    },
+    {
+      "id": 14,
+      "title": "美國民主黨擬將嚴管 AI 列優先法案",
+      "brief": "美國民主黨將掌控國會，定調嚴管 AI 並列為優先法案。",
+      "summary": "即將掌控美國參議院多數黨領袖職位的民主黨，正醞釀推出一系列人工智慧監管法案，將嚴管 AI 列為優先立法。這可能改變美國 AI 政策走向。",
+      "facets": {
+        "event": "美國民主黨籌備推出多項 AI 監管法案，並將嚴管 AI 列為優先立法議程。",
+        "background": "在 AI 技術快速發展與相關爭議不斷之下，美國政壇對 AI 監管的呼聲提高，民主黨掌握國會多數後加快立法步伐。",
+        "impact": "若法案通過，將影響美國 AI 公司的合規成本與產品發布節奏，也可能連帶影響全球 AI 監管標準。",
+        "outlook": "值得關注法案具體內容、執行時間表，以及科技業界的反應與遊說動態。"
+      },
+      "category": "company",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/21/schumer-says-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress/",
+      "original_title": "民主黨將掌控美國會 定調「嚴管 AI」列優先法案"
+    },
+    {
+      "id": 26,
+      "title": "Tarry：個人電腦本地運行 AI 助理",
+      "brief": "Tarry 是在個人電腦本地運行 AI 的私人助理工具。",
+      "summary": "Tarry 是一個在使用者個人電腦上本地運行 AI 的私人助理，強調資料不離開裝置。使用者可在本地與 AI 互動，適合重視隱私的個人或團隊。",
+      "facets": {
+        "problem": "許多 AI 助理需將資料上傳雲端，引發隱私與資料安全顧慮。",
+        "method": "在使用者本機端運行 AI 模型，避免資料傳輸至外部伺服器。",
+        "usage": "下載並安裝 Tarry 桌面軟體，即可在本地啟動 AI 助理。",
+        "advantage": "資料留在個人電腦，降低外洩風險，且不依賴網路連線即可使用部分功能。"
+      },
+      "category": "tools",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/tarry",
+      "original_title": "Tarry"
+    },
+    {
+      "id": 27,
+      "title": "開源短劇工作台 OpenTV 支援 AI 代理",
+      "brief": "OpenTV 提供 200+ 短劇模板與一鍵重組工作流，支援多種 AI 程式碼代理。",
+      "summary": "nexu-io/opentv 是開源短劇生成與製作工作台，內建 200 多個病毒式短劇與動態漫畫模板，支援一鍵重組工作流。專案亦整合 20 多種 AI 程式碼代理，如 Claude Code 與 Codex，降低短劇製作門檻。",
+      "facets": {
+        "problem": "短劇與動態漫畫製作流程複雜，缺乏整合 AI 代理的開源工作流工具。",
+        "method": "提供模板庫與一鍵重組工作流，並整合多種 AI 程式碼代理協助開發與製作。",
+        "usage": "從 GitHub 取得專案，選擇短劇模板並透過一鍵工作流進行重組與輸出。",
+        "advantage": "可快速製作短劇內容，且成本遠低於傳統製作方式，適合獨立創作者與小團隊。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/nexu-io/opentv",
+      "original_title": "nexu-io/opentv"
+    },
+    {
+      "id": 33,
+      "title": "開源 Android 潛水模式替代方案 freedive",
+      "brief": "freedive 是開源 Skydive 替代方案，專為 Android 設計。",
+      "summary": "freedive 是開源專案，提供類似 Skydive 的 Android 體驗，讓使用者在 Android 裝置上進行相關操作。專案強調開源與免費，適合尋找替代方案的使用者。",
+      "facets": {
+        "problem": "Android 平台缺乏開源且免費的 Skydive 類似應用，使用者選擇有限。",
+        "method": "採用開源方式重建類似 Skydive 的功能，並在 Android 上運行。",
+        "usage": "從 GitHub 下載原始碼或安裝包，於 Android 裝置上設定使用。",
+        "advantage": "完全開源、無 API 金鑰需求、零查詢成本，適合隱私敏感的使用者。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/LarryWg/freedive",
+      "original_title": "LarryWg/freedive"
+    },
+    {
+      "id": 35,
+      "title": "開源電腦控制工具 OpenSky 支援語音與文字",
+      "brief": "OpenSky 可透過文字或語音控制電腦，支援 Windows、macOS 與 Linux。",
+      "summary": "Abhishek764/opensky 是開源替代方案，使用者可透過文字或語音指令操作電腦。工具能看見螢幕、點擊、輸入及在螢幕上繪圖，支援三大桌面作業系統。",
+      "facets": {
+        "problem": "現有電腦自動化工具多為封閉或平台限制多，缺乏跨平台開源語音控制方案。",
+        "method": "透過文字或語音指令辨識使用者意圖，並直接控制螢幕點擊、輸入與繪圖操作。",
+        "usage": "從 GitHub 取得專案並安裝於 Windows、macOS 或 Linux，設定語音或文字指令後即可使用。",
+        "advantage": "跨平台相容、完全開源，使用者可自行擴充與客製化電腦自動化流程。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/Abhishek764/opensky",
+      "original_title": "Abhishek764/opensky"
+    },
+    {
+      "id": 28,
+      "title": "預訓練知識庫 Pretrain-Index 支援 MCP",
+      "brief": "Pretrain-Index 是 Markdown 優先的預訓練知識庫，含 354 規格與 REST/MCP 介面。",
+      "summary": "Sudhendra/pretrain-index 提供預訓練知識庫與輕量圖資料，涵蓋 354 項規格、1,450 個邊與 1,104 個經驗證來源。支援 REST 與 Scalar API，亦整合 MCP，方便開發者查詢預訓練相關資訊。",
+      "facets": {
+        "problem": "預訓練大型模型的規格與資訊分散，開發者難以快速查閱與比對。",
+        "method": "以 Markdown 為主建立知識庫與輕量圖，並透過 REST/Scalar API 與 MCP 提供程式化存取。",
+        "usage": "透過 GitHub 瀏覽知識庫，或呼叫 REST/MCP 介面取得預訓練規格資料。",
+        "advantage": "整合大量經驗證來源與規格，減少開發者查尋預訓練資訊的時間。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "original_title": "Sudhendra/pretrain-index"
+    },
+    {
+      "id": 37,
+      "title": "聯合離散擴散 JoDD 提升語言模型品質",
+      "brief": "JoDD 在離散擴散語言模型中加入條件隨機場，解決低步數品質下降。",
+      "summary": "聯合離散擴散（JoDD）針對離散擴散語言模型在低步數下品質急劇下降的問題，引入小型線性鏈條件隨機場來建模聯合 token 分佈。此方法允許多個 token 並行生成，同時提升取樣品質。",
+      "facets": {
+        "research_problem": "現有離散擴散語言模型通常在每個步驟中獨立取樣每個 token，導致低步數時品質大幅下降。",
+        "core_method": "引入線性鏈條件隨機場（CRF）來建模 token 間的聯合分佈，而非獨立取樣。",
+        "results": "原文未提供具體數據。",
+        "implication": "適用於需要並行生成與快速推理的語言模型，但實際效能仍需後續實驗驗證。"
+      },
+      "category": "research",
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "url": "https://arxiv.org/abs/2612.29437v1",
+      "original_title": "Joint Discrete Diffusion"
+    },
+    {
+      "id": 44,
+      "title": "DuplexKV 分析全雙語音模型 KV 快取",
+      "brief": "DuplexKV 研究全雙語音模型快取隨時間增長問題，並分析快取內容。",
+      "summary": "DuplexKV 針對全雙語音對話模型中，每段音訊幀都會附加至鍵值快取，導致記憶體隨會話時間增長的問題。研究分析了 MiniCPM-o 4.5 與 Raon- 等模型的快取內容，為快取淘汰提供基礎。",
+      "facets": {
+        "research_problem": "全雙語音模型的 KV 快取會隨會話時間無限增長，即使在靜默期間亦然，造成記憶體壓力。",
+        "core_method": "分析兩款全雙語音模型的 KV 快取內容，了解其結構與增長模式，為快取淘汰策略奠定基礎。",
+        "results": "原文未提供具體數據。",
+        "implication": "有助於開發更有效的語音對話快取管理，降低長時間語音互動的記憶體佔用。"
+      },
+      "category": "research",
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "url": "https://arxiv.org/abs/2612.29415v1",
+      "original_title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models"
+    },
+    {
+      "id": 46,
+      "title": "Ask Twice 雙向評分提升生成式回答忠實度",
+      "brief": "Ask Twice 採用雙向交叉編碼器評分，評估 LLM 回答是否完全由引用支持。",
+      "summary": "Ask Twice 提出雙向交叉編碼器評分方法，用於評估生成式問答系統中每個主張是否完全受引用證據支持。此方法超越傳統歸屬品質評估，提升回答忠實度評估的準確性。",
+      "facets": {
+        "research_problem": "現有 LLM 引用評估難以判斷生成回答中的每個主張是否完全由引用來源支持，忠實度評估不足。",
+        "core_method": "使用雙向交叉編碼器對主張與引用證據進行評分，雙向檢查支持關係。",
+        "results": "原文未提供具體數據。",
+        "implication": "適用於 RAG 與問答系統的忠實度審計，但需額外計算成本來執行雙向評分。"
+      },
+      "category": "research",
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "url": "https://arxiv.org/abs/2612.29410v1",
+      "original_title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation"
+    },
+    {
+      "id": 51,
+      "title": "WAMology 大規模研究世界動作模型設計",
+      "brief": "WAMology 對世界動作模型進行大規模研究，釐清設計選擇影響。",
+      "summary": "WAMology 是針對世界動作模型（WAM）的大規模研究，這類模型共同預測未來影像與動作，用於建立通用機器人政策。研究因為 WAM 訓練成本高，設計選擇鮮少被獨立檢視，因此系統性分析關鍵設計決策。",
+      "facets": {
+        "research_problem": "世界動作模型訓練成本高昂，許多設計選擇缺乏系統性研究，新模型多直接沿用既有做法。",
+        "core_method": "進行大規模實驗研究，釐清不同設計選擇對世界動作模型效能的影響。",
+        "results": "原文未提供具體數據。",
+        "implication": "為機器人學與視覺語言模型開發者提供世界動作模型設計的參考依據，降低重複試誤成本。"
+      },
+      "category": "research",
+      "source": "arXiv 機器學習 (cs.LG)",
+      "url": "https://arxiv.org/abs/2612.29375v1",
+      "original_title": "WAMology: What Matters in World Action Modeling"
+    },
+    {
+      "id": 55,
+      "title": "DangerWorld 建構較安全自動駕駛世界模型",
+      "brief": "DangerWorld 學習安全關鍵世界模型，避免僅產出安全情境的偏差。",
+      "summary": "DangerWorld 提出透過學習安全關鍵世界模型來生成自動駕駛情境，避免現有模型因訓練資料多為安全駕駛片段，而產生偏向安全情境的推演。此方法可在觀察到不安全駕駛歷史時，仍生成相關危險情境供政策訓練與評估。",
+      "facets": {
+        "research_problem": "現有自動駕駛世界模型多訓練於安全駕駛片段，難以生成安全關鍵情境，導致政策評估不足。",
+        "core_method": "學習安全關鍵世界模型，在觀察到不安全駕駛歷史時，仍能生成對應的危險未來推演。",
+        "results": "原文未提供具體數據。",
+        "implication": "可提升自動駕駛政策在邊緣與危險情境下的訓練品質，但模型複雜度與訓練資料需求較高。"
+      },
+      "category": "research",
+      "source": "arXiv 機器學習 (cs.LG)",
+      "url": "https://arxiv.org/abs/2612.29367v1",
+      "original_title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies"
+    },
+    {
+      "id": 62,
+      "title": "開源 AI 短劇工作室 Jellyfish",
+      "brief": "Jellyfish 支援劇本拆解、分鏡、角色一致性與影片生成，開源短劇製作平台。",
+      "summary": "Forget-C/Jellyfish 是開源 AI 短劇生成與製作工作台，支援劇本拆解、短劇分鏡、角色一致性管理與影片生成。適合希望以 AI 輔助短劇製作的創作者。",
+      "facets": {
+        "problem": "短劇製作缺乏整合劇本拆解、分鏡與角色一致性管理的開源 AI 平台。",
+        "method": "整合 AI 影片生成與分鏡工具，提供端到端的短劇製作流程。",
+        "usage": "從 GitHub 取得專案並依說明安裝，即可開始使用 AI 短劇工作台。",
+        "advantage": "開源免費，支援角色一致性管理，適合獨立創作者與小團隊製作短劇。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/Forget-C/Jellyfish",
+      "original_title": "Forget-C/Jellyfish"
+    },
+    {
+      "id": 63,
+      "title": "GEOFlow 開源 GEO 內容工程與多站點發佈平台",
+      "brief": "GEOFlow 提供 AI 品質檢查、圖文管理與瀏覽器輔助發佈，支援多站點。",
+      "summary": "yaojingang/GEOFlow 是開源 GEO 內容工程與多站點發佈平台，內建 AI 品質檢查、圖文管理員說明、託管站點與瀏覽器輔助發佈功能，並支援簽章更新。",
+      "facets": {
+        "problem": "多站點 GEO 內容發佈缺乏整合 AI 品質檢查與簽章更新的開源平台。",
+        "method": "提供內容工程工作流與 AI 品質檢查，並透過瀏覽器輔助完成多站點發佈。",
+        "usage": "從 GitHub 部署平台，設定站點與發佈流程後即可開始內容管理與發佈。",
+        "advantage": "支援多站點管理與 AI 品質檢查，降低跨站內容發佈的複雜度。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/yaojingang/GEOFlow",
+      "original_title": "yaojingang/GEOFlow"
+    },
+    {
+      "id": 64,
+      "title": "ARTEX 開源 AI 自動滲透測試系統",
+      "brief": "ARTEX 是自託管、與模型無關的 AI 自動滲透測試系統，發現結果有證據支持。",
+      "summary": "BaaRai/ARTEX 是開源 AI 自動滲透測試系統，採自託管架構且與模型無關，能提供有證據支持的發現結果。該專案為 Autumn-27/ARTEX 的社群延續版本，採 AGPL-3.0 授權。",
+      "facets": {
+        "problem": "企業缺乏自託管且與模型無關的 AI 滲透測試工具，難以獲得有證據支持的安全發現。",
+        "method": "以 AI 代理自動執行滲透測試流程，並記錄證據以支持發現結果。",
+        "usage": "從 GitHub 取得專案並自行託管，設定目標系統後即可啟動自動滲透測試。",
+        "advantage": "自託管增強資料控制，與模型無關可搭配不同 AI 模型，且結果附帶證據。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "original_title": "BaaRai/ARTEX"
+    },
+    {
+      "id": 65,
+      "title": "wigolo 本地優先 AI 程式碼代理研究工具",
+      "brief": "wigolo 是本地優先 AI 研究工具，支援 MCP，無需 API 金鑰與雲端。",
+      "summary": "KnockOutEZ/wigolo 是專為 AI 程式碼代理設計的網頁工具，採本地優先方式進行搜尋、擷取、爬蟲與研究。支援 MCP，無需 API 金鑰與雲端，每次查詢成本為零，目前處於公開測試階段。",
+      "facets": {
+        "problem": "AI 程式碼代理進行網路研究時常依賴雲端 API 與付費金鑰，缺乏本地優先且免費的替代方案。",
+        "method": "透過 MCP 整合搜尋、擷取與爬蟲功能，在本地端完成網路研究工作流。",
+        "usage": "從 GitHub 取得專案並設定 MCP，即可在本地使用 AI 程式碼代理進行研究。",
+        "advantage": "無 API 金鑰需求、無雲端依賴、零查詢成本，適合隱私與成本敏感的開發者。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/KnockOutEZ/wigolo",
+      "original_title": "KnockOutEZ/wigolo"
+    },
+    {
+      "id": 66,
+      "title": "entireio CLI 捕捉 Git 工作流中的 AI 代理會話",
+      "brief": "entireio CLI 將 AI 代理會話與 Git 提交索引，建立可搜尋的程式碼撰寫記錄。",
+      "summary": "entireio CLI 掛鉤 Git 工作流，在使用者工作時捕捉 AI 代理會話。會話與提交並存並建立索引，形成可搜尋的程式碼撰寫記錄，方便回溯程式碼是如何編寫的。",
+      "facets": {
+        "problem": "開發者難以追蹤 AI 代理在程式碼撰寫過程中的具體貢獻與決策脈絡。",
+        "method": "透過 Git 挂鉤捕捉 AI 代理會話，並與提交記錄並存索引，建立可搜尋資料庫。",
+        "usage": "安裝 entireio CLI 並整合至 Git 工作流，即可自動記錄與索引 AI 代理會話。",
+        "advantage": "建立程式碼撰寫歷程的可搜尋記錄，提升團隊對 AI 輔助開發的可追溯性與透明度。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/entireio/cli",
+      "original_title": "entireio/cli"
+    }
+  ],
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "date": "2026-12-21",
+  "warnings": [],
+  "failed_sources": [
+    "VentureBeat AI"
+  ]
+}
