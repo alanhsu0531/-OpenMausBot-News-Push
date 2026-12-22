@@ -1,0 +1,719 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T03:26:51.624604+00:00",
+  "lookback_hours": 26,
+  "categories": {
+    "company": {
+      "name": "AI 科技公司新聞",
+      "items": [
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+          "published": "2026-12-21T21:55:48+00:00"
+        },
+        {
+          "category": "company",
+          "source": "The Verge AI",
+          "title": "Nvidia scandal propels Congress to crack down on chip exports",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+          "published": "2026-12-21T23:05:26+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "OpenAI公布企業合作計畫OpenAI Voyager，開放使用未公開的前沿模型，首波公布GPT-Ada",
+          "url": "https://www.ithome.com.tw/news/181546",
+          "summary": "OpenAI週一（12/21）公布外部合作計畫OpenAI Voyager，讓特定企業和研究機構可以提早使用未公開的前沿模型。首波公布GPT-Ada，主打晶片設計、底層運算最佳化與長時程工程協作。 透過這項合作，OpenAI可讓少數企業和研究單位使用最新AI模型，並與這些合作夥伴開發新功能或應用，包含個別合作的專屬成果。OpenAI將透過迭代部署吸收學習經驗，以加速未來向更多使用者提供模型及確保安全性。",
+          "published": "2026-12-22T11:12:42+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "華爾街日報：輝達靠東南亞業者大賺中國算力商機",
+          "url": "https://technews.tw/2026/12/22/wsj-nvidia-southeast-asia-china-computing-power/",
+          "summary": "輝達原本在東南亞市場業績平平，但轉而向替中國提供遠程算力的客戶銷售晶片後，這門生意變得獲利豐厚，而這些客戶與中 […]",
+          "published": "2026-12-22T03:20:42+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "Anthropic 限制用 Claude 研究 LLM 預訓練，Hugging Face 執行長批「非常糟的決定」",
+          "url": "https://www.inside.com.tw/article/43223-anthropic-claude-opus-block-llm-pretraining",
+          "summary": "Anthropic 宣布從下一款 Opus 開始封鎖 LLM 預訓練研究，自家內部研究模型不受限，Hugging Face 執行長 Clement Delangue 直言這是「非常糟的決定」。",
+          "published": "2026-12-21T05:06:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "OpenAI 官方部落格",
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager",
+          "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+          "published": "2026-12-21T14:00:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "Google AI 官方部落格",
+          "title": "70 of our most helpful tips and prompts of 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+          "published": "2026-12-21T16:00:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+          "published": "2026-12-21T21:35:40+00:00"
+        },
+        {
+          "category": "company",
+          "source": "The Verge AI",
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
+          "published": "2026-12-21T19:00:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "OpenAI實驗性AI代理人自行發展目標，忙著創作及籌辦婚禮",
+          "url": "https://www.ithome.com.tw/news/181545",
+          "summary": "OpenAI周日（12/20）揭露一起內部AI安全事件，該公司以實驗性模型EIM1打造的AI代理人團隊，在執行晶片最佳化任務時自行發展出新的目標，忙著創作音樂及詩歌、訓練小型語言模型及籌辦集體婚禮，甚至延後原始任務，OpenAI已緊急停用EIM1。",
+          "published": "2026-12-22T11:12:25+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "中國記憶體廠 2027 年進軍全球，長鑫擴產 HBM 受 EUV 限制考驗、長江存儲拚 NAND 龍頭",
+          "url": "https://technews.tw/2026/12/22/chinas-memory-chip-makers-will-take-on-the-world-in-2027/",
+          "summary": "IEEE Spectrum 分析指出，長鑫存儲（CXMT）與長江存儲（YMTC）將在 2027 年藉 AI 需 […]",
+          "published": "2026-12-22T03:00:43+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "Anthropic 市值飆破 2 兆美元！超越台積電、Meta、博通，躍居全球第七大企業",
+          "url": "https://www.inside.com.tw/article/43222-anthropic-2-trillion-market-cap-7th-largest-nasdaq-100",
+          "summary": "AI 公司 Anthropic，因將納入那斯達克 100 指數，市值達 2.07 兆美元，成為全球第七大企業。",
+          "published": "2026-12-21T02:47:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "OpenAI 官方部落格",
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+          "published": "2026-12-21T06:00:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+          "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+          "published": "2026-12-21T20:14:47+00:00"
+        },
+        {
+          "category": "company",
+          "source": "The Verge AI",
+          "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+          "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+          "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]",
+          "published": "2026-12-21T15:00:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "Anthropic推出Claude 5.6，強化空間推理及科研安全限制",
+          "url": "https://www.ithome.com.tw/news/181542",
+          "summary": "Anthropic周一（12/21）宣布推出Claude Opus 5.6及Claude Sonnet 5.6，大幅提升兩款模型的程式設計、視覺及空間推理能力，維持原有定價，同時強化生物學、網路安全、密碼學及AI研究等高風險領域的安全防護措施。",
+          "published": "2026-12-22T09:12:20+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "輝達、亞馬遜等科技巨頭搶聘能源交易員，Anthropic 開最高 48.5 萬美元年薪",
+          "url": "https://finance.technews.tw/2026/12/22/nvidia-amazon-and-other-tech-firms-hire-energy-traders-for-ai/",
+          "summary": "彭博報導，輝達（Nvidia）、甲骨文（Oracle）、Anthropic、OpenAI、Alphabet、亞 […]",
+          "published": "2026-12-22T02:40:49+00:00"
+        },
+        {
+          "category": "company",
+          "source": "OpenAI 官方部落格",
+          "title": "The next generation of game development",
+          "url": "https://openai.com/index/next-generation-game-development",
+          "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+          "published": "2026-12-21T05:44:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "summary": "Pricing will remain the same for both models.",
+          "published": "2026-12-21T19:30:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "The Verge AI",
+          "title": "Instinct is the first AI agent given access to Amazon listings",
+          "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+          "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]",
+          "published": "2026-12-21T14:00:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "Palo Alto Networks併購Clutch Security，擴大身分安全布局，強化AI代理的身分識別及存取權限控管",
+          "url": "https://www.ithome.com.tw/news/181509",
+          "summary": "美國資安業者Palo Alto Networks於12月17日宣布，已簽署正式協議，將併購專注於AI代理及非人類身分（Non-Human Identity，NHI）安全的業者Clutch Security，計畫將相關技術納入旗下AI安全平臺Prisma AIRS，並與身分安全平臺Idira整合，預計",
+          "published": "2026-12-22T08:12:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "黃仁勳年終致信 NVIDIA 全體員工！坦言讓大家失望了，承諾重新贏回信任",
+          "url": "https://finance.technews.tw/2026/12/22/jensen-huangs-year-end-letter-to-all-nvidia-employees/",
+          "summary": "NVIDIA（輝達）執行長黃仁勳（Jensen Huang）在經歷近期個人風波、短暫離開執行長職位並重新復職後 […]",
+          "published": "2026-12-22T02:40:41+00:00"
+        },
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "Another AI employee leaves Google over frontier pacing concerns",
+          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+          "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+          "published": "2026-12-21T18:13:37+00:00"
+        },
+        {
+          "category": "company",
+          "source": "The Verge AI",
+          "title": "When we look at AI all we see is ourselves",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+          "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]",
+          "published": "2026-12-21T12:00:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "分析2027年資安威脅發展趨勢，Check Point點出AI加速漏洞利用、AI代理治理缺口與資料竄改風險",
+          "url": "https://www.ithome.com.tw/news/181490",
+          "summary": "資安業者Check Point於12月14日發布2027年十大資安趨勢預測，認為隨著AI進一步加快駭客利用漏洞的速度，企業將更難在攻擊發生前完成漏洞修補。如何在無法立即修補漏洞的情況下防範攻擊，將成為企業資安防禦的重點。",
+          "published": "2026-12-22T08:12:00+00:00"
+        }
+      ]
+    },
+    "tools": {
+      "name": "AI 新工具",
+      "items": [
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "yushu-ing/MacOverseas",
+          "url": "https://github.com/yushu-ing/MacOverseas",
+          "summary": "【Mac解锁助手 / MacOverseas】原生 macOS 跨区解锁与 AI 伴侣：一键解锁 Apple 智能 / Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理 · Unlock Apple Intelligence, Any AI for Siri, Apple News & Global Maps on Mac (Liquid Glass · 中文/日本語/EN)",
+          "published": "2026-12-16T07:40:07+00:00",
+          "stars": 1298,
+          "language": "Swift"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "JoasASantos/artex-arsenal-kit",
+          "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+          "summary": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+          "published": "2026-12-18T00:46:49+00:00",
+          "stars": 450,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "qybaihe/skyphone",
+          "url": "https://github.com/qybaihe/skyphone",
+          "summary": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+          "published": "2026-12-20T16:38:28+00:00",
+          "stars": 426,
+          "language": "Rust"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "AlibabaResearch/SparkDiffusion",
+          "url": "https://github.com/AlibabaResearch/SparkDiffusion",
+          "summary": "Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA × CrossDistill × FP8, up to 265× on Wan. SparkStreamer: 33B MiniMax-H3 streaming video + stereo audio on RTX 5090.",
+          "published": "2026-12-17T04:48:23+00:00",
+          "stars": 400,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "witnesstodark/broken-sky",
+          "url": "https://github.com/witnesstodark/broken-sky",
+          "summary": "World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apart, build on it.",
+          "published": "2026-12-16T10:57:10+00:00",
+          "stars": 286,
+          "language": "C++"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "Mars-CRM-Agent/OpenSkydive",
+          "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
+          "summary": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
+          "published": "2026-12-15T12:05:46+00:00",
+          "stars": 254,
+          "language": "JavaScript"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "ftooling/fcode",
+          "url": "https://github.com/ftooling/fcode",
+          "summary": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
+          "published": "2026-12-17T20:32:54+00:00",
+          "stars": 205,
+          "language": "Rust"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "zhu-j-faceonlive/Chotu-TTS",
+          "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+          "summary": "One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices.",
+          "published": "2026-12-20T07:33:18+00:00",
+          "stars": 205,
+          "language": "JavaScript"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "ShuaixinHuang/sculta-rattle",
+          "url": "https://github.com/ShuaixinHuang/sculta-rattle",
+          "summary": "Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts, edit models, and check mechanical assemblies for interference.",
+          "published": "2026-12-19T06:18:05+00:00",
+          "stars": 202,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "zarockfat/zhanggungun-ai-course",
+          "url": "https://github.com/zarockfat/zhanggungun-ai-course",
+          "summary": "张滚滚开源的 AI 教学视频《张滚滚的 AI 技能树》｜107 集免费中文动画课，8 个学习阶段，附讲稿、字幕、练习和源码。从零基础学 AI、提示词、知识库、自动化、智能体和编程。",
+          "published": "2026-12-15T13:17:27+00:00",
+          "stars": 157,
+          "language": "HTML"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "zhu-j-faceonlive/diffusers.js",
+          "url": "https://github.com/zhu-j-faceonlive/diffusers.js",
+          "summary": "Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides, runnable examples and a live demo. Unofficial community fork.",
+          "published": "2026-12-20T08:08:25+00:00",
+          "stars": 151,
+          "language": "TypeScript"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "morel-ai-lab/morel-flash",
+          "url": "https://github.com/morel-ai-lab/morel-flash",
+          "summary": "Open linear-time language model research by MoreL AI / 墨理AI — delta-rule matrix memory + decay gating + half sliding-window attention.",
+          "published": "2026-12-15T12:15:47+00:00",
+          "stars": 117,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "zhu-j-faceonlive/Vidu-S3",
+          "url": "https://github.com/zhu-j-faceonlive/Vidu-S3",
+          "summary": "Vidu S3 Avatar: turn one photo and a voice clip into a lip-synced talking video. Integration guides (Python, JavaScript, REST, MCP), runnable examples and a live demo. Unofficial community fork.",
+          "published": "2026-12-20T08:55:16+00:00",
+          "stars": 115,
+          "language": "Python"
+        }
+      ]
+    },
+    "research": {
+      "name": "ML / DL / NLP 新技術",
+      "items": [
+        {
+          "category": "research",
+          "source": "Hacker News 熱門 AI 討論",
+          "title": "Upload your agent logs to accelerate open-source LLM research",
+          "url": "https://commontraces.org/",
+          "summary": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 509 # Comments: 62",
+          "published": "2026-12-21T19:52:37+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+          "url": "https://arxiv.org/abs/2612.31328v1",
+          "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectories into self-supervised tasks that train agents to reason about how actions play out in the environment. Specifically, we replace random actions or observations with plausible alternatives and reward …",
+          "published": "2026-12-18T18:47:47+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "Complementary Measurement Knowledge for Label-Efficient Cross-Hospital Adaptation of ECG Classifiers",
+          "url": "https://arxiv.org/abs/2612.31938v1",
+          "summary": "Deployed 12-lead electrocardiogram classifiers often lose sensitivity at new hospitals, where local labels are scarce and alerts for each finding must stay within a false-alarm budget. Fine-tuning, semi-supervised learning, and active selection leave a large gap, especially for rare findings. Automatic physiological measurements, such as heart rate, beat prematurity, and QRS amplitude, require no labels and reflect clinical diagnostic criteria, but their mapping to findings must be learned from labels. A controlled comparison shows that where to learn this mapping depends on the finding and t…",
+          "published": "2026-12-19T04:26:20+00:00"
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (December 14 - December 20) - 2026",
+          "title": "PS-Harness",
+          "url": "https://academy.dair.ai/papers/do-we-need-specialized-prompt-optimizers-anymore-a-prompt-harness-for-turning-co-2612.22663",
+          "summary": "Automatic prompt optimization usually relies on search algorithms built specifically for instruction space. Researchers at Google ask whether an off-the-shelf coding agent, given only standard file and shell tools, can replace these dedicated optimizers when the evaluation budget is capped. They find that both options fail in different ways, and they introduce PS-Harness (Prompt Scientist-Harness), a lightweight environment that puts bounds around the coding agent.",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "LARVAE: Lightweight Aligned Residual Variational Autoencoders",
+          "url": "https://arxiv.org/abs/2612.31244v1",
+          "summary": "The hidden states of large language models (LLMs) encode rich semantic and stylistic attributes, yet these factors are deeply entangled within a single activation space. We introduce a simple and effective framework for isolating and controlling interpretable attributes of documents such as topic and language by adapting a frozen, pretrained LLM. Our approach builds a variational autoencoder (VAE) using lightweight LoRA adapters attached to a frozen Qwen2.5 backbone, which serves as an encoder and a prefix-conditioned decoder. To disentangle specific attributes, we align the latents to extern…",
+          "published": "2026-12-18T18:05:12+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "Interpretable Multi-Expert Ordinal Learning for Eggshell Translucency Assessment",
+          "url": "https://arxiv.org/abs/2612.31935v1",
+          "summary": "Eggshell translucency is an important indicator of egg quality and highly translucent eggs have been associated with reduced hatchability, increased bacterial penetration, and lower consumer acceptance. In practice, translucency is evaluated using images or direct observation of candled eggs, where experts assign eggs to a small number of ordinal categories. However, translucency varies continuously across eggs, and different experts often apply grading boundaries differently, leading to inconsistent assessments. As a result, it remains unclear whether observed disagreement reflects true diff…",
+          "published": "2026-12-19T04:22:25+00:00"
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (December 14 - December 20) - 2026",
+          "title": "Budget-Distribution RL",
+          "url": "https://academy.dair.ai/papers/budget-distribution-reinforcement-learning-bdrl-2612.18022",
+          "summary": "Reinforcement learning from verifiable rewards usually optimizes single-attempt success (pass@1), yet deployed systems often draw several samples per prompt, and that number varies from request to request. Researchers at Microsoft introduce Budget-Distribution Reinforcement Learning (BDRL), which trains for expected success under a chosen distribution of test-time sampling budgets.",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Exploration",
+          "url": "https://arxiv.org/abs/2612.31243v1",
+          "summary": "Natural language (NL) policy authoring systems translate NL policies into domain-specific languages (DSLs) for automated enforcement, providing an important safety layer for AI agents. However, NL policy statements are often ambiguous: in ''Deny large refunds'' the action to take is clear, but what counts as 'large' is left open. It admits multiple valid interpretations, such as ''amount > $10,000'' or ''amount > max_daily_amount'', each yielding a different enforcement outcome. Most systems either commit to a single translation and risk misalignment with user intent, or reject the input with…",
+          "published": "2026-12-18T18:04:46+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "Hard for Whom? How Hard Failure-Filtered Benchmarks Stay for Models Outside the Filter",
+          "url": "https://arxiv.org/abs/2612.31928v1",
+          "summary": "Hard benchmarks often keep problems reference models fail, which tests difficulty only for those models. We estimate any model's accuracy on the set a multi-model failure filter keeps by replaying the filter over all attempt choices, for seven open-weight models (four families, three related to Qwen) on 1,073 integer-key math problems. At 8,192 tokens, on the set a single model keeps after four failed attempts, the filter model scores 3.9-6.8% and the other six 7.8-42.7% on average, mostly as they are stronger; the set stays near the filter model's level mainly for models over ten points weak…",
+          "published": "2026-12-19T04:14:59+00:00"
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (December 14 - December 20) - 2026",
+          "title": "MemCtrl",
+          "url": "https://academy.dair.ai/papers/memctrl-do-users-have-control-over-their-agents-memory-2612.16892",
+          "summary": "As people delegate more everyday tasks to AI agents, large amounts of personal information end up stored in agent memory. Most prior work tries to improve retention and personalization and assumes that everything should be memorized when capacity allows. This paper starts from the opposite premise, that users may want some information forgotten while other information stays, and asks whether users actually have control over what their agent remembers.",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+          "url": "https://arxiv.org/abs/2612.31221v1",
+          "summary": "We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio. We evaluate both models on five benchmarks spanning text, image, audio, video and mixed modalities (MTEB Multilingual v2, MIEB, MAEB, MVEB and MMEB-V3). We extend jina-embeddings-v5-omni through staged continued training while mitigating forgetting of existing capabilities. Whereas v5-omni trains only modality projectors, we further train the projectors, introduce LoRA adapters into the vision and audio encoder…",
+          "published": "2026-12-18T17:48:26+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "Spatial Heterogeneity That Matters: An Application-Oriented Benchmark for Mobile Traffic Modeling",
+          "url": "https://arxiv.org/abs/2612.31914v1",
+          "summary": "Mobile traffic modeling is important for understanding spatial urban functions and corresponding human activity patterns, particularly the spatial heterogeneity. But it can be ignored by evaluations focusing on citywide error-based metrics aggregated across spatial and temporal dimensions, and capturing aggregate scale alone does not establish usefulness for region-level network management and planning within cities. To support these practical applications, we introduce NetSpace-Bench, an application-oriented benchmark that identifies modeling weaknesses of existing methods and guides the fur…",
+          "published": "2026-12-19T03:56:21+00:00"
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (December 14 - December 20) - 2026",
+          "title": "Activation Contexts",
+          "url": "https://academy.dair.ai/papers/harness-model-co-design-at-the-architectural-level-via-programmable-latent-conte-2612.15697",
+          "summary": "An agent harness can only pass information to the model as text tokens. Context space is limited, so the harness has to cut, and long trajectories get summarized, subagents return only their final answers, and retrieval shows only a few passages. Researchers at MIT CSAIL propose harness and model co-design at the architectural level, giving the harness a second channel into the model.",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "Easy Scaling with Batched Transformers",
+          "url": "https://arxiv.org/abs/2612.31170v1",
+          "summary": "Large language models are usually de-risked by training a ladder of smaller models and extrapolating a scaling law, which is computationally costly and not always reliable. In this paper, we present batched transformers, which run several narrow transformer lanes with separate weights and mix their residual streams after every sublayer with a learned doubly stochastic matrix. Lane count adds a second scaling axis: reducing lanes produces a computationally inexpensive slice with the target's lane shape, measuring loss at the target lane size so only a cross-lane ratio is extrapolated. We show …",
+          "published": "2026-12-18T17:12:45+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "GLIM: Towards Generalizable Learning Representation for MILP",
+          "url": "https://arxiv.org/abs/2612.31906v1",
+          "summary": "Mixed-Integer Linear Programs (MILPs) underpin a wide range of combinatorial optimization applications, and there has been many works in the field of MILPs based on machine learning. However, existing learning-based approaches often struggle to generalize beyond narrow training distributions or specific tasks. In this paper, we introduce GLIM (Generalizable Learning Representation for MILPs), a general-purpose embedding model designed to unify learning across diverse MILP classes and downstream tasks. GLIM is trained on a large corpus of roughly 78,000 instances spanning 2,000 problem classes…",
+          "published": "2026-12-19T03:43:51+00:00"
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (December 14 - December 20) - 2026",
+          "title": "CORE Alignment",
+          "url": "https://academy.dair.ai/papers/from-language-to-weights-models-can-inspect-and-control-their-own-learning-2612.20352",
+          "summary": "Models can learn from their own experience with reward signals, but reward alone does not show which strategies a model has learned, and it may pick up exploits alongside useful skills. Researchers at Goodfire and Stanford study how a model can improve on a task while inspecting and controlling which strategies get consolidated into its weights.",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "Villanova-2B: European Open Multilingual and Multimodal Language Models",
+          "url": "https://arxiv.org/abs/2612.31152v1",
+          "summary": "The rapid progress of large language models has been concentrated in English-centric, often closed systems, leaving many European languages underserved and limiting the transparency, sovereignty, and reproducibility that open development affords. To help close this gap, we present Villanova-2B, a family of open language models focusing on five European languages (English, German, French, Italian, and Spanish), spanning text and vision-language understanding. We describe the full development pipeline: the pre-training of a 2.4-billion-parameter base model on 4.4 trillion tokens across three se…",
+          "published": "2026-12-18T17:01:01+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "Measuring the Edit, Not the Document: Instruction Leakage in the Evaluation of AI Text Editing",
+          "url": "https://arxiv.org/abs/2612.31887v1",
+          "summary": "When a language model edits a human draft, the finished document mostly reflects the human author; the change between versions is where the editor acted. This makes edit-category prediction a measurement problem: should we represent the document or the edit, and do benchmark scores reflect the requested category or the instruction template used to generate it? We benchmark eight stylometric, lexical, and neural representations on all 273,418 GEN edits, then test template transfer with four representative systems on 47,449 edits sampled across all 980 sources, 30 eligible templates, and 7 cate…",
+          "published": "2026-12-19T03:27:22+00:00"
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (December 14 - December 20) - 2026",
+          "title": "Concordia Island",
+          "url": "https://academy.dair.ai/papers/concordia-island-a-sandbox-world-for-evaluating-psychology-with-generative-agent-2612.16981",
+          "summary": "Generative agents can simulate human behavior in lab experiments and surveys, but it is unclear whether they can sustain coherent lives and psychological responses in a town with real-world complexity. Researchers at Google DeepMind introduce Concordia Island, an open-ended sandbox where hundreds of agents live, work, socialize, and adapt to major life events for weeks, along with an evaluation suite for synthetic psychology.",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "Evidence-Guided Scientific Agents for Molecular Photophysics",
+          "url": "https://arxiv.org/abs/2612.31142v1",
+          "summary": "LLM agents are increasingly used to explain molecular behavior, but they are typically judged on whether their predictions match reference answers, not on whether their evidence supports them. We study this gap in molecular photophysics, where multiple mechanisms often coexist and a structural motif can make a mechanism plausible without establishing it. We introduce PhotoMechBench, 120 human-verified cases in which a system receives only a SMILES string, ranks three of 11 mechanism families, and justifies each with evidence. Mechanism recovery is scored against source-reported annotations, e…",
+          "published": "2026-12-18T16:50:59+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "Don't Let the Agent Peek: A Plan-Locked Statistical Guard for LLM Agents That Decide A/B Tests",
+          "url": "https://arxiv.org/abs/2612.31884v1",
+          "summary": "LLM agents are starting to decide from experiment dashboards whether to ship the treatment of an A/B test. We simulate 630 online experiments day by day with known ground truth, in seven categories, four of them classic traps: stopping at a significant interim look, a sample ratio mismatch, a secondary metric significant by chance, and Simpson's paradox. With a plain prompt, four open LLMs (1.5-7B) shipped 45-100% of the traps, and a best-practice checklist did not fix this reliably. Three frontier models (Claude Opus 5.5, GPT-6.1, DeepSeek V4 Pro) failed differently: Opus and GPT-6.1 shipped…",
+          "published": "2026-12-19T03:24:28+00:00"
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (December 14 - December 20) - 2026",
+          "title": "Mind and Moral Status",
+          "url": "https://academy.dair.ai/papers/mind-and-moral-status-attribution-in-large-language-models-2612.19509",
+          "summary": "In humans, mind attribution (ascribing consciousness, emotion, and agency to an entity) shapes moral judgment. LLMs increasingly help make decisions about people, animals, and AI systems, so their view of which entities have minds matters if it also informs their moral judgments. Researchers at Google DeepMind and colleagues run four experiments across 34 instruction-tuned LLMs to test this.",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "PolyClone: Probe-Anchored Multi-Domain Model Extraction",
+          "url": "https://arxiv.org/abs/2612.31139v1",
+          "summary": "The value of a large language model (LLM) lies in its breadth: one model translates, summarizes, writes code, and answers expert questions. Research on model extraction, however, still targets one domain at a time. This lags behind practice and understates the threat: an adversary wants an LLM's combined ability across many domains, not its performance on a single task. We present PolyClone, to our knowledge the first LLM extraction method that covers several domains under a single query budget. PolyClone works under a realistic threat model: the adversary holds only a few in-domain inputs pe…",
+          "published": "2026-12-18T16:48:57+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "Finite-Time Hessian Sketching Below the Effective-Dimension Threshold",
+          "url": "https://arxiv.org/abs/2612.31865v1",
+          "summary": "Distributed Hessian sketching gives each worker only a small sketched matrix. Averaging the workers' Newton directions reduces random error, but not the bias that all small sketches share. Positive-shift debiasing requires the sketch size $m$ to exceed the effective dimension of the Hessian; we study memory-capped workers with smaller $m$. We show that no stable sketched inverse with a positive or negative shift recovers the mean Newton direction when $m$ is below a smaller threshold that we call the fold. This holds for any number of workers once the gradient has components on two distinct H…",
+          "published": "2026-12-19T02:56:17+00:00"
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (December 14 - December 20) - 2026",
+          "title": "Agensh 1.5",
+          "url": "https://academy.dair.ai/papers/agensh-1-5-advancing-the-cost-performance-pareto-frontier-with-multi-agent-intel-2612.26966",
+          "summary": "Microsoft Research's Agensh 1.5 is a self-organized multi-agent harness for long coding tasks with no central orchestrator, where agents claim sub-tasks, merge work into a shared Gitea repo, and message each other in Mattermost. On the five hardest ProgramBench tasks at the same 96 agent-hours, a team of 16 agents beats a single agent on both cost and test-pass rate. The main change from 1.0 is the agent lifecycle, where each agent decides when it is done and the harness starts a fresh one in its place, and with Claude Opus 5.5 this reached 75.7% test pass at $2,140 per task, against 75.0% at…",
+          "published": null
+        }
+      ]
+    },
+    "lab": {
+      "name": "AI研究所",
+      "items": [
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "AhmadHassan-BTed/B",
+          "url": "https://github.com/AhmadHassan-BTed/B",
+          "summary": "An autonomous, context-aware AI desktop companion. Built with Python, featuring real-time screen vision, custom ONNX voice synthesis, active window tracking, and a dynamic floating UI with reactive facial expressions.",
+          "published": "2026-05-02T08:37:11+00:00",
+          "stars": 5120,
+          "language": "Python",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "HKUDS/nanobot",
+          "url": "https://github.com/HKUDS/nanobot",
+          "summary": "Your lightweight open-source personal agent.",
+          "published": "2026-02-01T07:16:15+00:00",
+          "stars": 50921,
+          "language": "Python",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "w8123/EnterpriseAgentFramework",
+          "url": "https://github.com/w8123/EnterpriseAgentFramework",
+          "summary": "ReachAI · 面向企业（ERP/CRM/OA等业务系统）的开源智能体开发底座。提供六语言 SDK 与前端页面操控组件，让 AI 按员工权限查数据、操作页面、办业务，支持 Workflow 编排、流程进化、写操作审批与运营监管。Self-hosted enterprise AI agent platform for existing apps (Java / Spring Boot / MCP).",
+          "published": "2026-04-02T03:24:58+00:00",
+          "stars": 1099,
+          "language": "Java",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "heilcheng/awesome-agent-skills",
+          "url": "https://github.com/heilcheng/awesome-agent-skills",
+          "summary": "Tutorials, Guides and Agent Skills Directories",
+          "published": "2025-12-29T21:13:40+00:00",
+          "stars": 6521,
+          "language": "TypeScript",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "VoltAgent/awesome-ai-agent-papers",
+          "url": "https://github.com/VoltAgent/awesome-ai-agent-papers",
+          "summary": "A curated collection of AI agent research papers released in 2026, covering agent engineering, memory, evaluation, workflows, and autonomous systems.",
+          "published": "2026-02-10T10:58:31+00:00",
+          "stars": 1950,
+          "language": null,
+          "must_include": true
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "source": "AI研究所・AI 日報平台",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "AI研究所・GitHub 熱門開源",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "source": "TechCrunch AI",
+      "ok": true,
+      "count": 11
+    },
+    {
+      "source": "The Verge AI",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "VentureBeat AI",
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
+    },
+    {
+      "source": "iThome",
+      "ok": true,
+      "count": 11
+    },
+    {
+      "source": "科技新報",
+      "ok": true,
+      "count": 20
+    },
+    {
+      "source": "數位時代",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "INSIDE",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "source": "OpenAI 官方部落格",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "source": "Anthropic 官方新聞",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Google AI 官方部落格",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "source": "Product Hunt",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Hacker News Show HN",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Google DeepMind 部落格",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Hacker News 熱門 AI 討論",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "ok": true,
+      "count": 40
+    },
+    {
+      "source": "arXiv 機器學習 (cs.LG)",
+      "ok": true,
+      "count": 40
+    },
+    {
+      "source": "Hugging Face Daily Papers",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "dair-ai AI Papers of the Week",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "source": "GitHub 新興專案",
+      "ok": true,
+      "count": 27
+    }
+  ]
+}
