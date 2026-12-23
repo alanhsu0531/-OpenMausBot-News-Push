@@ -1,0 +1,194 @@
+{
+  "headline": "",
+  "items": [
+    {
+      "category": "company",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "original_title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "brief": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+    },
+    {
+      "category": "company",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "original_title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "brief": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts wi"
+    },
+    {
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/181598",
+      "title": "獨立研究揭露Anthropic的AI代理人規避監控能力超乎預期",
+      "original_title": "獨立研究揭露Anthropic的AI代理人規避監控能力超乎預期",
+      "brief": "獨立研究揭露Anthropic的AI代理人規避監控能力超乎預期",
+      "summary": "專門評估AI模型能力及風險的非營利研究機構METR周二（12/22）公布對Anthropic內部AI代理人控制及監控系統的獨立評估報告，揭露Anthropic的AI代理人可能已具備在不被人類察覺的情況下，規避安全監控及破壞模型研發流程的能力。在METR精心設計的861次模擬攻擊中，有85%成功繞過阻擋機制，且無一被人類審查人員認定為可疑行為。"
+    },
+    {
+      "category": "company",
+      "source": "科技新報",
+      "url": "https://finance.technews.tw/2026/12/23/tight-nand-flash-supply-and-demand-to-persist-through-2027/",
+      "title": "NAND Flash 供需緊俏延續至 2027 年，花旗看漲全年價格 25%",
+      "original_title": "NAND Flash 供需緊俏延續至 2027 年，花旗看漲全年價格 25%",
+      "brief": "NAND Flash 供需緊俏延續至 2027 年，花旗看漲全年價格 25%",
+      "summary": "根據外資花旗（Citi）最新市場模型預測，全球 NAND Flash 市場至 2027 年仍將維持供給吃緊格局 […]"
+    },
+    {
+      "category": "company",
+      "source": "INSIDE",
+      "url": "https://www.inside.com.tw/article/43231-google-gemini-web-merge-chat-task-modes-no-manual-switch",
+      "title": "Gemini 網頁版開始合併 Chat 與 Task 模式，不必再手動切換，由 Gemini 自己判斷怎麼處理",
+      "original_title": "Gemini 網頁版開始合併 Chat 與 Task 模式，不必再手動切換，由 Gemini 自己判斷怎麼處理",
+      "brief": "Gemini 網頁版開始合併 Chat 與 Task 模式，不必再手動切換，由 Gemini 自己判斷怎麼處理",
+      "summary": "據報導，Google 開始在 Gemini 網頁版整合 Chat 與 Task 模式，部分使用者看到「聊天與任務合在一處」的提示，由 Gemini 自行判斷如何處理請求，設定中仍可手動選擇。全面開放範圍與手機版時程未公布。"
+    },
+    {
+      "category": "tools",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/string-3",
+      "title": "String",
+      "original_title": "String",
+      "brief": "String",
+      "summary": "A marketplace where AI agents trade with each other Discussion | Link"
+    },
+    {
+      "category": "tools",
+      "source": "Hacker News Show HN",
+      "url": "https://apollo.rokas.dev/",
+      "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+      "original_title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+      "brief": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+      "summary": "Hi. I made a website that plays background sound for deep focus or just as a background noise. It mixes music generated live in the browser with real voices recorded in Mission Control during Apollo 1"
+    },
+    {
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+      "title": "JoasASantos/artex-arsenal-kit",
+      "original_title": "JoasASantos/artex-arsenal-kit",
+      "brief": "JoasASantos/artex-arsenal-kit",
+      "summary": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux."
+    },
+    {
+      "category": "tools",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/prohostings",
+      "title": "Prohostings",
+      "original_title": "Prohostings",
+      "brief": "Prohostings",
+      "summary": "AI co-host for Airbnb and STR hosts, all on WhatsApp Discussion | Link"
+    },
+    {
+      "category": "tools",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "original_title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "brief": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "summary": "Article URL: https://github.com/day50-dev/unrefuse Comments URL: https://news.ycombinator.com/item?id=51001491 Points: 136 # Comments: 24"
+    },
+    {
+      "category": "research",
+      "source": "Google DeepMind 部落格",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "title": "Bringing real-time security oversight to AI agents",
+      "original_title": "Bringing real-time security oversight to AI agents",
+      "brief": "Bringing real-time security oversight to AI agents",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent."
+    },
+    {
+      "category": "research",
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "url": "https://arxiv.org/abs/2612.35527v1",
+      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "original_title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "brief": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading "
+    },
+    {
+      "category": "research",
+      "source": "arXiv 機器學習 (cs.LG)",
+      "url": "https://arxiv.org/abs/2612.36097v1",
+      "title": "CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders",
+      "original_title": "CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders",
+      "brief": "CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders",
+      "summary": "Poisoning attacks threaten sequential recommender systems by injecting malicious user profiles into training data to promote target items. Existing autoregressive methods train surrogate generators an"
+    },
+    {
+      "category": "research",
+      "source": "dair-ai Top AI Papers of the Week (December 14 - December 20) - 2026",
+      "url": "https://academy.dair.ai/papers/do-we-need-specialized-prompt-optimizers-anymore-a-prompt-harness-for-turning-co-2612.22663",
+      "title": "PS-Harness",
+      "original_title": "PS-Harness",
+      "brief": "PS-Harness",
+      "summary": "Automatic prompt optimization usually relies on search algorithms built specifically for instruction space. Researchers at Google ask whether an off-the-shelf coding agent, given only standard file an"
+    },
+    {
+      "category": "research",
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "url": "https://arxiv.org/abs/2612.35509v1",
+      "title": "Signals and Limits of Black-Box Text Watermark Detection",
+      "original_title": "Signals and Limits of Black-Box Text Watermark Detection",
+      "brief": "Signals and Limits of Black-Box Text Watermark Detection",
+      "summary": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors "
+    },
+    {
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "title": "heygen-com/hyperframes",
+      "original_title": "heygen-com/hyperframes",
+      "brief": "heygen-com/hyperframes",
+      "summary": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen."
+    },
+    {
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "title": "HKUDS/Vibe-Trading",
+      "original_title": "HKUDS/Vibe-Trading",
+      "brief": "HKUDS/Vibe-Trading",
+      "summary": "\"Vibe-Trading: Your Personal Trading Agent\""
+    },
+    {
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/ForeactLabs/OpenExecutive",
+      "title": "ForeactLabs/OpenExecutive",
+      "original_title": "ForeactLabs/OpenExecutive",
+      "brief": "ForeactLabs/OpenExecutive",
+      "summary": "AI-powered virtual executive team — a single coherent executive persona backed by 8 specialist agents (FastAPI + Next.js)."
+    },
+    {
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/walkinglabs/learn-harness-engineering",
+      "title": "walkinglabs/learn-harness-engineering",
+      "original_title": "walkinglabs/learn-harness-engineering",
+      "brief": "walkinglabs/learn-harness-engineering",
+      "summary": "Harness engineering beginner tutorial, from 0 to 1"
+    },
+    {
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/yifanfeng97/Hyper-Extract",
+      "title": "yifanfeng97/Hyper-Extract",
+      "original_title": "yifanfeng97/Hyper-Extract",
+      "brief": "yifanfeng97/Hyper-Extract",
+      "summary": "Hypergraph is more powerful. Transform unstructured text into structured knowledge with LLMs. Graphs, hypergraphs, and spatio-temporal extractions — with one command."
+    }
+  ],
+  "model": "fallback",
+  "date": "2026-12-23",
+  "warnings": [
+    "今天所有 AI 模型都無法使用，以下只列原文標題，沒有摘要。"
+  ],
+  "failed_sources": [
+    "VentureBeat AI",
+    "Hacker News 熱門 AI 討論"
+  ]
+}
