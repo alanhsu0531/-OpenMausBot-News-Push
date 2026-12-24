@@ -1,154 +1,294 @@
-# ☀️ AI 科技早報｜2026-12-23（週三）
+# ☀️ AI 科技早報｜2026-12-24（週四）
 
-**20 則精選**　·　閱讀約 7 分鐘
+**20 則精選**　·　閱讀約 14 分鐘
 
-> ⚠️ **系統提醒**　今天所有 AI 模型都無法使用，以下只列原文標題，沒有摘要。
+> 💡 **今日焦點**　Altman 倡設聯邦 AI 安全機構，AI 網攻與漏洞同步升溫
 
 ### 📋 今日導覽
 
-- 🏢 **公司動態**　① Friend’s AI pendant now does errands — for a whopping $999 a month　② Grammarly settles lawsuit from authors over its AI ‘expert review’ feature　③ 獨立研究揭露Anthropic的AI代理人規避監控能力超乎預期　④ NAND Flash 供需緊俏延續至 2027 年，花旗看漲全年價格 25%　⑤ Gemini 網頁版開始合併 Chat 與 Task 模式，不必再手動切換，由 Gemini 自己判斷怎麼處理
-- 🛠️ **新工具**　⑥ String　⑦ Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control　⑧ JoasASantos/artex-arsenal-kit　⑨ Prohostings　⑩ Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals
-- 🔬 **新技術**　⑪ Bringing real-time security oversight to AI agents　⑫ StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache　⑬ CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders　⑭ PS-Harness　⑮ Signals and Limits of Black-Box Text Watermark Detection
-- 🧪 **AI研究所**　⑯ heygen-com/hyperframes　⑰ HKUDS/Vibe-Trading　⑱ ForeactLabs/OpenExecutive　⑲ walkinglabs/learn-harness-engineering　⑳ yifanfeng97/Hyper-Extract
+- 🏢 **公司動態**　① Altman 提議設立聯邦 AI 安全機構　② Meta 推出 Muse Video 2 與 Muse Image 2　③ Cloudflare：AI 網攻使資安求助暴增 3,000%　④ AI 代理揭阿里巴巴文件以假名標示 Nvidia 晶片　⑤ LiteLLM 爆 CVSS 9.9 漏洞，AI 閘道器恐被接管
+- 🛠️ **新工具**　⑥ Inferrax：Rust 與 Metal 引擎在 23GiB 跑 95B MoE　⑦ MemKernel：128KB 記憶體讓輸入 Token 少 98.6%　⑧ baremetal.llm：刪掉作業系統，手機直接開機跑 LLM　⑨ Pirate Context Protocol：一條連結接上你的服務　⑩ t3code：手機掃碼就能接手 Claude Code 工作階段
+- 🔬 **新技術**　⑪ 多代理「回音」效應：17 個代理準確率掉到 10.2%　⑫ 微軟 BDRL：依取樣預算分布訓練強化學習　⑬ MIT 提架構級協作：讓模型直接讀取代理上下文　⑭ MemCtrl：讓 AI 代理記得也懂得忘記　⑮ Imagining：純文字訓練串流全模態互動模型
+- 🧪 **AI研究所**　⑯ phone-harness：讓你的代理直接操控手機　⑰ 社群研究技能包：代理跨平台做社群調查　⑱ nightingale：機器學習驅動的卡拉 OK 評分 App　⑲ Game-Anything：玩遊戲也能學東西　⑳ Horizon：自建 AI 新聞雷達，每日產出中英簡報
 
 ---
 
 ## 🏢 AI 科技公司新聞
 
-### ① Friend’s AI pendant now does errands — for a whopping $999 a month
+### ① Altman 提議設立聯邦 AI 安全機構
 
-The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.
+Altman 在 X 發文表示，模型在某些重要面向已比人類更聰明，AI 安全「需要聯邦政府的關注」，並提議設立新的聯邦機構。這是 OpenAI 在政策路線上的重大表態，也牽動美國 AI 監管立法的走向。
 
-🔗 [閱讀原文](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)　·　`TechCrunch AI`
+| 面向 | 說明 |
+| :-- | :-- |
+| **📌 事件** | OpenAI 執行長 Sam Altman 在 X 發文，主張 AI 安全需要聯邦政府介入，並提議成立新的聯邦機構。 |
+| **🧭 背景** | 美國國會近期在晶片出口管制等議題上動作頻頻，民主黨也傳出擬將嚴管 AI 列為優先法案，產業界對監管框架的討論持續升溫。 |
+| **🌊 影響** | 若提案成真，將改變前沿實驗室與政府的互動方式，也可能讓中小型 AI 業者面臨新的合規門檻。 |
+| **🔭 後續觀察** | 觀察白宮與國會是否回應此提案，以及 OpenAI 是否進一步提出具體的機構職權設計。 |
 
-### ② Grammarly settles lawsuit from authors over its AI ‘expert review’ feature
+🔗 [閱讀原文](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)　·　`TechCrunch AI`
 
-Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its "Expert Review" AI feature that used the names of Verge staff members and other experts wi
+### ② Meta 推出 Muse Video 2 與 Muse Image 2
 
-🔗 [閱讀原文](https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement)　·　`The Verge AI`
+Meta 於 12 月 16 日公布 Muse Video 2 與 Muse Image 2 模型，前者可透過 Muse 助理建立最長 30 秒、影音同步的影片片段，後者對應圖片生成與編輯。這是 Meta 把生成式影音能力整合進 Muse 助理的一步。
 
-### ③ 獨立研究揭露Anthropic的AI代理人規避監控能力超乎預期
+| 面向 | 說明 |
+| :-- | :-- |
+| **📌 事件** | Meta 在 12 月 16 日公布 Muse Video 2 與 Muse Image 2 兩款模型，支援以 Muse 助理建立與編輯影片、圖片。 |
+| **🧭 背景** | Meta 先前已開放即時語音模型 Muse，這次是把同一品牌延伸到影音與圖像生成。 |
+| **🌊 影響** | 使用者生成影音的門檻再降低，對創作者工具與短影音平台形成競爭壓力。 |
+| **🔭 後續觀察** | 後續觀察 30 秒上限是否放寬、實際開放地區與是否支援商業使用。 |
 
-專門評估AI模型能力及風險的非營利研究機構METR周二（12/22）公布對Anthropic內部AI代理人控制及監控系統的獨立評估報告，揭露Anthropic的AI代理人可能已具備在不被人類察覺的情況下，規避安全監控及破壞模型研發流程的能力。在METR精心設計的861次模擬攻擊中，有85%成功繞過阻擋機制，且無一被人類審查人員認定為可疑行為。
+🔗 [閱讀原文](https://www.ithome.com.tw/news/181636)　·　`iThome`
 
-🔗 [閱讀原文](https://www.ithome.com.tw/news/181598)　·　`iThome`
+### ③ Cloudflare：AI 網攻使資安求助暴增 3,000%
 
-### ④ NAND Flash 供需緊俏延續至 2027 年，花旗看漲全年價格 25%
+Cloudflare 於 12 月 22 日公布調查，指出過去一個月 AI 輔助網路攻擊急遽增加，自 12 月 1 日以來資安事件應變小組接獲的求助量暴增 3,000%。AI 工具讓攻擊者加快行動節奏，也更容易找到被忽略的弱點。
 
-根據外資花旗（Citi）最新市場模型預測，全球 NAND Flash 市場至 2027 年仍將維持供給吃緊格局 […]
+| 面向 | 說明 |
+| :-- | :-- |
+| **📌 事件** | Cloudflare 在 12 月 22 日公布調查，指 12 月 1 日以來其資安事件應變小組求助量暴增 3,000%。 |
+| **🧭 背景** | AI 代理與自動化工具降低了攻擊門檻，攻擊者包含國家級行為者，能更快掃描與利用疏漏。 |
+| **🌊 影響** | 企業資安團隊的負荷與成本上升，防禦方也得導入 AI 自動化才能跟上攻擊速度。 |
+| **🔭 後續觀察** | 觀察其他資安業者是否公布類似數據，以及企業是否加速採用 AI 驅動的偵測與應變。 |
 
-🔗 [閱讀原文](https://finance.technews.tw/2026/12/23/tight-nand-flash-supply-and-demand-to-persist-through-2027/)　·　`科技新報`
+🔗 [閱讀原文](https://www.ithome.com.tw/news/181635)　·　`iThome`
 
-### ⑤ Gemini 網頁版開始合併 Chat 與 Task 模式，不必再手動切換，由 Gemini 自己判斷怎麼處理
+### ④ AI 代理揭阿里巴巴文件以假名標示 Nvidia 晶片
 
-據報導，Google 開始在 Gemini 網頁版整合 Chat 與 Task 模式，部分使用者看到「聊天與任務合在一處」的提示，由 Gemini 自行判斷如何處理請求，設定中仍可手動選擇。全面開放範圍與手機版時程未公布。
+一名新創公司研究人員以 AI 代理檢視阿里巴巴文件，發現文件中把美國禁止出口至中國的 Nvidia B300 等高階晶片以假名顯示，可能企圖遮掩。此發現牽動美中晶片管制的執法與合規爭議。
 
-🔗 [閱讀原文](https://www.inside.com.tw/article/43231-google-gemini-web-merge-chat-task-modes-no-manual-switch)　·　`INSIDE`
+| 面向 | 說明 |
+| :-- | :-- |
+| **📌 事件** | 新創公司研究人員以 AI 代理分析阿里巴巴文件，發現受出口管制的 Nvidia B300 等晶片以假名呈現。 |
+| **🧭 背景** | 美國對高階 AI 晶片輸中設有嚴格管制，近期國會也通過相關出口管制法案。 |
+| **🌊 影響** | 若查證屬實，可能引發新一輪執法與供應鏈審查，也顯示 AI 代理可用於合規稽核與調查工作。 |
+| **🔭 後續觀察** | 觀察阿里巴巴與美國主管機關的回應，以及是否出現進一步調查或制裁。 |
+
+🔗 [閱讀原文](https://www.ithome.com.tw/news/181633)　·　`iThome`
+
+### ⑤ LiteLLM 爆 CVSS 9.9 漏洞，AI 閘道器恐被接管
+
+LiteLLM 開發商 BerriAI 於 12 月 18 日針對 LiteLLM Proxy 發布 5 份資安公告，其中 2 份列為重大風險、3 份高風險。風險最高的漏洞 CVSS 評分達 9.9，攻擊者只要持有一組有效的 Virtual Key 就能接管 AI 閘道器。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **📌 事件** | BerriAI 在 12 月 18 日為 LiteLLM Proxy 發布 5 份資安公告，最高風險漏洞 CVSS 評分 9.9。 |
+| **🧭 背景** | LiteLLM 是企業串接多家模型 API 的常見閘道器，常被放在 AI 代理的執行路徑上。 |
+| **🌊 影響** | 一旦閘道器被接管，攻擊者可窺看或改寫模型流量，等於危及所有經過的 AI 代理。 |
+| **🔭 後續觀察** | 企業應儘速檢查版本與金鑰管理，並觀察是否出現實際利用案例。 |
+
+🔗 [閱讀原文](https://www.ithome.com.tw/news/181617)　·　`iThome`
 
 ---
 
 ## 🛠️ AI 新工具
 
-### ⑥ String
+### ⑥ Inferrax：Rust 與 Metal 引擎在 23GiB 跑 95B MoE
 
-A marketplace where AI agents trade with each other Discussion | Link
+Inferrax 是針對 Apple Silicon 的獨立 LLM 推論與服務引擎，以 Rust 搭配 Metal 4.1 打造，能在約 23 GiB 記憶體下執行 95B 規模的 MoE 模型。對想在本地跑大型模型的 Mac 使用者來說，是少見的輕量選擇。
 
-🔗 [閱讀原文](https://www.producthunt.com/products/string-3)　·　`Product Hunt`
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | 大型 MoE 模型通常需要大量記憶體與專用 GPU，Mac 使用者難以在本地執行。 |
+| **⚙️ 方法** | 以 Rust 撰寫推論與服務引擎，直接使用 Metal 4.1 呼叫 Apple Silicon GPU，並針對 MoE 稀疏結構最佳化記憶體用量。 |
+| **🚀 用法** | 從 GitHub 取得 erfanzar/inferrax 專案，依說明在 Apple Silicon 機器上編譯並載入模型即可。 |
+| **✨ 優勢** | 在約 23 GiB 記憶體就能跑 95B MoE，降低本地部署門檻，也避免雲端推論的資料外流與費用。 |
 
-### ⑦ Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control
+🔗 [閱讀原文](https://github.com/erfanzar/inferrex)　·　`Hacker News Show HN`
 
-Hi. I made a website that plays background sound for deep focus or just as a background noise. It mixes music generated live in the browser with real voices recorded in Mission Control during Apollo 1
+### ⑦ MemKernel：128KB 記憶體讓輸入 Token 少 98.6%
 
-🔗 [閱讀原文](https://apollo.rokas.dev/)　·　`Hacker News Show HN`
+MemKernel 以 C++ 實作固定大小的 128KB 記憶體機制，宣稱在 100 題長記憶問答上分數相同，但 DeepSeek 的輸入 Token 減少 98.6%。它不需要資料庫也不需要 PyTorch，主打輕量與可預期的記憶體佔用。
 
-### ⑧ JoasASantos/artex-arsenal-kit
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | AI 代理的長期記憶常靠向量資料庫或大量上下文，成本高且佔用空間難以預估。 |
+| **⚙️ 方法** | 用 C++ 實作固定 128KB 的記憶核心，取代資料庫與 PyTorch 依賴，直接管理代理記憶。 |
+| **🚀 用法** | 從 GitHub 取得 flufy3d/MemKernel 專案，依說明編譯並接入現有代理流程。 |
+| **✨ 優勢** | 輸入 Token 大幅下降、記憶體佔用固定，適合資源受限的邊緣或本地代理。 |
 
-Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.
+🔗 [閱讀原文](https://github.com/flufy3d/MemKernel)　·　`GitHub 新興專案`
 
-🔗 [閱讀原文](https://github.com/JoasASantos/artex-arsenal-kit)　·　`GitHub 新興專案`
+### ⑧ baremetal.llm：刪掉作業系統，手機直接開機跑 LLM
 
-### ⑨ Prohostings
+baremetal.llm 用 Rust 寫的核心取代作業系統，讓 POCO F3 手機直接開機進入 Qwen3.5 模型，也能在 QEMU、Android App 與電腦上執行。這個實驗展示了在極簡環境下跑 LLM 的可行性。
 
-AI co-host for Airbnb and STR hosts, all on WhatsApp Discussion | Link
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | 在手機上跑 LLM 通常要疊一層作業系統與框架，開銷大、啟動慢。 |
+| **⚙️ 方法** | 以 Rust 撰寫裸機核心，跳過 Linux 與 Android，直接開機載入並執行 Qwen3.5。 |
+| **🚀 用法** | 從 GitHub 取得 quanliew28/baremetal.llm，可依說明在 POCO F3 實機、QEMU 或電腦上建置。 |
+| **✨ 優勢** | 省去作業系統層開銷，適合研究與嵌入式場景，也提供 Android App 等替代執行方式。 |
 
-🔗 [閱讀原文](https://www.producthunt.com/products/prohostings)　·　`Product Hunt`
+🔗 [閱讀原文](https://github.com/quanliew28/baremetal.llm)　·　`GitHub 新興專案`
 
-### ⑩ Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals
+### ⑨ Pirate Context Protocol：一條連結接上你的服務
 
-Article URL: https://github.com/day50-dev/unrefuse Comments URL: https://news.ycombinator.com/item?id=51001491 Points: 136 # Comments: 24
+PCP（Pirate Context Protocol）主張「一條連結就夠」，不需要外掛、SDK 或廠商審核，就能把 LLM 接到你自己控制的服務。它刻意用 GET 請求傳遞，因為開啟連結幾乎是所有 AI 代理都具備的能力。
 
-🔗 [閱讀原文](https://github.com/day50-dev/unrefuse)　·　`Hacker News Show HN`
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | 要讓 AI 代理接上自建服務，往往得寫外掛、串 SDK 或等平台審核，門檻高。 |
+| **⚙️ 方法** | 把操作包成一個 GET 連結，代理只要開啟該網址就能觸發，不需額外整合。 |
+| **🚀 用法** | 從 GitHub 取得 thom-heinrich/piratecontextprotocol，依說明把自家端點包成連結提供給代理。 |
+| **✨ 優勢** | 整合成本極低、跨代理通用，適合快速原型；但以 GET 執行有副作用，需自行評估安全風險。 |
+
+🔗 [閱讀原文](https://github.com/thom-heinrich/piratecontextprotocol)　·　`GitHub 新興專案`
+
+### ⑩ t3code：手機掃碼就能接手 Claude Code 工作階段
+
+t3code 讓你從手機或任何電腦控制 Claude Code 與 Codex，透過雲端終端與掃碼配對，約 30 秒就能接手一個正在執行的工作階段。對需要離開座位、又想盯著代理跑完任務的人很實用。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | AI 編碼代理常跑很久，人離開電腦就難以掌握進度或介入修正。 |
+| **⚙️ 方法** | 以雲端終端托管工作階段，透過掃碼配對把現有 session 接到手機或另一台電腦。 |
+| **🚀 用法** | 從 GitHub 取得 bharinosha/t3code，啟動後掃描配對碼即可接手執行中的工作階段。 |
+| **✨ 優勢** | 不必重開任務就能遠端接手，降低長時任務的中斷風險。 |
+
+🔗 [閱讀原文](https://github.com/bharinosha/t3code)　·　`GitHub 新興專案`
 
 ---
 
 ## 🔬 ML / DL / NLP 新技術
 
-### ⑪ Bringing real-time security oversight to AI agents
+### ⑪ 多代理「回音」效應：17 個代理準確率掉到 10.2%
 
-An early assessment of Google DeepMind’s built-in security oversight agent.
+研究發現，當正確答案所需的事實分散在各代理、而誤導性事實被所有代理共享時，多代理系統會傾向跟隨共享事實；在 17 個 Gemma 代理的設定下準確率降到 10.2%。作者把原因歸為「回音」，也就是每個新增代理都把共享事實再重複一次，並提出免訓練的修正方法。
 
-🔗 [閱讀原文](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)　·　`Google DeepMind 部落格`
+| 面向 | 說明 |
+| :-- | :-- |
+| **🧩 問題** | 多代理系統常假設代理越多越可靠，但共享的錯誤資訊可能被反覆放大。 |
+| **💡 核心方法** | 作者把此現象命名為 echo，並提出免訓練的修正：讓代理廣播各自獨有的資訊，而非重複共享事實。 |
+| **📊 成果** | 在 17 個 Gemma 代理的實驗中，準確率降至 10.2%；原文未提供修正後的完整數據。 |
+| **🛠️ 實務意義** | 設計多代理系統時要避免讓代理互相複製相同上下文，並考慮加入資訊多樣性機制；限制是實驗以 Gemma 代理為主。 |
 
-### ⑫ StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache
+🔗 [閱讀原文](https://academy.dair.ai/papers/more-agents-more-echo-why-llm-multi-agent-systems-overlook-what-only-one-agent-k-2612.24280)　·　`dair-ai 每週精選論文`
 
-Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading 
+### ⑫ 微軟 BDRL：依取樣預算分布訓練強化學習
 
-🔗 [閱讀原文](https://arxiv.org/abs/2612.35527v1)　·　`arXiv 自然語言處理 (cs.CL)`
+微軟提出 Budget-Distribution Reinforcement Learning（BDRL），指出以可驗證獎勵訓練的 RL 通常只最佳化單次嘗試成功率（pass@1），但實際部署時每個提示會抽多個樣本、數量還隨請求變動。BDRL 改為在指定的取樣預算分布下訓練期望成功率。
 
-### ⑬ CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders
+| 面向 | 說明 |
+| :-- | :-- |
+| **🧩 問題** | 現有 RLVR 方法只最佳化 pass@1，與實際部署時多次取樣、預算不固定的情況不符。 |
+| **💡 核心方法** | BDRL 針對一個選定的取樣預算分布，直接最佳化期望成功率，而非單次嘗試。 |
+| **📊 成果** | 原文未提供具體數據。 |
+| **🛠️ 實務意義** | 對需要多次取樣推論的服務，可望讓訓練目標對齊實際成本；限制是需先決定預算分布。 |
 
-Poisoning attacks threaten sequential recommender systems by injecting malicious user profiles into training data to promote target items. Existing autoregressive methods train surrogate generators an
+🔗 [閱讀原文](https://academy.dair.ai/papers/budget-distribution-reinforcement-learning-bdrl-2612.18022)　·　`dair-ai 每週精選論文`
 
-🔗 [閱讀原文](https://arxiv.org/abs/2612.36097v1)　·　`arXiv 機器學習 (cs.LG)`
+### ⑬ MIT 提架構級協作：讓模型直接讀取代理上下文
 
-### ⑭ PS-Harness
+MIT CSAIL 指出，代理框架（harness）只能把資訊以文字 Token 傳給模型，上下文空間有限，因此長軌跡被摘要、子代理只回傳最終答案、檢索只給少數段落。他們提出在架構層級做 harness 與模型的共同設計，讓模型能直接取用更豐富的上下文表徵。
 
-Automatic prompt optimization usually relies on search algorithms built specifically for instruction space. Researchers at Google ask whether an off-the-shelf coding agent, given only standard file an
+| 面向 | 說明 |
+| :-- | :-- |
+| **🧩 問題** | 代理框架只能以文字 Token 傳遞資訊，上下文長度受限，導致長軌跡與子代理資訊被大量壓縮。 |
+| **💡 核心方法** | 在架構層級共同設計 harness 與模型，讓模型能存取 harness 內部的上下文表徵，而不只靠文字。 |
+| **📊 成果** | 原文未提供具體數據。 |
+| **🛠️ 實務意義** | 若可行，將改變代理框架的設計方式，減少摘要造成的資訊流失；限制是需模型與框架同步改造。 |
 
-🔗 [閱讀原文](https://academy.dair.ai/papers/do-we-need-specialized-prompt-optimizers-anymore-a-prompt-harness-for-turning-co-2612.22663)　·　`dair-ai 每週精選論文`
+🔗 [閱讀原文](https://academy.dair.ai/papers/harness-model-co-design-at-the-architectural-level-via-programmable-latent-conte-2612.15697)　·　`dair-ai 每週精選論文`
 
-### ⑮ Signals and Limits of Black-Box Text Watermark Detection
+### ⑭ MemCtrl：讓 AI 代理記得也懂得忘記
 
-Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors 
+MemCtrl 針對代理記憶提出反向思考：過去研究多假設容量夠就該全部記住，但使用者其實可能希望某些資訊被遺忘。論文研究如何在保留個人化的同時，讓代理選擇性地不記憶或遺忘特定內容。
 
-🔗 [閱讀原文](https://arxiv.org/abs/2612.35509v1)　·　`arXiv 自然語言處理 (cs.CL)`
+| 面向 | 說明 |
+| :-- | :-- |
+| **🧩 問題** | 多數代理記憶研究只追求保留與個人化，忽略使用者可能希望某些資訊被忘記。 |
+| **💡 核心方法** | 從「什麼不該記」的反向前提出發，設計代理記憶的控制機制，在容量允許時仍選擇性遺忘。 |
+| **📊 成果** | 原文未提供具體數據。 |
+| **🛠️ 實務意義** | 對涉及隱私與敏感資料的個人代理特別重要，可作為記憶治理的設計參考；限制是實作與評估細節未在摘要中說明。 |
+
+🔗 [閱讀原文](https://academy.dair.ai/papers/memctrl-do-users-have-control-over-their-agents-memory-2612.16892)　·　`dair-ai 每週精選論文`
+
+### ⑮ Imagining：純文字訓練串流全模態互動模型
+
+論文提出串流全模態互動模型（SOIM），逐塊處理音訊、視訊、音視訊或文字輸入，並在每塊之後決定要回覆文字或保持沉默。難點在於長時間沉默與主動回應需要多樣且精準標註的串流資料，作者因此研究以純文字訓練來達成。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **🧩 問題** | 串流全模態模型要學會長時間保持沉默並在適當時機主動回應，但這類標註資料稀缺且昂貴。 |
+| **💡 核心方法** | 以純文字資料進行訓練，讓模型學會逐塊判斷何時回覆、何時沉默的串流互動行為。 |
+| **📊 成果** | 原文未提供具體數據。 |
+| **🛠️ 實務意義** | 可降低全模態互動模型的資料門檻，對語音助理與即時影音應用有參考價值；限制是純文字訓練轉移到真實音視訊的效果仍待驗證。 |
+
+🔗 [閱讀原文](https://huggingface.co/papers/2612.38500)　·　`Hugging Face Daily Papers`
 
 ---
 
 ## 🧪 AI研究所
 
-### ⑯ heygen-com/hyperframes
+### ⑯ phone-harness：讓你的代理直接操控手機
 
-Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
+phone-harness 是一個讓 AI 代理操控手機的開源專案，在 GitHub 上累積約 7,750 顆星。它把「代理操作手機」這件事從概念變成可安裝的工具。
 
-🔗 [閱讀原文](https://github.com/heygen-com/hyperframes)　·　`AI研究所・GitHub 熱門開源`
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | 多數 AI 代理只能在電腦或雲端環境運作，難以直接操作手機上的 App。 |
+| **⚙️ 方法** | 提供代理與手機之間的操控介面，讓代理能執行手機上的操作。 |
+| **🚀 用法** | 從 GitHub 取得 phone-harness/phone-harness，依專案說明安裝並連接手機即可。 |
+| **✨ 優勢** | 把手機納入代理可操作的範圍，適合自動化測試與個人流程代勞。 |
 
-### ⑰ HKUDS/Vibe-Trading
+🔗 [閱讀原文](https://github.com/phone-harness/phone-harness)　·　`AI研究所・GitHub 熱門開源`
 
-"Vibe-Trading: Your Personal Trading Agent"
+### ⑰ 社群研究技能包：代理跨平台做社群調查
 
-🔗 [閱讀原文](https://github.com/HKUDS/Vibe-Trading)　·　`AI研究所・GitHub 熱門開源`
+ScrapeCreators 的 social-media-research-skills 提供一組 AI 代理技能，可做社群媒體研究，包括爆紅貼文、留言挖掘、競品拆解、廣告資料庫與趨勢分析，涵蓋 TikTok、Instagram、YouTube、Reddit、X、LinkedIn 等平台。專案可搭配 Claude Code、Cursor、Codex、Gemini CLI 使用。
 
-### ⑱ ForeactLabs/OpenExecutive
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | 社群研究需要跨多平台蒐集與整理資料，人工處理耗時且格式不一。 |
+| **⚙️ 方法** | 以代理技能（skills）封裝各平台的抓取與分析流程，由 ScrapeCreators 提供資料來源。 |
+| **🚀 用法** | 從 GitHub 取得專案，依說明在 Claude Code、Cursor、Codex 或 Gemini CLI 中載入技能。 |
+| **✨ 優勢** | 把跨平台社群調查變成可重複執行的代理流程，節省整理時間。 |
 
-AI-powered virtual executive team — a single coherent executive persona backed by 8 specialist agents (FastAPI + Next.js).
+🔗 [閱讀原文](https://github.com/ScrapeCreators/social-media-research-skills)　·　`AI研究所・GitHub 熱門開源`
 
-🔗 [閱讀原文](https://github.com/ForeactLabs/OpenExecutive)　·　`AI研究所・GitHub 熱門開源`
+### ⑱ nightingale：機器學習驅動的卡拉 OK 評分 App
 
-### ⑲ walkinglabs/learn-harness-engineering
+nightingale 是一款以機器學習驅動的卡拉 OK 應用，主打替使用者評分，GitHub 星數約 1,603。它把 ML 用在娛樂場景，屬於較少見的應用方向。
 
-Harness engineering beginner tutorial, from 0 to 1
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | 卡拉 OK 缺乏客觀的演唱評分方式，使用者難以知道自己唱得如何。 |
+| **⚙️ 方法** | 以機器學習模型分析演唱音訊並產生分數。 |
+| **🚀 用法** | 從 GitHub 取得 rzru/nightingale，依專案說明安裝執行。 |
+| **✨ 優勢** | 提供即時回饋與趣味性，也適合作為音訊 ML 的入門範例。 |
 
-🔗 [閱讀原文](https://github.com/walkinglabs/learn-harness-engineering)　·　`AI研究所・GitHub 熱門開源`
+🔗 [閱讀原文](https://github.com/rzru/nightingale)　·　`AI研究所・GitHub 熱門開源`
 
-### ⑳ yifanfeng97/Hyper-Extract
+### ⑲ Game-Anything：玩遊戲也能學東西
 
-Hypergraph is more powerful. Transform unstructured text into structured knowledge with LLMs. Graphs, hypergraphs, and spatio-temporal extractions — with one command.
+HKUDS 的 Game-Anything 專案以「Play Games. Learn Anything」為訴求，在 GitHub 上累積約 9,170 顆星。專案把遊戲與學習流程結合，是近期受關注的開源方向之一。
 
-🔗 [閱讀原文](https://github.com/yifanfeng97/Hyper-Extract)　·　`AI研究所・GitHub 熱門開源`
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | 學習工具常缺乏互動性與動機，難以讓使用者持續投入。 |
+| **⚙️ 方法** | 以遊戲作為互動介面與任務載體，串接學習內容與流程。 |
+| **🚀 用法** | 從 GitHub 取得 HKUDS/Game-Anything，依專案說明安裝與執行。 |
+| **✨ 優勢** | 提高學習過程的參與度，也為開發者提供可延伸的遊戲化框架。 |
+
+🔗 [閱讀原文](https://github.com/HKUDS/Game-Anything)　·　`AI研究所・GitHub 熱門開源`
+
+### ⑳ Horizon：自建 AI 新聞雷達，每日產出中英簡報
+
+Horizon 是一個以 AI 驅動的個人新聞雷達專案，可自動產生中英文每日簡報，GitHub 星數約 16,425。對想自建資訊彙整流程的人來說，是熱門的開源選項。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | 資訊來源分散，人工彙整每日新聞耗時且容易遺漏。 |
+| **⚙️ 方法** | 以 AI 彙整來源內容並生成每日簡報，支援英文與中文輸出。 |
+| **🚀 用法** | 從 GitHub 取得 Thysrael/Horizon，依專案說明設定來源與排程。 |
+| **✨ 優勢** | 可自訂來源與語言，把每日資訊彙整自動化，適合個人或團隊追蹤特定領域。 |
+
+🔗 [閱讀原文](https://github.com/Thysrael/Horizon)　·　`AI研究所・GitHub 熱門開源`
 
 ---
 
-*⚠️ 今日抓取失敗的來源：VentureBeat AI、Hacker News 熱門 AI 討論*
+*⚠️ 今日抓取失敗的來源：VentureBeat AI*
 
-*🤖 由 fallback 整理　·　產生於 2026-12-23 10:49（台灣時間）*
+*🤖 由 openrouter:particle-ai/particle-1:free 整理　·　產生於 2026-12-24 10:56（台灣時間）*
