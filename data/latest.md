@@ -1,294 +1,294 @@
-# ☀️ AI 科技早報｜2026-12-27（週日）
+# ☀️ AI 科技早報｜2026-12-28（週一）
 
-**20 則精選**　·　閱讀約 17 分鐘
+**20 則精選**　·　閱讀約 13 分鐘
 
-> 💡 **今日焦點**　AI 代理安全與記憶工具爆發，硬體軍備與出口管制同步升溫
+> 💡 **今日焦點**　AI 安全政策連環收緊：破密防護、晶片管制與 agent 治理成今日焦點
 
 ### 📋 今日導覽
 
-- 🏢 **公司動態**　① 北韓駭客以 AI 社交工程鎖定幣安員工　② SK 海力士提前量產 HBM4E　③ Google Cloud 開源 Knowledge Compiler 打造代理本機記憶　④ 馬斯克揭 xAI 自研 C/C++ 架構 3.6 兆參數訓練縮至 20 天　⑤ 美國史上最嚴晶片出口新法過關
-- 🛠️ **新工具**　⑥ blood-browser：單檔案 headless 瀏覽器　⑦ TerpPilot：用說的讓 Windows PC 做事　⑧ HachiMic 本地 AI 聲音工作室　⑨ agentaudit：開 repo 前先掃安全　⑩ Open Maker：文字轉 CAD 免費開源
-- 🔬 **新技術**　⑪ CORE Alignment：邊學邊控哪些策略寫入權重　⑫ 審計 LLM 決策模型的偏見　⑬ 跨載體組合攻擊：pluggable agent harness 新威脅　⑭ CDLM-Solver 16 步生成千 token　⑮ MurdokuBench 配對謎題評測多模態推理
-- 🧪 **AI研究所**　⑯ Agent-Reach：給 AI agent 一雙看網路的眼睛　⑰ awesome-opensource-ai 每日開源精選　⑱ hypit：AI agent 一條指令複製爆紅影片　⑲ DeepSeek-Reasonix 可靠 coding agent　⑳ failproofai：agent harness 可觀測與政策執行
+- 🏢 **公司動態**　① 川普警告晶片出口法案恐讓攻台「無可避免」　② Google 跟進禁止 Gemini 破解主流密碼學　③ 中國 50 家支付系統遭 AI 入侵盜轉　④ 輝達收購 Hugging Face 成前沿 AI 關鍵拼圖　⑤ DeepSeek 等中國 AI 加速轉向華為晶片
+- 🛠️ **新工具**　⑥ OpenPersonGS：單張照片生成 3D 人像　⑦ Codemon：macOS 選單列監控 coding agent　⑧ dardo：用說的操控 Mac，開源替代 Skydive　⑨ REVA：自架逆向工程工作台　⑩ gemini-web-bridge：把 Gemini Web 接進 CLI agent
+- 🔬 **新技術**　⑪ DeepMind 四實驗：LLM 心智歸因左右道德判斷　⑫ AnchorOpt：agent harness 決策點植入小控制器　⑬ coding agent 記憶壞紀錄：last-place 規則保淨損失有界　⑭ CS-IF：揪出雙語混用時的指令遵循失敗　⑮ LLM 審稿人偏愛 LLM 改寫的論文？
+- 🧪 **AI研究所**　⑯ forge-neo-remi：更快免 Gradio 的 AI 影像工作台　⑰ Scenario Blender 外掛：AI 素材直進視埠　⑱ inkos：小說劇本互動遊戲的故事 AI agent　⑲ dramaclaw：劇本到成片一條龍 AIGC 引擎　⑳ ai-job-search：自己機器上跑的 AI 求職框架
 
 ---
 
 ## 🏢 AI 科技公司新聞
 
-### ① 北韓駭客以 AI 社交工程鎖定幣安員工
+### ① 川普警告晶片出口法案恐讓攻台「無可避免」
 
-據 TechCrunch AI 報導，北韓駭客 reportedly 以 AI 與社交工程發動加密貨幣攻擊；在幣安今秋 63 億美元駭客事件（導致幣安暫停提款數天）之前，已入侵至少五名幣安員工的電腦。這顯示國家級攻擊手法正從惡意軟體轉向人機結合的社交工程。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **📌 事件** | 據 TechCrunch AI 報導，北韓駭客 reportedly 以 AI 與社交工程發動加密貨幣攻擊；在幣安今秋 63 億美元駭客事件導致暫停提款數天之前，已入侵至少五名幣安員工的電腦。 |
-| **🧭 背景** | 北韓加密貨幣竊案過往以惡意軟體與 Lazarus 等駭客集團聞名，如今手法轉向 AI 輔助的社交工程，鎖定交易所內部人員。 |
-| **🌊 影響** | 交易所員工端點成為攻擊破口，幣安遭竊後暫停提款數天已直接衝擊用戶與市場信心，其他交易所勢必重新檢視內部資安。 |
-| **🔭 後續觀察** | 值得注意交易所是否強化員工社交工程防禦與 AI 偵測，以及北韓手法是否擴散到其他加密平台與金融機構。 |
-
-🔗 [閱讀原文](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)　·　`TechCrunch AI`
-
-### ② SK 海力士提前量產 HBM4E
-
-隨著 AI 晶片大廠加速推進新一代運算平台，高頻寬記憶體（HBM）市場競爭進入新階段，SK 海力士今日宣布提前量產 HBM4E。此舉將使韓系記憶體雙雄的競爭進一步升溫。
+據報以川普名義發出的訊息警告國會共和黨人，新的晶片出口管制「最終可能 literally 引發第三次世界大戰」，並使攻擊台灣變得「無可避免」。該法案上週獲聯邦眾議院一致通過，被視為美國史上最嚴格的晶片出口法，對台灣半導體供應鏈與台海局勢影響深遠。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **📌 事件** | SK 海力士今日宣布提前量產 HBM4E，搶進新一代 AI 運算平台的記憶體供應。 |
-| **🧭 背景** | AI 晶片大廠加速推進新一代運算平台，HBM 市場競爭進入新階段，韓系記憶體雙雄（SK 海力士與三星）正爭奪供貨地位。 |
-| **🌊 影響** | 提前量產可望率先卡位 AI 晶片大廠的新平台訂單，對競爭對手的市占與議價能力形成壓力。 |
-| **🔭 後續觀察** | 後續值得關注三星的對應進度、HBM4E 放量時程，以及對記憶體報價與 AI 伺服器供應鏈的連動效應。 |
+| **📌 事件** | 以川普名義發出的訊息警告共和黨國會議員，晶片出口管制法案可能引發世界大戰、使攻台無可避免。 |
+| **🧭 背景** | 該法案上週獲聯邦眾議院一致通過，是美國史上最嚴晶片出口新法，先前已報導過關。 |
+| **🌊 影響** | 台海風險與半導體供應鏈成為焦點，晶片業者面臨更嚴出口管制的不確定性。 |
+| **🔭 後續觀察** | 後續觀察法案實際生效與執行方式，以及台灣業者與盟國的因應動作。 |
 
-🔗 [閱讀原文](https://finance.technews.tw/2026/12/27/skhynix-hbm4e/)　·　`科技新報`
+🔗 [閱讀原文](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)　·　`TechCrunch AI`
 
-### ③ Google Cloud 開源 Knowledge Compiler 打造代理本機記憶
+### ② Google 跟進禁止 Gemini 破解主流密碼學
 
-Google Cloud 在 GitHub 開源 Knowledge Compiler，把 PDF、Office 文件、網頁與對話紀錄整理成本機 Markdown 知識庫，讓 AI 程式代理人換了對話也能讀回先前的工作脈絡，並內建 3D 知識圖譜檢視器。AI 代理「失憶」問題出現新的開源解方。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **📌 事件** | Google Cloud 在 GitHub 開源 Knowledge Compiler，替 Claude Code 與 Gemini CLI 等 AI 代理人建立本機長期記憶庫。 |
-| **🧭 背景** | AI 程式代理人換了對話就失去先前脈絡，文件與對話紀錄散落各處，長期記憶一直是代理落地的痛點。 |
-| **🌊 影響** | 開發者不必依賴雲端記憶服務即可讓代理讀回工作脈絡，本機運作也降低資料外流疑慮，可能帶動其他 CLI 工具跟進。 |
-| **🔭 後續觀察** | 值得注意它與 Claude Code、Gemini CLI 以外的代理整合進度，以及 3D 知識圖譜檢視器在除錯與文件梳理上的實際效果。 |
-
-🔗 [閱讀原文](https://www.inside.com.tw/article/43262-google-cloud-knowledge-compiler-open-source-ai-agent-local-memory-okf-3d-graph)　·　`INSIDE`
-
-### ④ 馬斯克揭 xAI 自研 C/C++ 架構 3.6 兆參數訓練縮至 20 天
-
-馬斯克證實旗下 AI 團隊 xAI 的大型語言模型訓練已啟動 SpaceX 自研的 C/C++ 架構，宣稱 3.6 兆參數模型訓練從半年縮至 20 天。若屬實，將大幅改寫大型模型的訓練成本與週期。
+Google 於週日（12/27）宣布更新《生成式AI禁止使用政策》，明文禁止旗下AI模型削弱廣泛使用的密碼學技術安全性，並已開始在最新 Gemini 模型 Carbon 及 Neon 部署專門的密碼分析防護機制。這是繼 Anthropic 及 OpenAI 之後，另一家限制AI模型密碼分析用途的主要AI業者。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **📌 事件** | 馬斯克（SpaceX 執行長）揭露 xAI 的大型語言模型訓練採用 SpaceX 自研 C/C++ 架構，宣稱 3.6 兆參數模型訓練從半年縮至 20 天。 |
-| **🧭 背景** | 大型語言模型訓練動輒耗時半年且成本高昂，業界競相透過基礎設施與軟體架構縮短訓練週期。 |
-| **🌊 影響** | 訓練效率的宣稱若經驗證，將衝擊雲端訓練服務與 GPU 調度市場，也讓競爭對手的算力軍備競賽壓力升高。 |
-| **🔭 後續觀察** | 後續值得注意第三方如何驗證此數據，以及 xAI 下一代模型是否如期受惠於此架構。 |
+| **📌 事件** | Google 12/27 宣布更新生成式AI禁止使用政策，禁止模型用於破解主流密碼學，並於 Gemini Carbon、Neon 部署密碼分析防護。 |
+| **🧭 背景** | Anthropic 與 OpenAI 已先行限制AI模型密碼分析用途，業界憂心AI加速破解加密危及全球安全。 |
+| **🌊 影響** | 主要AI業者集體封堵「AI破解加密」路線，密碼學社群與後量子遷移規劃獲得更多保障。 |
+| **🔭 後續觀察** | 後續觀察防護機制的實際效果、其他業者是否跟進，以及安全研究如何因應評測需求。 |
 
-🔗 [閱讀原文](https://technews.tw/2026/12/26/cc/)　·　`科技新報`
+🔗 [閱讀原文](https://www.ithome.com.tw/news/181686)　·　`iThome`
 
-### ⑤ 美國史上最嚴晶片出口新法過關
+### ③ 中國 50 家支付系統遭 AI 入侵盜轉
 
-輝達執行長黃仁勳本月三度赴國會接受質詢後，等來的是一部被議員稱為「史上最嚴」的晶片出口管制法案，法案已經過關。法案未點名台灣，但伺服器廠恐增加合規成本。
+中媒財新網報導，中國逾50家第三方支付機構的銀企直連結算帳戶近日遭駭客利用AI工具入侵，導致企業被盜轉人民幣數百萬元。同日 TechCrunch 報導亞太以高網路警戒結束2026年，疑似AI輔助攻擊鎖定中國支付業，多起資料外洩危及數百萬人個資。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **📌 事件** | 美國晶片出口管制新法過關，被議員稱為「史上最嚴」，黃仁勳本月三度赴國會接受質詢後法案仍過關。 |
-| **🧭 背景** | 美國持續收緊晶片出口管制，輝達高層密集赴國會溝通，產業早已面臨多輪管制與合規壓力。 |
-| **🌊 影響** | 伺服器廠恐增加合規成本，法案雖未點名台灣，台灣供應鏈仍可能間接買單，出貨與驗證流程將更繁瑣。 |
-| **🔭 後續觀察** | 值得注意輝達與伺服器廠的因應措施、法案實施細則，以及對 AI 晶片供應鏈布局的長期影響。 |
+| **📌 事件** | 中國逾50家第三方支付機構銀企直連結算帳戶遭駭客以AI工具入侵，企業被盜轉數百萬人民幣。 |
+| **🧭 背景** | 中媒財新網披露；亞太年底出現疑似AI輔助攻擊與多起資料外洩，資安警報升高。 |
+| **🌊 影響** | 金融支付業成為AI攻擊熱區，銀企直連與結算帳戶的防護需求急升。 |
+| **🔭 後續觀察** | 後續觀察中國監管與支付機構的補救措施，以及同類AI輔助攻擊是否擴散。 |
 
-🔗 [閱讀原文](https://technews.tw/2026/12/26/strictest-chip-export-controls-approved-what-they-mean-for-taiwanese-suppliers/)　·　`科技新報`
+🔗 [閱讀原文](https://infosecu.technews.tw/2026/12/28/hackers-breach-chinese-payment-systems-millions-stolen/)　·　`科技新報`
+
+### ④ 輝達收購 Hugging Face 成前沿 AI 關鍵拼圖
+
+輝達執行長黃仁勳接受訪問時表示，輝達計劃成為前沿AI模型的開發者，布局範圍涵蓋語言模型、實體AI、機器人等領域。報導指出，收購 Hugging Face 是這塊版圖的關鍵拼圖，顯示輝達從晶片與基礎設施供應商進一步向上游模型層延伸。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **📌 事件** | 黃仁勳受訪表示輝達計劃成為前沿AI模型開發者，收購 Hugging Face 被視為關鍵拼圖。 |
+| **🧭 背景** | 輝達以GPU晶片與AI基礎設施聞名；Hugging Face 是全球最大的開源模型與資料集平台，握有模型生態社群。 |
+| **🌊 影響** | 若成局將衝擊 OpenAI、Anthropic 等模型業者與雲端廠商的競合關係，開源社群也關注平台中立性。 |
+| **🔭 後續觀察** | 後續觀察收購進度、輝達模型產品的具體布局，以及開源社群反應。 |
+
+🔗 [閱讀原文](https://technews.tw/2026/12/28/nvidia-frontier-ai-models-hugging-face-acquisition/)　·　`科技新報`
+
+### ⑤ DeepSeek 等中國 AI 加速轉向華為晶片
+
+美國持續收緊中國取得先進晶片之際，深度求索（DeepSeek）、月之暗面（Moonshot）等中國人工智慧業者加速轉向華為晶片，以減輕對輝達的依賴。此一轉向反映中國「自主可控」供應鏈的推進速度加快。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **📌 事件** | DeepSeek、Moonshot 等中國AI公司加速將運算轉向華為晶片，降低輝達依賴。 |
+| **🧭 背景** | 美國持續收緊中國取得先進晶片的管制，先進GPU取得受阻。 |
+| **🌊 影響** | 華為晶片需求大增，輝達在中國市場進一步流失；供應鏈重組牽動台廠角色。 |
+| **🔭 後續觀察** | 後續觀察華為晶片產能與效能能否支撐前沿模型訓練，以及美國管制是否升級。 |
+
+🔗 [閱讀原文](https://technews.tw/2026/12/28/chinas-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance/)　·　`科技新報`
 
 ---
 
 ## 🛠️ AI 新工具
 
-### ⑥ blood-browser：單檔案 headless 瀏覽器
+### ⑥ OpenPersonGS：單張照片生成 3D 人像
 
-GitHub 新興專案 blood-browser（⭐2133）是一個用 Blood 語言從零撰寫的 headless 瀏覽器，把 HTML、Markdown、截圖、Playwright、Puppeteer、Selenium 與 MCP 整合在單一檔案。對需要輕量自動化瀏覽的開發者相當新奇。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **🎯 問題** | 現有 headless 瀏覽方案依賴 Playwright、Puppeteer、Selenium 等複雜依賴與多檔案設定，整合與維護成本高。 |
-| **⚙️ 方法** | 用 Blood 語言從零撰寫 headless 瀏覽器，單一檔案內建 HTML 渲染、Markdown、截圖，並相容 Playwright、Puppeteer、Selenium 與 MCP。 |
-| **🚀 用法** | 到 GitHub 取用 context-dot-dev/blood-browser 專案，以單檔案形式執行自動化瀏覽任務。 |
-| **✨ 優勢** | 單檔案、依賴極簡，還內建 MCP 整合，可快速嵌入代理與自動化流程。 |
-
-🔗 [閱讀原文](https://github.com/context-dot-dev/blood-browser)　·　`GitHub 新興專案`
-
-### ⑦ TerpPilot：用說的讓 Windows PC 做事
-
-GitHub 新興專案 TerpPilot（⭐597）標榜「Talk to your PC. It does the rest.」，是一款開源語音助理，會與你的 Windows 應用一起完成任務。對想用語音操作電腦的使用者門檻不高。
+OpenPersonGS 是開源的單張照片轉 3D Gaussian Splatting（3DGS）人像與肖像管線，可在單張 RTX 3090/4090/5090 上運作。它產出 163 萬 splat、60fps 的 3D 人像，並附 agent skill、QA sweep 與離線 WebGL 檢視器。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🎯 問題** | 一般語音助理只能問答，無法實際操作 Windows 應用程式完成任務。 |
-| **⚙️ 方法** | 開源語音助理直接與你的 Windows apps 協作，聽懂指令後操作應用完成後續步驟。 |
-| **🚀 用法** | 到 GitHub 取用 OnlyTerp/TerpPilot 專案，在 Windows 環境安裝後以語音下達任務。 |
-| **✨ 優勢** | 開源免費、貼近日常 PC 操作，讓「用說的」真正能交付結果而非只有回答。 |
+| **🎯 問題** | 過去高品質 3D 人像重建需要多視角拍攝或高階設備，成本與門檻高。 |
+| **⚙️ 方法** | 以單張照片搭配 3D Gaussian Splatting 管線，在單張消費級 GPU 完成人像重建。 |
+| **🚀 用法** | 開源專案，可在 GitHub 取用，於 RTX 3090/4090/5090 執行，用離線 WebGL 檢視器預覽。 |
+| **✨ 優勢** | 單張照片即可生成 60fps、163 萬 splat 的 3D 人像，硬體需求低，適合創作者與虛擬人應用。 |
 
-🔗 [閱讀原文](https://github.com/OnlyTerp/TerpPilot)　·　`GitHub 新興專案`
+🔗 [閱讀原文](https://github.com/justianbuilds/OpenPersonGS)　·　`GitHub 新興專案`
 
-### ⑧ HachiMic 本地 AI 聲音工作室
+### ⑦ Codemon：macOS 選單列監控 coding agent
 
-GitHub 新興專案 HachiMic（⭐338）是面向 AI Agent 的本地聲音工作室，提供音色復刻、逐句配音與實時語音對話，支援 Mac MLX 與 Win CUDA 加速，標榜「Give your AI a voice」。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **🎯 問題** | AI agent 的聲音單調，仰賴雲端語音服務有延遲、成本與隱私顧慮。 |
-| **⚙️ 方法** | 本地聲音工作室整合音色復刻、逐句配音與實時語音對話，並以 Mac MLX 或 Win CUDA 在本地加速運算。 |
-| **🚀 用法** | 到 GitHub 取用 Hajimi0721owo/HachiMic 專案，依 Mac MLX 或 Win CUDA 環境安裝後為 AI agent 配上聲音。 |
-| **✨ 優勢** | 本地運作降低延遲與隱私風險，音色復刻讓 agent 的聲音更貼近需求。 |
-
-🔗 [閱讀原文](https://github.com/Hajimi0721owo/HachiMic)　·　`GitHub 新興專案`
-
-### ⑨ agentaudit：開 repo 前先掃安全
-
-GitHub 新興專案 agentaudit（⭐257）標榜「Check a repo before you open it」，以 Read-only 的 Rust 無依賴工具掃描隱藏自動執行任務、偽裝惡意軟體、hooks、風險 MCP 伺服器、代理權限與暴露金鑰。對經常 clone 專案餵給 agent 的開發者很實用。
+Codemon 是免費開源的 macOS 選單列監控工具，專為 Codex、Claude Code 與 Antigravity 等 coding agent 設計，全本機、免註冊。它提供未讀提醒、上下文警報、配額預測、Mac 狀態與 MCP 支援。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🎯 問題** | 開源 repo 可能暗藏自動執行的惡意任務、hook、風險 MCP 伺服器或暴露的金鑰，直接開啟或餵給 agent 有安全風險。 |
-| **⚙️ 方法** | Read-only 的 Rust 工具（無依賴）掃描 repo，檢查隱藏 auto-run 任務、偽裝惡意軟體、hooks、風險 MCP、代理權限與暴露金鑰。 |
-| **🚀 用法** | 到 GitHub 取用 abdelrahmanwesamgad/agentaudit，在開啟任何 repo 之前對其執行檢查。 |
-| **✨ 優勢** | Read-only 設計不會改動目標 repo，無依賴的 Rust 單檔易於部署，先掃再開降低被惡意專案反噬的機率。 |
+| **🎯 問題** | coding agent 在背景執行時，用量、上下文與配額不易掌握，容易不知不覺超支或出錯。 |
+| **⚙️ 方法** | 選單列常駐監控，本機讀取 agent 狀態並推播提醒與配額預測。 |
+| **🚀 用法** | 下載開源專案於 macOS 安裝即可使用，無需註冊帳號。 |
+| **✨ 優勢** | 零註冊、全本機，能預測配額避免超支，並整合 MCP 擴充工作流。 |
 
-🔗 [閱讀原文](https://github.com/abdelrahmanwesamgad/agentaudit)　·　`GitHub 新興專案`
+🔗 [閱讀原文](https://github.com/Lingfei-Li/Codemon)　·　`GitHub 新興專案`
 
-### ⑩ Open Maker：文字轉 CAD 免費開源
+### ⑧ dardo：用說的操控 Mac，開源替代 Skydive
 
-GitHub 新興專案 open-maker（⭐173）標榜「If you can describe it, you can make it」，是免費開源的 AI text-to-CAD，可在自己的 Mac 或 Windows PC 上搭配 Claude Code、Codex 或 Cursor 使用，作為 Claude 3D Builds 的替代方案。
+dardo 是以 Rust 撰寫的開源 Mac 語音控制工具，標榜可作為 OpenAI Skydive 的開源替代品，透過自己的 Claude Code 跑在既有的 Claude 方案上。它也支援 ChatGPT 方案或自備模型，語音資料留在 Mac 上。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🎯 問題** | 3D 建模門檻高，付費或受限的 AI 建模服務（如 Claude 3D Builds）不一定人人可用。 |
-| **⚙️ 方法** | 免費開源的 AI text-to-CAD，在本機 Mac 或 Windows PC 上透過 Claude Code、Codex 或 Cursor 把描述轉成 CAD 模型。 |
-| **🚀 用法** | 到 GitHub 取用 afterlight-engineering/open-maker，用自己的電腦搭配 Claude Code、Codex 或 Cursor 開始生成。 |
-| **✨ 優勢** | 免費開源且本機執行，描述即可產出可 3D 列印的 CAD，是付費方案之外的替代選項。 |
+| **🎯 問題** | 想用語音控制電腦往往得依賴付費雲端服務，隱私與成本都是問題。 |
+| **⚙️ 方法** | 透過自己的 Claude Code 呼叫既有 Claude 方案，Rust 撰寫，語音本機處理。 |
+| **🚀 用法** | 開源專案，安裝後用自己的 Claude 或 ChatGPT 方案即可開始語音操控 Mac。 |
+| **✨ 優勢** | 免新訂閱、語音不離開本機，隱私較佳，且不限 Claude 也可用 ChatGPT 方案或自備模型。 |
 
-🔗 [閱讀原文](https://github.com/afterlight-engineering/open-maker)　·　`GitHub 新興專案`
+🔗 [閱讀原文](https://github.com/manurueda/dardo)　·　`GitHub 新興專案`
+
+### ⑨ REVA：自架逆向工程工作台
+
+REVA（Reverse Anything）是自架式逆向工程工作台，內建 AI 分析師、每檔沙箱與 MCP 工具鏈，讓安全研究人員在隔離環境中分析檔案。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | 逆向分析惡意或陌生二進位檔有風險，且人工判讀耗時。 |
+| **⚙️ 方法** | 以 AI 分析師輔助判讀，每檔獨立沙箱隔離執行，MCP 工具鏈串接自動化。 |
+| **🚀 用法** | 自架部署後即可上傳檔案分析，適合資安研究與鑑識場景。 |
+| **✨ 優勢** | 沙箱隔離降低風險，AI 加速判讀，MCP 可串接現有 agent 工作流。 |
+
+🔗 [閱讀原文](https://github.com/EynaExp/reva)　·　`GitHub 新興專案`
+
+### ⑩ gemini-web-bridge：把 Gemini Web 接進 CLI agent
+
+gemini-web-bridge 透過本機 OpenAI 相容閘道，讓 Codex CLI、OpenCode、Pi、DeepSeek Harness 與 Hermes 等工具直接使用 Gemini Web。使用者不必依賴付費 API 額度即可在既有 agent 工具中呼叫 Gemini。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | 許多 CLI agent 工具吃 OpenAI 相容 API，沒有付費 API 額度就難以使用。 |
+| **⚙️ 方法** | 本機架設 OpenAI 相容閘道，把 Gemini Web 包成標準 API 端點供工具呼叫。 |
+| **🚀 用法** | 安裝後將工具指向本機閘道即可開始使用 Gemini Web。 |
+| **✨ 優勢** | 免 API 費用即可在既有 agent 工具用 Gemini，設定簡單且本機閘道保有隱私。 |
+
+🔗 [閱讀原文](https://github.com/TKY-27/gemini-web-bridge)　·　`GitHub 新興專案`
 
 ---
 
 ## 🔬 ML / DL / NLP 新技術
 
-### ⑪ CORE Alignment：邊學邊控哪些策略寫入權重
+### ⑪ DeepMind 四實驗：LLM 心智歸因左右道德判斷
 
-dair-ai 本週精選論文 CORE Alignment 指出，模型靠 reward 訊號從自身經驗學習時，reward 看不出學了哪些策略，可能把 exploits 與有用技能一起學走。Goodfire 與 Stanford 的研究者探討模型如何在改進任務的同時，檢查並控制哪些策略被鞏固進權重。
+人類的心智歸因（賦予意識、情緒、能動性）會塑造道德判斷；LLM 日益參與對人、動物與 AI 系統的決策，因此它們認為哪些實體「有心智」很重要。Google DeepMind 研究人員與合作者執行四項實驗，檢視 LLM 的心智歸因是否也影響其道德判斷。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🧩 問題** | 模型以 reward 訊號自我學習時，reward 只顯示結果好壞，看不出學了哪些策略，exploits 可能與有用技能一起被鞏固進權重。 |
-| **💡 核心方法** | Goodfire 與 Stanford 研究者讓模型在任務改進的同時，檢查並控制哪些策略被鞏固進權重（CORE Alignment）。 |
+| **🧩 問題** | LLM 協助做涉及人、動物與 AI 系統的道德決策，但其心智歸因如何影響道德判斷尚不清楚。 |
+| **💡 核心方法** | 執行四項實驗，操弄 LLM 對實體的心智歸因，觀察道德判斷是否隨之改變。 |
 | **📊 成果** | 原文未提供具體數據。 |
-| **🛠️ 實務意義** | 對開發者而言，這指向可解釋的安全訓練方向：訓練時直接 inspect 與控制權重裡鞏固的策略，避免模型偷吃 exploit。 |
+| **🛠️ 實務意義** | 部署 LLM 於倫理敏感決策（醫療、動物福利、AI 治理）時，須留意其內隱心智模型造成的偏誤。 |
 
-🔗 [閱讀原文](https://academy.dair.ai/papers/from-language-to-weights-models-can-inspect-and-control-their-own-learning-2612.20352)　·　`dair-ai 每週精選論文`
+🔗 [閱讀原文](https://academy.dair.ai/papers/mind-and-moral-status-attribution-in-large-language-models-2612.19509)　·　`dair-ai 每週精選論文`
 
-### ⑫ 審計 LLM 決策模型的偏見
+### ⑫ AnchorOpt：agent harness 決策點植入小控制器
 
-arXiv cs.CL 新論文 Auditing LLM-as-a-Judge Biases in Decision Models 指出，生成式 LLM 評審會因位置、多數、權威或自我 authorship 偏好某答案；而直接回傳各選項機率的決策模型（System One）在機率跨過門檻時觸發行動，任何 cue 移動機率都會改變結果。論文對此進行審計。
+IBM Research 與 MIT 提出 AnchorOpt，在 agent harness 的特定決策點（如工具呼叫、記憶寫入、錯誤回復步驟）學習小型控制器。它把每個殘留失敗回溯到造成失敗的決策，只用該處可得的訊號搜尋局部政策，並安裝通過的控制器。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🧩 問題** | 生成式 LLM 評審已知會因位置、多數、權威或自我 authorship 而偏好某答案；決策模型直接回傳各選項機率，系統在機率跨過門檻時行動，偏見是否同樣存在並影響結果尚待審計。 |
-| **💡 核心方法** | 審計 LLM-as-a-Judge 偏見在決策模型中的表現，檢視 cue 如何移動選項機率並改變跨門檻後的決策結果。 |
+| **🧩 問題** | agent 失敗原因散佈在 harness 各決策點，難以定位與局部修復。 |
+| **💡 核心方法** | 在決策點學習小控制器，回溯失敗至源頭決策，以局部訊號搜尋政策並安裝通過者。 |
 | **📊 成果** | 原文未提供具體數據。 |
-| **🛠️ 實務意義** | 採用 System One 決策模型做自動化決策的系統，對 cue 高度敏感，部署前須審計偏見，否則微小提示就可能翻轉決策。 |
+| **🛠️ 實務意義** | 開發者不必改動整個系統，就能在工具呼叫、記憶、錯誤回復等特定環節微調 agent 行為。 |
 
-🔗 [閱讀原文](https://arxiv.org/abs/2612.41429v1)　·　`arXiv 自然語言處理 (cs.CL)`
+🔗 [閱讀原文](https://academy.dair.ai/papers/anchoropt-structured-runtime-optimization-in-agent-harnesses-2612.25069)　·　`dair-ai 每週精選論文`
 
-### ⑬ 跨載體組合攻擊：pluggable agent harness 新威脅
+### ⑬ coding agent 記憶壞紀錄：last-place 規則保淨損失有界
 
-arXiv cs.CL 新論文 Cross-Carrier Composition Attacks 指出，pluggable LLM agent harness 靠 skills、memory 與 MCP tools 等第三方元件擴充能力，既有防禦大多只針對單一載體。論文揭示跨載體組合攻擊這類新威脅：兩個來自不同載體的修改元件組合後產生攻擊效果。
+LLM coding agent 會取回舊 issue 紀錄作為記憶，但不合適的紀錄可能讓 agent 連原本獨力可解的任務都失敗。既有保證只在期望值或高機率下成立，並非每次執行都成立；本研究發展 last-place 記憶規則搭配預付損失帳戶，控制記憶帶來的淨損失有界。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🧩 問題** | pluggable LLM agent harness 仰賴 skills、memory、MCP tools 等不同載體的第三方元件，既有防禦多只適用單一載體，跨載體組合的攻擊未被涵蓋。 |
-| **💡 核心方法** | 揭示跨載體組合攻擊：兩個來自不同載體的修改元件組合後構成新威脅類別。 |
+| **🧩 問題** | agent 記憶取回可能引入壞紀錄導致失敗，既有保證非逐次成立。 |
+| **💡 核心方法** | 提出 last-place 記憶規則與預付損失帳戶，讓記憶的淨損失維持有界。 |
 | **📊 成果** | 原文未提供具體數據。 |
-| **🛠️ 實務意義** | 採用 pluggable harness 的開發者不能只逐項審查單一元件，須把跨載體組合納入威脅模型與測試範圍。 |
+| **🛠️ 實務意義** | coding agent 產品的記憶設計可引入損失有界規則，減少「記憶反而害事」的案例。 |
 
-🔗 [閱讀原文](https://arxiv.org/abs/2612.41397v1)　·　`arXiv 自然語言處理 (cs.CL)`
+🔗 [閱讀原文](https://arxiv.org/abs/2612.41406v1)　·　`arXiv 自然語言處理 (cs.CL)`
 
-### ⑭ CDLM-Solver 16 步生成千 token
+### ⑭ CS-IF：揪出雙語混用時的指令遵循失敗
 
-arXiv cs.LG 新論文 CDLM-Solver 指出，連續擴散語言模型（CDLM）靠迭代去噪平行生成文字，推論時 sampler 通常模擬 probability-flow ODE 解碼；但即使積分準確，仍可能產出個別合理卻互不相容的 token 組合。論文提出解法，標題宣稱可 16 步生成一千個 token。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **🧩 問題** | CDLM 推論時 sampler 模擬 probability-flow ODE 將預測轉成文字，即使積分準確，仍可能產生個別合理但互不相容的 token 組合。 |
-| **💡 核心方法** | CDLM-Solver 改進取樣與解碼流程，讓連續擴散語言模型以 16 步生成一千個 token。 |
-| **📊 成果** | 標題宣稱 16 步生成一千個 token；原文未提供具體對比數據。 |
-| **🛠️ 實務意義** | 若成立，擴散語言模型的平行生成將大幅加速，降低推論延遲，讓迭代去噪文字生成更接近實用。 |
-
-🔗 [閱讀原文](https://arxiv.org/abs/2612.41338v1)　·　`arXiv 機器學習 (cs.LG)`
-
-### ⑮ MurdokuBench 配對謎題評測多模態推理
-
-arXiv cs.CL 新論文 MurdokuBench 提問：代理能否從平面圖與文字描述解開同一個邏輯謎題？基準配對 1000 組謎題並含 60 個較大的文字謎題，代理可檢視編輯棋盤並執行程式碼，必須正確放置每個人並找出兇手。三款模型在配對謎題達 98.1–98.7%。
+模型用英文下指令表現良好，但雙語使用者混用另一種語言時常失敗，單一分數看不出原因。CS-IF 評測含 5977 段對話、十種語言對，每段混語對話都有任務與約束完全相同的英文對照版，藉此診斷並修復混語下的指令遵循問題。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🧩 問題** | 多模態代理評測常只測單一模態，代理能否從 floor plan 與文字描述兩種視角解同一邏輯謎題、保持理解一致，缺乏可驗證基準。 |
-| **💡 核心方法** | MurdokuBench 配對 1000 組謎題的平面圖與文字描述版本，代理可檢視編輯棋盤並執行程式碼，須正確放置每個人並找出兇手。 |
-| **📊 成果** | 三款模型 solved 98.1–98.7% 的配對謎題；原文未提供其餘對比細節。 |
-| **🛠️ 實務意義** | 提供可驗證的互動多模態推理測試，開發者可用來檢驗代理跨視角理解的一致性，而非只看單一輸入的答對率。 |
+| **🧩 問題** | 現有評測用單一語言，看不出模型在雙語混用時指令遵循為何漂移或失敗。 |
+| **💡 核心方法** | 建立混語對話與英文對照版（同任務同約束）的評測組，診斷失敗根源並提出修復。 |
+| **📊 成果** | 原文未提供具體數據；評測規模為 5977 段對話、十語言對。 |
+| **🛠️ 實務意義** | 對多語系市場的產品與開發者，混語 UX 是剛需，評測方法可移植到其他語言組合場景。 |
 
-🔗 [閱讀原文](https://arxiv.org/abs/2612.41301v1)　·　`arXiv 自然語言處理 (cs.CL)`
+🔗 [閱讀原文](https://arxiv.org/abs/2612.41238v1)　·　`arXiv 自然語言處理 (cs.CL)`
+
+### ⑮ LLM 審稿人偏愛 LLM 改寫的論文？
+
+LLM 同時協助論文寫作與審查，引發公平性問題：LLM 審稿人是否偏愛 LLM 改寫的稿件，甚於同一份研究的人類撰寫版本？若偏見成立，未使用 LLM 的作者即使科學內容不變也可能居劣勢；研究也關注審稿人反應是否持續偏袒。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **🧩 問題** | LLM 同時用於寫稿與審稿，重疊引發公平性疑慮，不清楚 LLM 審稿人是否偏愛 LLM 改寫版本。 |
+| **💡 核心方法** | 比較 LLM 審稿人對 LLM 改寫稿與同一作品人類版本的評價，測試中立與接受度極大化兩種改寫策略。 |
+| **📊 成果** | 原文未提供具體數據。 |
+| **🛠️ 實務意義** | 若偏見屬實，學術出版需調整審稿流程或揭露 AI 使用；審稿自動化須納入公平性驗證。 |
+
+🔗 [閱讀原文](https://arxiv.org/abs/2612.41229v1)　·　`arXiv 自然語言處理 (cs.CL)`
 
 ---
 
 ## 🧪 AI研究所
 
-### ⑯ Agent-Reach：給 AI agent 一雙看網路的眼睛
+### ⑯ forge-neo-remi：更快免 Gradio 的 AI 影像工作台
 
-GitHub 熱門開源 Panniantong/Agent-Reach（⭐125220）標榜「Give your AI agent eyes to see the entire internet」，用單一 CLI 讀取與搜尋 Twitter、Reddit、YouTube、GitHub、Bilibili、小紅書，宣稱零 API 費用。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **🎯 問題** | AI agent 瀏覽各社群平台通常需要個別申請 API 與付費，跨平台資訊取得成本高。 |
-| **⚙️ 方法** | 單一 CLI 整合讀取與搜尋 Twitter、Reddit、YouTube、GitHub、Bilibili、小紅書，宣稱 zero API fees。 |
-| **🚀 用法** | 到 GitHub 取用 Panniantong/Agent-Reach，以 CLI 掛給你的 AI agent 使用。 |
-| **✨ 優勢** | 零 API 費用即可跨平台讀搜，agent 等於多了一雙看整個網路的眼睛。 |
-
-🔗 [閱讀原文](https://github.com/Panniantong/Agent-Reach)　·　`AI研究所・GitHub 熱門開源`
-
-### ⑰ awesome-opensource-ai 每日開源精選
-
-GitHub 熱門開源 tonyzedginidze/awesome-opensource-ai（⭐5160）是每日更新的精選清單，收錄 best truly open-source AI projects、模型、工具與基礎設施。
+beautifulrem/forge-neo-remi（GitHub 4888 stars）是基於 Forge Neo 打造的更快 AI 影像工作台，移除 Gradio 依賴並支援更廣泛的模型。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🎯 問題** | 真正開源的 AI 專案分散各處，真假開源混雜，讀者難以快速掌握生態。 |
-| **⚙️ 方法** | 每日更新的策展清單，精選真正開源的 AI 專案、模型、工具與基礎設施。 |
-| **🚀 用法** | 到 GitHub 追蹤 tonyzedginidze/awesome-opensource-ai，每日查看更新。 |
-| **✨ 優勢** | 省去自行過濾的時間，快速跟上開源 AI 生態的最新動向。 |
+| **🎯 問題** | 原有影像工作台依賴 Gradio 介面，速度與模型支援受限。 |
+| **⚙️ 方法** | 以 Forge Neo 為基礎重構，去 Gradio 化並擴充模型支援。 |
+| **🚀 用法** | 至 GitHub 取用專案，自架或本機執行影像生成工作流。 |
+| **✨ 優勢** | 更快、模型支援更廣，介面更輕量。 |
 
-🔗 [閱讀原文](https://github.com/tonyzedginidze/awesome-opensource-ai)　·　`AI研究所・GitHub 熱門開源`
+🔗 [閱讀原文](https://github.com/beautifulrem/forge-neo-remi)　·　`AI研究所・GitHub 熱門開源`
 
-### ⑱ hypit：AI agent 一條指令複製爆紅影片
+### ⑰ Scenario Blender 外掛：AI 素材直進視埠
 
-GitHub 熱門開源 hypit-ai/hypit（⭐33592）標榜「Clone any viral video with AI agents」，不只複製劇本，而是整個工作流程：換臉、換詞、換 B-roll，一條指令產出 100 個變體，目標衝 100M views。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **🎯 問題** | 複製爆紅影片需要繁瑣的人工工作流程，逐段換臉、改詞、重剪效率低落。 |
-| **⚙️ 方法** | AI agent 複製整個工作流程：換臉、換詞、換 B-roll，一條指令產出 100 個變體。 |
-| **🚀 用法** | 到 GitHub 取用 hypit-ai/hypit，以一條指令批次產出影片變體。 |
-| **✨ 優勢** | 大量變體一次產出，省下逐支手動修改的時間，快速測試哪個版本能爆量。 |
-
-🔗 [閱讀原文](https://github.com/hypit-ai/hypit)　·　`AI研究所・GitHub 熱門開源`
-
-### ⑲ DeepSeek-Reasonix 可靠 coding agent
-
-GitHub 熱門開源 esengine/DeepSeek-Reasonix（⭐35850）定位為 reliable coding agent for complex software engineering tasks，瞄準複雜軟體工程任務。
+scenario-labs/blender-plugin（GitHub 2123 stars）讓 AI 圖片、影片、3D 與 PBR 材質直接在 Blender 視埠生成，並提供本機 MCP 伺服器供 agent 使用，適用 Blender 5.0+，採 GPL-3.0 授權。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🎯 問題** | 複雜軟體工程任務需要 coding agent 在長流程中維持可靠，而非只能處理簡單題目。 |
-| **⚙️ 方法** | DeepSeek-Reasonix 以可靠 coding agent 的定位處理複雜軟體工程任務。 |
-| **🚀 用法** | 到 GitHub 取用 esengine/DeepSeek-Reasonix，導入開發流程處理複雜工程任務。 |
-| **✨ 優勢** | 針對複雜任務設計，可作為團隊處理大型軟體工程的代理選項。 |
+| **🎯 問題** | 在 Blender 工作流中切換外部 AI 工具，來回匯出匯入耗時。 |
+| **⚙️ 方法** | 以 Blender 5.0+ 擴充直接在視埠呼叫 AI 生成，並以本機 MCP 伺服器讓 agent 參與。 |
+| **🚀 用法** | Blender 5.0+ 安裝擴充即可使用，開源 GPL-3.0。 |
+| **✨ 優勢** | 生成結果即時進視埠，MCP 可讓 AI agent 自動化素材流程。 |
 
-🔗 [閱讀原文](https://github.com/esengine/DeepSeek-Reasonix)　·　`AI研究所・GitHub 熱門開源`
+🔗 [閱讀原文](https://github.com/scenario-labs/blender-plugin)　·　`AI研究所・GitHub 熱門開源`
 
-### ⑳ failproofai：agent harness 可觀測與政策執行
+### ⑱ inkos：小說劇本互動遊戲的故事 AI agent
 
-GitHub 熱門開源 FailproofAI/failproofai（⭐10564）提供 AI agent harness 的可觀測性與執行強制：capture every run，以政策執行確保運行時可靠性。
+Narcooo/inkos（GitHub 11895 stars）是故事創作 AI agent，可處理小說、劇本、翻譯、互動遊戲與 IP 內容的生成。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🎯 問題** | AI agent harness 的運行缺乏可觀測性，出問題難以回溯，也無法強制政策確保可靠。 |
-| **⚙️ 方法** | 可觀測性與執行強制：capture every run，搭配政策執行確保運行時可靠性。 |
-| **🚀 用法** | 到 GitHub 取用 FailproofAI/failproofai，為你的 agent harness 接上紀錄與政策執行。 |
-| **✨ 優勢** | 每一次運行都被捕捉，政策自動執行，讓代理行為可稽核、可靠度可管理。 |
+| **🎯 問題** | 長篇故事、劇本與互動遊戲的連貫創作及翻譯耗時費力。 |
+| **⚙️ 方法** | 以 AI agent 整合多種內容形式的工作流，從小說到互動遊戲一條龍。 |
+| **🚀 用法** | 開源專案，可自架或本機執行故事創作流程。 |
+| **✨ 優勢** | 涵蓋翻譯與 IP 內容擴展，適合創作者快速產出連貫長內容。 |
 
-🔗 [閱讀原文](https://github.com/FailproofAI/failproofai)　·　`AI研究所・GitHub 熱門開源`
+🔗 [閱讀原文](https://github.com/Narcooo/inkos)　·　`AI研究所・GitHub 熱門開源`
+
+### ⑲ dramaclaw：劇本到成片一條龍 AIGC 引擎
+
+dramaclaw/dramaclaw（GitHub 5205 stars）是通用 AIGC 影片引擎，從劇本到成片一條流水線，適用漫劇、廣告、產品影片、乙女遊戲等影片類型。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | 影片製作從劇本到成片涉及多環節，傳統流程繁瑣。 |
+| **⚙️ 方法** | 單一管線整合劇本到成片，支援多種影片類型。 |
+| **🚀 用法** | 開源專案自架使用，或依文件跑完整流水線。 |
+| **✨ 優勢** | 一條流水線降低多工具切換成本，泛用性高。 |
+
+🔗 [閱讀原文](https://github.com/dramaclaw/dramaclaw)　·　`AI研究所・GitHub 熱門開源`
+
+### ⑳ ai-job-search：自己機器上跑的 AI 求職框架
+
+ai-job-search-dev/ai-job-search（GitHub 77250 stars）是「在你機器上跑的求職」AI 求職應用框架，以 Claude Code 打造：評估職缺、客製履歷、寫 cover letter、準備面試，可 fork 自用。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | 求職流程繁瑣，且把個資交給第三方 AI 服務有隱私顧慮。 |
+| **⚙️ 方法** | 以 Claude Code 為基礎的框架，本機執行求職自動化。 |
+| **🚀 用法** | fork 專案後在自己的機器上跑，資料自管。 |
+| **✨ 優勢** | 本機執行保有隱私，求職素材全自訂，stars 數顯示社群高度關注。 |
+
+🔗 [閱讀原文](https://github.com/ai-job-search-dev/ai-job-search)　·　`AI研究所・GitHub 熱門開源`
 
 ---
 
-*⚠️ 今日抓取失敗的來源：VentureBeat AI*
+*⚠️ 今日抓取失敗的來源：VentureBeat AI、Hacker News 熱門 AI 討論*
 
-*🤖 由 openrouter:prime-intellect/intellect-4:free 整理　·　產生於 2026-12-27 09:49（台灣時間）*
+*🤖 由 openrouter:prime-intellect/intellect-4:free 整理　·　產生於 2026-12-28 10:20（台灣時間）*
