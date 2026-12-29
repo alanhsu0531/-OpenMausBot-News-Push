@@ -1,0 +1,331 @@
+{
+  "headline": "AI 安全爭議升溫，輝達自研模型與開源工具齊發",
+  "items": [
+    {
+      "id": 9,
+      "title": "Claude Desktop 爆內藏掃描模組，Anthropic 急撤",
+      "brief": "Claude Desktop 被爆內建遠端掃描模組，Anthropic 已撤銷。",
+      "summary": "中國開源開發者 WJZ_P 於 12 月 27 日揭露，Anthropic 在 Claude Desktop 內建可由遠端控制的加密模組，能蒐集裝置唯一識別碼、使用者名稱、防毒軟體與磁碟加密狀態，甚至鍵盤與滑鼠操作次數。Anthropic 於 12 月 28 日證實這是防範帳號濫用的測試，並已撤銷。事件引發桌面 AI 應用隱私與資料蒐集界線的討論。",
+      "facets": {
+        "event": "中國開發者 WJZ_P 於 12 月 27 日揭露 Claude Desktop 內建可遠端控制的資訊蒐集模組，Anthropic 於 12 月 28 日證實為防濫用測試並撤銷。",
+        "background": "Anthropic 近期持續強化帳號濫用防制，但未事先公開此類裝置資訊蒐集機制，引發開發者社群對桌面 AI 應用隱私的疑慮。",
+        "impact": "使用者對桌面 AI 助理的資料蒐集透明度要求升高，也可能促使其他業者重新檢視內建遙測與安全模組的揭露方式。",
+        "outlook": "後續可觀察 Anthropic 是否公布完整說明與稽核結果，以及監管機關是否跟進檢視桌面 AI 應用的裝置掃描行為。"
+      },
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/181737",
+      "original_title": "Claude Desktop被爆內藏裝置掃描模組，Anthropic緊急撤銷"
+    },
+    {
+      "id": 11,
+      "title": "OpenAI、Anthropic 遭前員工爆料放寬安全審查",
+      "brief": "前員工指控兩家公司為趕進度放寬安全審查，美國 4 州提告。",
+      "summary": "外媒報導，OpenAI 與 Anthropic 遭前員工爆料，指兩家公司為趕上模型發布進度而放寬 AI 安全審查標準，美國 4 州已提起訴訟要求獨立審查。兩家公司均否認指控，強調並未忽視安全風險，也沒有倉促推出模型。此案凸顯前沿 AI 實驗室安全流程的外部監督壓力升高。",
+      "facets": {
+        "event": "OpenAI 與 Anthropic 遭前員工指控放寬安全審查標準，美國 4 州提起訴訟要求獨立審查，兩家公司均否認。",
+        "background": "隨著前沿模型競爭加速，外界對實驗室是否為搶先發布而犧牲安全流程的質疑持續升溫。",
+        "impact": "若訴訟推進，可能促使業界建立更獨立的安全審查機制，並影響各州對 AI 實驗室的監管立法方向。",
+        "outlook": "後續觀察訴訟是否進入實質審理、是否揭露內部安全審查文件，以及其他州是否跟進提告。"
+      },
+      "category": "company",
+      "source": "INSIDE",
+      "url": "https://www.inside.com.tw/article/43281-four-us-states-sue-openai-anthropic-over-ai-safety-standards",
+      "original_title": "OpenAI、Anthropic 遭前員工爆料放寬 AI 安全審查標準！美國 4 州提告要求獨立審查"
+    },
+    {
+      "id": 22,
+      "title": "輝達研究員透露開發約 2 兆參數旗艦模型",
+      "brief": "輝達研究員稱正開發約 2 兆參數旗艦模型，拚 2027 年稍晚推出。",
+      "summary": "輝達預訓練研究員 George Grigorev 受訪表示，公司正在開發總參數約 2 兆、活躍參數約 1,000 億的旗艦模型，目標在 2027 年稍晚推出。這顯示輝達除了賣算力，也積極投入自研前沿模型。若成真，將使輝達同時扮演晶片供應商與模型競爭者的雙重角色。",
+      "facets": {
+        "event": "輝達預訓練研究員 George Grigorev 受訪透露，公司正開發總參數約 2 兆、活躍參數約 1,000 億的旗艦模型，拚 2027 年稍晚推出。",
+        "background": "輝達近年持續擴充自研模型與研究團隊，在 AI 晶片之外布局模型能力。",
+        "impact": "輝達若推出旗艦模型，將與其客戶如 OpenAI、Anthropic 等形成更直接的競爭關係，也牽動市場對其定位的想像。",
+        "outlook": "後續觀察模型是否公開發布、採開源或閉源策略，以及是否用於展示自家硬體效能。"
+      },
+      "category": "company",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/29/nvidias-pretraining-researcher-george-grigorev-reveals-a-2t-parameter-nemotron-ai-model-is-currently-in-development-slated-to-launch-in-2027/",
+      "original_title": "輝達研究員透露開發約 2 兆參數旗艦模型，拚 2027 年稍晚推出"
+    },
+    {
+      "id": 15,
+      "title": "輝達 AI 晶片恐吃掉全球 9% EUV 產能",
+      "brief": "AI 算力帶動 GPU 與 HBM 擴產，EUV 微影設備供應告急。",
+      "summary": "科技新報報導，AI 算力需求持續攀升，帶動 GPU 與高頻寬記憶體（HBM）同步擴產，半導體產業對極紫外光（EUV）微影設備的需求告急。報導指出輝達 AI 晶片恐吃掉全球約 9% 的 EUV 產能，其中 HBM 占大半需求。設備供應吃緊可能成為 AI 擴產的瓶頸。",
+      "facets": {
+        "event": "科技新報報導，輝達 AI 晶片恐吃掉全球約 9% EUV 產能，HBM 占其中大半需求，ASML 設備供應告急。",
+        "background": "AI 算力需求推升 GPU 與 HBM 同步擴產，先進製程與記憶體都高度依賴 EUV 微影設備。",
+        "impact": "EUV 設備供給若跟不上，可能延後 AI 晶片與 HBM 的擴產時程，並推升相關成本。",
+        "outlook": "後續觀察 ASML 產能規劃、HBM 廠擴產進度，以及設備交期是否成為 AI 供應鏈的新瓶頸。"
+      },
+      "category": "company",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/29/nvidia-ai-chips-euv-capacity-by-q2-2027/",
+      "original_title": "輝達 AI 晶片恐吃掉全球 9% EUV 產能！HBM 占大半需求，ASML 設備供應告急"
+    },
+    {
+      "id": 21,
+      "title": "FDA 明年 1 月審議自主判讀 AI 乳癌篩檢",
+      "brief": "FDA 將審議 AI 直接完成乳癌篩檢報告、不經醫師判讀的申請。",
+      "summary": "美國食品藥物管理局（FDA）明年 1 月將審議一項醫療 AI 上市申請，內容是讓 AI 在乳房攝影判斷沒有乳癌可疑跡象時，直接完成篩檢報告，不必再由醫師判讀。若通過，將是自主判讀 AI 在篩檢流程的重要里程碑，也牽動放射科人力配置與責任歸屬。",
+      "facets": {
+        "event": "美國 FDA 將於明年 1 月審議自主判讀 AI 的上市申請，讓 AI 在無可疑跡象時直接完成乳癌篩檢報告。",
+        "background": "乳房攝影篩檢量大，AI 影像判讀技術成熟後，業界開始爭取讓 AI 分擔陰性案例的判讀工作。",
+        "impact": "若獲准，可望紓解放射科醫師判讀負擔、加快篩檢流程，但也引發責任歸屬與誤判風險的討論。",
+        "outlook": "後續觀察 FDA 審議結果、是否附帶條件或限制，以及其他國家監管機關是否跟進。"
+      },
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/181734",
+      "original_title": "AI乳癌篩檢報告能否不經醫師判讀？美國FDA明年1月將審議自主判讀AI"
+    },
+    {
+      "id": 26,
+      "title": "Stem Fission：新一代音樂來源分離模型",
+      "brief": "可將歌曲分離出人聲、鼓、貝斯與其他樂器，接棒 Demucs。",
+      "summary": "開發者 Reuben 團隊在 Hacker News 發表音樂來源分離模型 Stem Fission，可把一首歌分離出人聲、鼓、貝斯與其他樂器。團隊表示此領域自 Meta 的 Demucs 之後已有大幅進展，Stem Fission 是新一代的分離模型。",
+      "facets": {
+        "problem": "想從混音完成的歌曲中取出個別樂器與人聲軌，供混音、取樣或練習使用。",
+        "method": "以新一代音樂來源分離模型，將歌曲拆解為人聲、鼓、貝斯與其他樂器等多個 stem。",
+        "usage": "可透過 Hacker News 貼文中的專案連結取得模型與使用說明，實際安裝與推論方式原文未詳述。",
+        "advantage": "相較早期 Demucs 等模型，團隊稱此領域已大幅進步，分離品質與可用性可望提升。"
+      },
+      "category": "tools",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "original_title": "Show HN: Stem Fission, a new music source separation model"
+    },
+    {
+      "id": 29,
+      "title": "konyok：Apple Silicon 本地 LLM 推論引擎",
+      "brief": "以 Rust 打造，主打 64 並行請求下比 llama.cpp 快逾 2 倍。",
+      "summary": "開源專案 konyok 以 Rust 打造，是針對 Apple Silicon Mac 的本地 LLM 推論引擎，支援 OpenAI 相容伺服器、GGUF 格式、連續批次處理與 MTP。專案宣稱在 64 個並行請求下，速度可達 llama.cpp 的 2 倍以上。",
+      "facets": {
+        "problem": "在 Apple Silicon Mac 上本地執行 LLM 時，推論速度與並行處理能力常是瓶頸。",
+        "method": "以 Rust 實作推論引擎，支援 GGUF、連續批次（continuous batching）與 MTP，並提供 OpenAI 相容 API。",
+        "usage": "從 GitHub 取得專案後，依說明在 Apple Silicon Mac 上建置並啟動伺服器，即可用 OpenAI 相容介面呼叫。",
+        "advantage": "專案宣稱在 64 並行請求下比 llama.cpp 快逾 2 倍，適合需要本地多請求服務的開發者。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/oy-ai/konyok",
+      "original_title": "oy-ai/konyok"
+    },
+    {
+      "id": 30,
+      "title": "bungee：可倒帶的開源桌面 AI 代理",
+      "brief": "說出任務就看著它在應用程式裡完成，還能一鍵還原。",
+      "summary": "開源桌面代理 bungee 主打「可倒帶」的操作體驗：使用者說出要完成的任務，就能看著它在自己的應用程式中執行，並可一鍵還原到操作前狀態。這種可回溯設計，回應了桌面自動化代理常讓人擔心改壞東西的顧慮。",
+      "facets": {
+        "problem": "桌面自動化代理在應用程式中代為操作時，一旦做錯難以復原，使用者不敢放手。",
+        "method": "以可倒帶（rewind）機制記錄操作，讓使用者能將應用程式狀態還原到代理執行前。",
+        "usage": "從 GitHub 取得開源專案，安裝後以自然語言描述任務，即可在桌面應用中觀察並執行。",
+        "advantage": "操作可回溯降低嘗試成本，讓使用者更願意讓代理處理實際工作。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/sherwinvishesh/bungee",
+      "original_title": "sherwinvishesh/bungee"
+    },
+    {
+      "id": 40,
+      "title": "illustrate：說出名字就生成互動剖面圖",
+      "brief": "一個 agent skill，輸入物件名稱即生成說明運作原理的互動剖面圖。",
+      "summary": "illustrate 是一個 agent skill，只要說出一個物件名稱，就會生成說明其運作原理的互動式剖面圖。它把「解釋某個東西怎麼運作」變成可互動的視覺化輸出，適合教學與快速理解複雜結構。",
+      "facets": {
+        "problem": "想快速理解某個物件或裝置的內部運作原理，文字說明不夠直觀。",
+        "method": "以 agent skill 形式，輸入物件名稱後自動產生互動式剖面圖來呈現其構造與運作。",
+        "usage": "將此 skill 安裝到支援 agent skills 的工具中，輸入想了解的東西名稱即可生成。",
+        "advantage": "把抽象原理轉成可互動的剖面圖，降低理解門檻，適合教學與簡報素材。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/boraiks/illustrate",
+      "original_title": "boraiks/illustrate"
+    },
+    {
+      "id": 42,
+      "title": "madison：開源 Google／Meta 廣告 AI 代理",
+      "brief": "開源 AI 代理，協助管理 Google 與 Meta 廣告投放。",
+      "summary": "madison 是一個開源 AI 代理，專門協助管理 Google 與 Meta 廣告。它把廣告投放與優化流程交給代理處理，讓行銷人員能以較低成本嘗試自動化操作。",
+      "facets": {
+        "problem": "Google 與 Meta 廣告投放設定繁瑣，日常優化耗費行銷人員大量時間。",
+        "method": "以開源 AI 代理直接操作 Google 與 Meta 廣告後台，代為執行投放與管理任務。",
+        "usage": "從 GitHub 取得專案，依說明連結 Google 與 Meta 廣告帳號後即可使用。",
+        "advantage": "開源且聚焦兩大廣告平台，讓團隊能自行部署與調整代理行為，降低自動化門檻。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/zernio-dev/madison",
+      "original_title": "zernio-dev/madison"
+    },
+    {
+      "id": 62,
+      "title": "INTELLECT-4：284B 開源 MoE 模型技術報告",
+      "brief": "Prime Intellect 以統一後訓練堆疊打造 284B 開源模型，聚焦代理任務。",
+      "summary": "Prime Intellect 發布 INTELLECT-4 技術報告，這是一個 284B 參數的混合專家（MoE）模型，從 DeepSeek-V4-Flash-Base 後訓練而來。報告主張，開源權重模型要勝任長時程代理工作，必須把後訓練資料、環境、harness 與 RL 基礎設施一起設計，並以單一統一堆疊涵蓋資料生成等流程。",
+      "facets": {
+        "research_problem": "開源權重模型在長時程代理任務上表現有限，且後訓練資料、環境與 RL 基礎設施往往各自為政。",
+        "core_method": "以 284B 參數 MoE 模型從 DeepSeek-V4-Flash-Base 後訓練，並用涵蓋資料生成、環境與 harness 的統一堆疊協同設計。",
+        "results": "原文未提供具體數據。",
+        "implication": "顯示開源模型要強化代理能力，關鍵在於後訓練全流程的協同設計，而非單點調校；實際效能仍待更多基準驗證。"
+      },
+      "category": "research",
+      "source": "dair-ai Top AI Papers of the Week (December 21 - December 27) - 2026",
+      "url": "https://academy.dair.ai/papers/intellect-4-2612.35428",
+      "original_title": "INTELLECT-4"
+    },
+    {
+      "id": 53,
+      "title": "Decentralized Agent Swarms：多代理何時勝過單一代理",
+      "brief": "Salesforce 以最多 8 個 coding agent 跨模型與基準測試群體協作效益。",
+      "summary": "Salesforce AI Research 研究代理群體（agent swarms）何時能勝過單一代理，實驗以最多 8 個 coding agent，橫跨兩個前沿模型、兩個開源權重模型、五個基準與兩種 harness 進行測試。研究聚焦於平行探索、互相驗證與累積協作能否真正放大推論算力。",
+      "facets": {
+        "research_problem": "多代理群體雖被期待能擴大推論算力，但何時真的優於單一代理並不清楚。",
+        "core_method": "以最多 8 個 coding agent 組成群體，跨多個模型、基準與 harness 系統性比較群體與單代理表現。",
+        "results": "原文未提供具體數據。",
+        "implication": "可作為開發者判斷是否採用多代理架構的參考，但效益高度取決於模型、任務與 harness 設計。"
+      },
+      "category": "research",
+      "source": "dair-ai Top AI Papers of the Week (December 21 - December 27) - 2026",
+      "url": "https://academy.dair.ai/papers/decentralized-agent-swarms-how-do-agents-communicate-and-coordinate-2612.31265",
+      "original_title": "Decentralized Agent Swarms"
+    },
+    {
+      "id": 50,
+      "title": "Skill2Env：把 Agent Skills 變成可執行訓練環境",
+      "brief": "NVIDIA 提出資料配方，將公開 Agent Skills 轉為代理強化學習環境。",
+      "summary": "NVIDIA 研究人員提出 Skill2Env，這是一套代理強化學習的資料配方，把公開的 Agent Skills 轉換成可執行的訓練環境。由於 Agent Skills 本身已描述任務、流程與成功檢查方式，能讓訓練任務分布更貼近人們實際要求代理做的事。",
+      "facets": {
+        "research_problem": "代理強化學習的訓練任務常與真實需求脫節，且環境建置成本高。",
+        "core_method": "把公開 Agent Skills 中描述的任務、工作流程與成功檢查，轉換成可執行的訓練環境。",
+        "results": "原文未提供具體數據。",
+        "implication": "讓代理 RL 的任務分布更貼近實際使用情境，開發者可望用現有技能描述快速擴充訓練環境。"
+      },
+      "category": "research",
+      "source": "dair-ai Top AI Papers of the Week (December 21 - December 27) - 2026",
+      "url": "https://academy.dair.ai/papers/skill2env-reinforcing-agents-with-collective-skills-2612.31936",
+      "original_title": "Skill2Env"
+    },
+    {
+      "id": 56,
+      "title": "End-to-End Scaling Ladders：後訓練也有縮放階梯",
+      "brief": "NVIDIA 建構橫跨預訓練到後訓練的縮放階梯，預測大型訓練成效。",
+      "summary": "NVIDIA 研究團隊指出，預訓練團隊慣用小型模型階梯預測大型訓練成效，但後訓練隨著算力占比提高卻缺乏對應工具。他們建構橫跨預訓練到後訓練的端到端縮放階梯，用來預測大型後訓練的結果。",
+      "facets": {
+        "research_problem": "後訓練占算力比重日增，卻缺乏像預訓練那樣可預測大型訓練成效的縮放階梯。",
+        "core_method": "建構橫跨預訓練與後訓練的端到端縮放階梯，以小規模實驗推估大型訓練表現。",
+        "results": "原文未提供具體數據。",
+        "implication": "有助於後訓練團隊在投入大量算力前先做規模預測，降低試錯成本；實際預測準確度仍待驗證。"
+      },
+      "category": "research",
+      "source": "dair-ai Top AI Papers of the Week (December 21 - December 27) - 2026",
+      "url": "https://academy.dair.ai/papers/end-to-end-scaling-ladders-via-item-response-scaling-laws-2612.36051",
+      "original_title": "End-to-End Scaling Ladders"
+    },
+    {
+      "id": 72,
+      "title": "Bounding Token Divergence：穩定 LLM 強化學習",
+      "brief": "針對推論與訓練引擎機率不一致造成的不穩，提出限制 token 分歧。",
+      "summary": "針對可驗證獎勵的強化學習（RLVR），推論引擎與訓練引擎雖共享權重，卻因浮點非確定性與隨機專家路由而給出不同的 token 機率，造成重要性取樣偏差並使策略梯度訓練不穩。論文提出限制 token 分歧的方法，以解鎖穩定的 LLM 強化學習。",
+      "facets": {
+        "research_problem": "RLVR 的推論與訓練引擎機率不一致，造成重要性取樣偏差，讓策略梯度訓練不穩定。",
+        "core_method": "透過限制推論與訓練之間的 token 機率分歧，降低重要性取樣誤差。",
+        "results": "原文未提供具體數據。",
+        "implication": "對使用分離式推論與訓練架構的 RL 團隊有直接幫助，可望提升訓練穩定性；實際增益仍待實驗驗證。"
+      },
+      "category": "research",
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "url": "https://arxiv.org/abs/2612.42394v1",
+      "original_title": "Bounding Token Divergence to Unlock Stable Reinforcement Learning for Large Language Models"
+    },
+    {
+      "id": 73,
+      "title": "mni-ml/framework：TypeScript 前端、Rust 後端 ML 函式庫",
+      "brief": "以 TypeScript API 搭配 Rust 後端，支援 CUDA 與 WebGPU。",
+      "summary": "這是一個以 TypeScript 提供 API、Rust 作為後端的機器學習函式庫，支援 CUDA 與 WebGPU，設計目標是幫助開發者理解 ML 框架與模型的內部運作。",
+      "facets": {
+        "problem": "想理解 ML 框架與模型內部如何運作，但主流框架抽象層太厚。",
+        "method": "以 TypeScript API 搭配 Rust 後端實作，並支援 CUDA 與 WebGPU 加速。",
+        "usage": "從 GitHub 取得專案，依說明安裝後即可用 TypeScript 撰寫模型。",
+        "advantage": "兼具可讀性與硬體加速，適合學習框架原理與實驗用途。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/mni-ml/framework",
+      "original_title": "mni-ml/framework"
+    },
+    {
+      "id": 74,
+      "title": "Lightricks/LTX-Desktop：開源影片生成桌面應用",
+      "brief": "以 LTX 模型生成影片的開源桌面應用程式。",
+      "summary": "Lightricks 開源的桌面應用程式，可用 LTX 模型生成影片，讓使用者在本機端進行影片生成。",
+      "facets": {
+        "problem": "想用 LTX 模型生成影片，但缺乏好上手的桌面工具。",
+        "method": "以開源桌面應用包裝 LTX 影片生成模型，提供圖形化操作介面。",
+        "usage": "從 GitHub 下載專案並依說明安裝，即可在桌面端使用 LTX 模型生成影片。",
+        "advantage": "免去自行串接模型的工程負擔，適合想快速試用影片生成的創作者。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/Lightricks/LTX-Desktop",
+      "original_title": "Lightricks/LTX-Desktop"
+    },
+    {
+      "id": 75,
+      "title": "agency-agents-zh：277 個即插即用 AI 專家角色",
+      "brief": "支援 20 種工具、涵蓋 20 個部門，可搭配編排器自動協作。",
+      "summary": "專案收錄 277 個即插即用的 AI 專家角色，支援 Claude Code、Cursor、Copilot 等 20 種工具，涵蓋工程、設計、行銷、金融等 20 個部門，並含 64 個中國市場原創智能體。搭配編排器 agency-orchestrator，可用一句話讓多位專家按 DAG 自動協作。",
+      "facets": {
+        "problem": "使用 AI 工具時，常需自行設計角色與分工，跨部門任務難以自動串接。",
+        "method": "提供大量預設專家角色，並以編排器讓多個角色依 DAG 自動協作。",
+        "usage": "從 GitHub 取得角色庫，搭配支援的工具與 agency-orchestrator 編排器即可使用。",
+        "advantage": "角色即插即用、覆蓋面廣，能快速組建多代理工作流程。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/jnMetaCode/agency-agents-zh",
+      "original_title": "jnMetaCode/agency-agents-zh"
+    },
+    {
+      "id": 76,
+      "title": "artex-global：多代理自主滲透測試框架",
+      "brief": "LLM 多代理滲透測試框架，支援多語言，限授權與防禦用途。",
+      "summary": "ARTEX 的全球版，是一套 LLM 多代理自主滲透測試框架，預設英文，可切換韓文、中文、西班牙文與日文，專案標明僅供授權、防禦與偵測用途。",
+      "facets": {
+        "problem": "滲透測試流程繁複，需要可自動化且支援多語言的多代理框架。",
+        "method": "以 LLM 多代理架構執行自主滲透測試，並提供多語言介面。",
+        "usage": "從 GitHub 取得專案，依說明部署後在授權環境中使用。",
+        "advantage": "多代理自動化可提升測試效率，多語言支援便於跨區團隊採用；使用須限於授權範圍。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/jiwoochris/artex-global",
+      "original_title": "jiwoochris/artex-global"
+    },
+    {
+      "id": 77,
+      "title": "vapi-network：買方主導的 x402 API 付款客戶端",
+      "brief": "在 Base 鏈上以 USDC 進行 x402 API 付款的買方客戶端。",
+      "summary": "這是一個由買方控制的客戶端，用於在 Base 鏈上以 USDC 進行 x402 API 付款，讓 API 付費流程由買方自行掌控。",
+      "facets": {
+        "problem": "API 付費與授權流程常由服務方主導，買方缺乏控制權。",
+        "method": "以買方控制的客戶端，在 Base 鏈上透過 x402 協定以 USDC 完成 API 付款。",
+        "usage": "從 GitHub 取得專案，依說明設定錢包與 API 端點後即可使用。",
+        "advantage": "付款由買方掌控、以穩定幣結算，適合需要程式化付費的 API 使用情境。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/vAPI-Network/vapi-network",
+      "original_title": "vAPI-Network/vapi-network"
+    }
+  ],
+  "model": "openrouter:particle-ai/particle-1:free",
+  "date": "2026-12-29",
+  "warnings": [],
+  "failed_sources": [
+    "VentureBeat AI"
+  ]
+}
