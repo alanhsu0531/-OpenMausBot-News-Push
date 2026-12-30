@@ -1,0 +1,331 @@
+{
+  "headline": "Meta AI 長私下言論曝光，主權 AI 與資安成焦點",
+  "items": [
+    {
+      "id": 24,
+      "title": "Meta 首席 AI 長私下錄音曝光後致歉",
+      "brief": "汪滔私下稱人類「愚蠢」、AI 終將超越人類，錄音曝光後公開致歉。",
+      "summary": "Meta 首席 AI 長汪滔（Alexandr Wang）今年夏天在矽谷新創創辦人私人會議的發言被錄音，內容包括批評人類、預測 AI 終將超越人類能力，以及批評自家團隊「一團糟」，經《紐約時報》取得後曝光，他隨後致歉。對外一向傳達樂觀 AI 敘事的 Meta，私下說法與公開立場出現明顯落差。",
+      "facets": {
+        "event": "汪滔在今年夏天一場針對矽谷新創創辦人的私人會議中發表相關言論，錄音由《紐約時報》取得並報導，他隨後公開致歉。",
+        "background": "Meta 近年在超級智慧實驗室投入鉅資並大舉挖角，29 歲的汪滔出任首席 AI 長，對外持續傳達 AI 帶來機會的樂觀敘事。",
+        "impact": "私下與公開說法的落差，可能加深外界對 Meta AI 治理與對外溝通的疑慮，也讓「AI 取代人類工作」的爭議再被放大。",
+        "outlook": "後續值得觀察 Meta 是否調整對外溝通策略，以及此事是否影響人才招募與合作夥伴關係。"
+      },
+      "category": "company",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/30/frank-wang-slaps-mark-zuckerberg/",
+      "original_title": "狂言 AI 終將超越人類、狠批自家團隊「一團糟」，Meta 首席 AI 長私下錄音曝光急致歉"
+    },
+    {
+      "id": 9,
+      "title": "Cohere 與 Aleph Alpha 完成合併",
+      "brief": "兩家業者正式合併，統一以 Cohere 品牌營運，擴大主權 AI 業務。",
+      "summary": "加拿大 AI 業者 Cohere 與德國業者 Aleph Alpha 宣布正式完成合併，未來統一以 Cohere 品牌在全球營運。Cohere 將結合自身企業 AI 平台與安全部署能力，以及 Aleph Alpha 服務歐洲公部門與高度監管產業的經驗，擴大主權 AI 業務。",
+      "facets": {
+        "event": "Cohere 與 Aleph Alpha 宣布正式完成合併，合併後統一以 Cohere 品牌在全球營運。",
+        "background": "歐洲對資料主權與監管合規的需求升高，各國政府與受監管產業傾向採用可在地部署、資料不外流的模型。",
+        "impact": "結合企業平台與歐洲公部門經驗後，將直接與 OpenAI、Anthropic 及歐洲本地業者競爭政府與高度監管市場。",
+        "outlook": "觀察合併後的產品線整合進度、歐洲政府訂單爭取情況，以及是否帶動更多跨國 AI 業者整併。"
+      },
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/181671",
+      "original_title": "Cohere與Aleph Alpha完成合併，擴大AI業務並推動歐洲主權AI基礎設施發展"
+    },
+    {
+      "id": 25,
+      "title": "日本啟動政府主權 AI 模型採購",
+      "brief": "要求模型可自主部署於政府雲、不依賴外部網路，2027 年 4 月公布結果。",
+      "summary": "日本數位廳 12 月 28 日宣布啟動政府共用 AI 平台「源內」（GENAI）的基礎模型使用權採購，要求業者提供可由政府自行部署運行的模型，不得依賴外部網路，也不得將輸入、輸出與日誌傳送給業者或第三方。數位廳並自行設計 300 道測試題評估對日本行政實務的適用性，預計 2027 年 4 月上旬公布遴選結果。",
+      "facets": {
+        "event": "日本數位廳 12 月 28 日啟動「源內」平台基礎模型使用權採購，預計 2027 年 4 月上旬公布遴選結果。",
+        "background": "日本推動 AI 主權政策，希望政府資料與模型運作不依賴外部雲端服務與國外業者。",
+        "impact": "對模型業者形成「可地端部署、資料不外流」的硬門檻，也為其他國家政府採購立下規格範本。",
+        "outlook": "觀察哪些業者入選、300 道測試題的設計方式，以及其他國家是否跟進類似採購條件。"
+      },
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/181773",
+      "original_title": "日本政府啟動主權AI模型採購，要求可自主部署於政府雲、不依賴外部網路"
+    },
+    {
+      "id": 15,
+      "title": "MyData 近 46 萬戶戶籍資料疑外洩",
+      "brief": "駭客疑用 AI 工具繞過身分驗證，透過 API 少量多次下載戶籍資料。",
+      "summary": "數發部 12 月 29 日公布 MyData 平台重大資安事件，研判駭客利用 AI 工具繞過身分驗證機制，透過與內政部戶政系統介接的 API，以少量、多次方式取得戶籍與身分證相關資料，可能約 45 萬 8,986 戶受影響。該驗證程式 7 月上線前後經多次資安檢測、滲透測試與 AI 源碼檢測都未發現弱點，事發後改用另一款先進 AI 工具才找出。",
+      "facets": {
+        "event": "數發部 12 月 29 日公布 MyData 平台資料疑遭不當下載，初判可能涉及 45 萬 8,986 戶。",
+        "background": "存在弱點的身分驗證程式於今年 7 月上線前後，曾多次通過資安檢測、滲透測試與 AI 源碼檢測。",
+        "impact": "顯示既有檢測流程對 AI 輔助攻擊存在盲點，也衝擊民眾對政府資料介接 API 的安全信任。",
+        "outlook": "觀察數發部強化 API 安全的具體措施，以及是否全面檢討第三方介接與 AI 源碼檢測流程。"
+      },
+      "category": "company",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/181788",
+      "original_title": "MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全"
+    },
+    {
+      "id": 13,
+      "title": "小鵬執行長：人形機器人將比賣車賺",
+      "brief": "何小鵬預期 3 到 4 年內，人形機器人業務獲利將超過汽車業務。",
+      "summary": "小鵬汽車創辦人兼執行長何小鵬接受 TechCrunch 訪問時表示，預期公司人形機器人業務在 3 到 4 年內，獲利將超過汽車業務。車廠正把自駕與 AI 能力延伸到人形機器人，若預測成真，將改變市場對車廠的估值邏輯。",
+      "facets": {
+        "event": "何小鵬接受 TechCrunch 訪問時表示，預期人形機器人業務 3 到 4 年內獲利將超過汽車業務。",
+        "background": "小鵬同時布局電動車與機器人，車廠正把自駕與 AI 技術能力延伸到人形機器人產品線。",
+        "impact": "若預測成真，機器人可能成為車廠新一輪競爭焦點，也改變投資人對車廠的估值方式。",
+        "outlook": "觀察人形機器人的量產時程、實際出貨量與商業場景落地情況。"
+      },
+      "category": "company",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "original_title": "XPeng CEO says humanoid robots could become more profitable than its cars"
+    },
+    {
+      "id": 26,
+      "title": "輝達開源電腦操作代理 NOCA",
+      "brief": "NVIDIA 開源電腦自動化代理，主打在安全環境中操作電腦。",
+      "summary": "輝達在 Product Hunt 上釋出開源專案 NVIDIA Open Computer Agent（NOCA），定位為可安全執行電腦自動化任務的 AI 代理。對想研究或測試「會操作電腦的代理」的團隊來說，多了一個由大廠開源釋出的選項。",
+      "facets": {
+        "problem": "想讓 AI 代理自動操作電腦完成任務，同時避免直接開放系統權限帶來的安全風險。",
+        "method": "以開源方式提供可在受控環境中執行電腦自動化任務的代理框架。",
+        "usage": "從 Product Hunt 頁面連結取得開源專案，依說明在本機或沙箱環境部署後指派任務。",
+        "advantage": "由輝達開源釋出，適合用來測試與研究電腦操作型代理，降低自行打造執行環境的門檻。"
+      },
+      "category": "tools",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/nvidia",
+      "original_title": "NVIDIA Open Computer Agent (NOCA)"
+    },
+    {
+      "id": 27,
+      "title": "Kanti TTS：254KB 純 CPU 語音模型",
+      "brief": "開源神經 TTS 模型，最小版本僅 254KB，不需 GPU 即可執行。",
+      "summary": "Hacker News Show HN 出現開源專案 Kanti TTS，主打極小體積的神經文字轉語音模型，針對常用詞彙的清晰語音最佳化。目前釋出 254KB 的 Kanti Tiny 與 5.4MB 的 Kanti Small 兩個預覽版本，後者仍在訓練中。",
+      "facets": {
+        "problem": "想在 CPU 上、幾乎不佔空間地執行神經語音合成，解決小裝置或離線場景難以跑 TTS 的問題。",
+        "method": "以極小參數量的神經 TTS 模型，針對常用詞彙最佳化語音品質，推出 254KB 與 5.4MB 兩種版本。",
+        "usage": "專案開源並提供免費試用，可直接下載模型在 CPU 環境推論。",
+        "advantage": "體積小、免 GPU，適合嵌入式、離線與資源受限的應用場景。"
+      },
+      "category": "tools",
+      "source": "Hacker News Show HN",
+      "url": "https://kantiai.com/",
+      "original_title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model"
+    },
+    {
+      "id": 43,
+      "title": "claudus：Claude Code 的開源圖形介面",
+      "brief": "免費開源編輯器，可逐步檢視 Claude Code 每項變更並同時跑多個代理。",
+      "summary": "GitHub 專案 claudus 推出免費開源的 Claude Code 編輯器與圖形介面，支援 Mac、Windows 與 Linux。使用者可看到每個執行步驟、檢查每一項變更，並同時執行多個代理，讓命令列代理的操作過程更可視化。",
+      "facets": {
+        "problem": "使用 Claude Code 時難以逐步檢視每次修改，也不方便同時管理多個代理。",
+        "method": "提供跨平台的免費開源編輯器與 GUI，呈現每個步驟、每項變更，並支援多代理並行。",
+        "usage": "從 GitHub 專案下載對應平台版本安裝，接上 Claude Code 後即可使用。",
+        "advantage": "把命令列代理的操作過程視覺化，降低審核變更與多代理協作的難度。"
+      },
+      "category": "tools",
+      "source": "GitHub 新興專案",
+      "url": "https://github.com/HHAKOBIAN/claudus",
+      "original_title": "HHAKOBIAN/claudus"
+    },
+    {
+      "id": 33,
+      "title": "Chorus Review：多模態程式碼審查",
+      "brief": "針對 AI 生成的大型 PR，用多模態審查補回變更脈絡。",
+      "summary": "Chorus 創辦人 Ariel 在 Hacker News 分享 Chorus Review，指出團隊使用 AI 工具後開發變快，但大型 PR 幾乎無法審查，堆疊 PR 也留不住原始脈絡。Chorus Review 以多模態審查方式呈現變更與其推理背景，目標是解決程式碼審查瓶頸。",
+      "facets": {
+        "problem": "團隊用 AI 工具後 PR 又大又快，程式碼審查成為瓶頸，堆疊 PR 也留不住原始脈絡。",
+        "method": "以多模態審查方式呈現變更內容與其推理背景，協助審查者掌握大型 PR 的來龍去脈。",
+        "usage": "由 Chorus 提供，團隊註冊後接入既有的程式碼審查流程。",
+        "advantage": "針對 AI 生成程式碼的審查情境設計，有機會縮短大型變更的審查時間。"
+      },
+      "category": "tools",
+      "source": "Hacker News Show HN",
+      "url": "https://buildwithchorus.com/review",
+      "original_title": "Show HN: Chorus Review – multimodal review to solve the code review bottleneck"
+    },
+    {
+      "id": 30,
+      "title": "Trapman：給 AI 攻擊代理的蜜罐迷宮",
+      "brief": "用蜜罐加焦油坑拖慢 ARTEX 類攻擊代理，消耗其 token。",
+      "summary": "開發者在 Hacker News 分享 Trapman，起因是看到 ARTEX 這類自主攻擊代理後，思考如何打造一個會即時變化的誘捕環境。Trapman 結合蜜罐、焦油坑與迷宮，等攻擊者進來探索後再動態生成內容，拖慢速度並消耗其 token。",
+      "facets": {
+        "problem": "像 ARTEX 這類 AI 攻擊代理會自動大量探索，防守方缺乏能拖慢它們的誘餌環境。",
+        "method": "打造蜜罐＋焦油坑＋迷宮式的誘捕環境，在攻擊者開始探索後動態生成內容。",
+        "usage": "從 Hacker News Show HN 的專案連結取得，自行部署誘捕環境。",
+        "advantage": "以相對低成本消耗攻擊代理的資源與 token，替防守方爭取偵測與應變時間。"
+      },
+      "category": "tools",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/colombo-77/trapman",
+      "original_title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX"
+    },
+    {
+      "id": 51,
+      "title": "X0R：重注入正規化詞嵌入穩定訓練",
+      "brief": "在每個 block 輸入重注入縮放後的詞嵌入，讓 Transformer 敢用高學習率。",
+      "summary": "論文指出 Transformer 使用較高學習率可縮短訓練並改善最終 loss，但常出現 loss 突升與發散。作者提出 X0R，在每個 block 輸入處把詞嵌入重新縮放到殘差串流的範數，並透過可學習的逐層閘門加入，且不改動殘差結構。",
+      "facets": {
+        "research_problem": "Transformer 用高學習率可縮短訓練、改善最終 loss，但常觸發 loss 突升與發散。",
+        "core_method": "在每個 block 輸入處，把 token embedding 重新縮放到殘差串流的範數，再以可學習的逐層閘門加入，不改變殘差結構。",
+        "results": "原文未提供具體數據。",
+        "implication": "若效果成立，可用較高學習率加速訓練，改動小、易整合到現有架構；實際增益仍待不同規模驗證。"
+      },
+      "category": "research",
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "url": "https://arxiv.org/abs/2612.45945v1",
+      "original_title": "Re-injecting the Normalized Token Embedding Stabilizes Transformer Training at High Learning Rates"
+    },
+    {
+      "id": 53,
+      "title": "Rubric-Guided Harness Evolution",
+      "brief": "在執行證據與 harness 修改之間加入行為 rubric，引導自動演化。",
+      "summary": "現有自動演化 agent harness 的方法，直接從執行證據跳到修改 harness，缺乏中介。這篇論文提出 rubric 引導的 harness 演化（RHE），在兩者之間加入行為 rubric，描述期望行為、適用情境與邊界條件，再據此引導修改。",
+      "facets": {
+        "research_problem": "現有自動演化 harness 的方法直接從執行證據跳到修改，缺乏行為規範的中介，容易改錯方向。",
+        "core_method": "在證據與修改之間加入行為 rubric，描述期望行為、適用情境與邊界條件，再據此引導 harness 演化。",
+        "results": "原文未提供具體數據。",
+        "implication": "提供不更動模型權重就能改進 agent 的路徑，適合用開源 harness 做自動調校的團隊；rubric 設計品質會是關鍵。"
+      },
+      "category": "research",
+      "source": "dair-ai Top AI Papers of the Week (December 21 - December 27) - 2026",
+      "url": "https://academy.dair.ai/papers/from-failures-to-evolution-behavioral-rubrics-for-self-evolving-agent-harnesses-2612.33053",
+      "original_title": "Rubric-Guided Harness Evolution"
+    },
+    {
+      "id": 65,
+      "title": "Skill Lock-In：自演化代理的有害技能",
+      "brief": "AWS 研究指出技能庫會殘留有害技能，提出 PAWL 隨機停用做對照。",
+      "summary": "AWS 研究團隊指出，自演化代理的技能庫可能保留有害技能，因為技能使用稀疏、評審回饋過於樂觀與路由變動，讓測得的危害太小而無法觸發移除。他們提出 PAWL，在技能本該被使用的部分任務中隨機停用該技能，讓每個技能都有任務匹配的對照組。",
+      "facets": {
+        "research_problem": "自演化代理的技能庫可能殘留有害技能，稀疏使用、樂觀的評審回饋與路由變動讓危害被低估而無法移除。",
+        "core_method": "PAWL 在技能本該被使用的部分任務中隨機停用該技能，讓每個技能都有任務匹配的對照組可比較。",
+        "results": "原文未提供具體數據。",
+        "implication": "對維護自演化 agent 技能庫的團隊是實用的檢查機制，代價是部分任務需犧牲技能使用。"
+      },
+      "category": "research",
+      "source": "dair-ai Top AI Papers of the Week (December 21 - December 27) - 2026",
+      "url": "https://academy.dair.ai/papers/skill-lock-in-silent-retirement-failures-in-self-evolving-llm-skill-libraries-2612.38463",
+      "original_title": "Skill Lock-In"
+    },
+    {
+      "id": 68,
+      "title": "Self-Induced Livelock：壓縮造成的代理迴圈",
+      "brief": "上下文壓縮會讓 coding agent 陷入迴圈，換成腳本也照樣重複。",
+      "summary": "研究指出上下文壓縮可能讓 coding agent 陷入迴圈：摘要丟掉模型需要的檔案，重讀又觸發下一次壓縮。作者改用腳本取代模型，在所有檔案齊備時立即行動，結果腳本仍陷入迴圈，證明問題出在 harness 的壓縮機制而非模型本身。",
+      "facets": {
+        "research_problem": "上下文壓縮可能讓 coding agent 陷入迴圈：摘要丟掉模型需要的檔案，重讀又觸發下一次壓縮。",
+        "core_method": "作者以腳本取代模型，在所有檔案齊備時立即行動，藉此隔離模型因素，驗證迴圈來自 harness 的壓縮機制。",
+        "results": "原文提到其中一次 Hermes harness 執行送出 1.32 億輸入 token，其餘未提供具體數據。",
+        "implication": "提醒 harness 開發者壓縮策略本身可能造成無限迴圈與成本暴增，需加入防護與監控。"
+      },
+      "category": "research",
+      "source": "dair-ai Top AI Papers of the Week (December 21 - December 27) - 2026",
+      "url": "https://academy.dair.ai/papers/self-induced-livelock-in-llm-agent-harnesses-2612.29384",
+      "original_title": "Self-Induced Livelock"
+    },
+    {
+      "id": 66,
+      "title": "PanGlyph：把 VLM 擴展到書寫系統長尾",
+      "brief": "提出涵蓋 63 種語言、25 種文字系統的 OCR 基準 WOCR。",
+      "summary": "論文指出多數視覺語言模型只能好好讀不到十種文字系統，OCR 評測也幾乎只涵蓋拉丁與中文。作者提出涵蓋 63 種語言、25 種文字系統的語言平行 OCR 基準 WOCR，並把 VLM 擴展到書寫系統的長尾。",
+      "facets": {
+        "research_problem": "多數 VLM 只能好好讀不到十種文字系統，OCR 評測也幾乎只涵蓋拉丁與中文。",
+        "core_method": "提出涵蓋 63 種語言、25 種文字系統的語言平行 OCR 基準 WOCR，並擴展 VLM 到書寫系統的長尾。",
+        "results": "原文未提供具體數據。",
+        "implication": "對需要處理多語文件的 OCR 與文件 AI 應用有直接價值，也提供更公平的評測基準。"
+      },
+      "category": "research",
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "url": "https://arxiv.org/abs/2612.45915v1",
+      "original_title": "PanGlyph: Expanding VLMs to the long tail of writing systems"
+    },
+    {
+      "id": 76,
+      "title": "RocketRide：C++ 打造的 AI meta-harness",
+      "brief": "開源 AI meta-harness，主打企業級 C++ runtime 與可長期運行的代理。",
+      "summary": "GitHub 熱門專案 rocketride-server 是一個開源 AI meta-harness，主打以 C++ 打造企業級 runtime，可建置、測試並發布能長期穩定運行的代理。適合想把 agent 從實驗推進到生產環境的團隊。",
+      "facets": {
+        "problem": "想把 agent 從實驗推到生產，需要可測試、可發布且耐用的執行環境。",
+        "method": "以 C++ 打造企業級 runtime 的開源 AI meta-harness，支援建置、測試與發布 durable agents。",
+        "usage": "從 GitHub 取得專案，依文件建置並部署自己的 agent。",
+        "advantage": "主打生產級執行環境與 C++ 效能，適合需要長期穩定運行的 agent 服務。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/rocketride-org/rocketride-server",
+      "original_title": "rocketride-org/rocketride-server"
+    },
+    {
+      "id": 77,
+      "title": "hermes-desktop：Hermes Agent 桌面伴侶",
+      "brief": "為 Hermes Agent 提供桌面端應用程式，方便日常操作與監看。",
+      "summary": "GitHub 熱門專案 hermes-desktop 是 Hermes Agent 的桌面伴侶應用程式，讓使用者在桌面環境操作與監看這個代理。對習慣圖形介面的人來說，可減少在終端機之間切換。",
+      "facets": {
+        "problem": "使用 Hermes Agent 時缺乏桌面端伴侶，操作與監看較不方便。",
+        "method": "提供 Hermes Agent 的桌面應用程式，作為命令列之外的圖形操作入口。",
+        "usage": "從 GitHub 下載對應平台版本安裝，搭配 Hermes Agent 使用。",
+        "advantage": "把命令列代理帶到桌面，降低日常使用與監看的門檻。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/fathah/hermes-desktop",
+      "original_title": "fathah/hermes-desktop"
+    },
+    {
+      "id": 78,
+      "title": "peon-ping：用苦工語音提醒 agent 狀態",
+      "brief": "用《魔獸爭霸 III》苦工語音通知 Claude Code 等代理的狀態。",
+      "summary": "GitHub 專案 peon-ping 用《魔獸爭霸 III》的苦工語音等音效，替 Claude Code、Codex、IDE 與各種 AI 代理發出通知。目的是讓使用者不必一直盯著終端機等任務結束。",
+      "facets": {
+        "problem": "同時跑 Claude Code、Codex 等代理時，得一直盯著終端機等任務結束。",
+        "method": "以《魔獸爭霸 III》苦工語音等音效，在代理需要使用者時發出通知。",
+        "usage": "從 GitHub 安裝後，設定要監聽的 IDE 或 AI 代理。",
+        "advantage": "用聲音取代盯螢幕，可同時處理其他工作，減少空等時間。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/PeonPing/peon-ping",
+      "original_title": "PeonPing/peon-ping"
+    },
+    {
+      "id": 79,
+      "title": "career-ops：開源 AI 求職代理",
+      "brief": "彙整數百萬職缺、依履歷評分並客製履歷，最後由你按下送出。",
+      "summary": "GitHub 熱門專案 career-ops 是開源 AI 求職代理，彙整數萬家公司的數百萬筆職缺，依履歷以 1 到 5 分替每份工作評分，並客製 ATS 友善的履歷與求職信，另提供面試準備與申請追蹤。整套流程在本機的 Claude Code、Codex 等 AI CLI 中執行，送出申請仍由使用者自己決定。",
+      "facets": {
+        "problem": "求職要面對大量職缺，逐一比對履歷與客製化申請非常花時間。",
+        "method": "以開源 AI 求職代理彙整職缺、依履歷評分，並自動客製 ATS 友善的履歷與求職信，同時提供面試準備與追蹤。",
+        "usage": "在 Claude Code、Codex 等 AI CLI 中本機執行，最後由使用者自行按下送出。",
+        "advantage": "流程自動化但保留人工送出，兼顧效率與對申請內容的掌控權。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "original_title": "career-ops-hq/career-ops"
+    },
+    {
+      "id": 80,
+      "title": "omlx：Apple Silicon 的 LLM 推論伺服器",
+      "brief": "支援 continuous batching 與 SSD 快取，可從 macOS 選單列管理。",
+      "summary": "GitHub 熱門專案 omlx 是針對 Apple Silicon 的 LLM 推論伺服器，支援 continuous batching 與 SSD 快取，並可直接從 macOS 選單列管理。對想在 Mac 上自架模型服務的人來說，多了一個本地選項。",
+      "facets": {
+        "problem": "在 Apple Silicon 上跑本地 LLM 服務，需要更好的吞吐與記憶體管理。",
+        "method": "提供支援 continuous batching 與 SSD 快取的推論伺服器，並可從 macOS 選單列管理。",
+        "usage": "從 GitHub 安裝後，在 macOS 選單列啟動與管理服務。",
+        "advantage": "針對 Apple Silicon 最佳化，方便在 Mac 上自架模型服務。"
+      },
+      "category": "lab",
+      "source": "AI研究所・GitHub 熱門開源",
+      "url": "https://github.com/jundot/omlx",
+      "original_title": "jundot/omlx"
+    }
+  ],
+  "model": "openrouter:particle-ai/particle-1:free",
+  "date": "2026-12-30",
+  "warnings": [],
+  "failed_sources": [
+    "VentureBeat AI"
+  ]
+}
