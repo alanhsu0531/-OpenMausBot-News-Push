@@ -1,0 +1,833 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T02:55:31.684096+00:00",
+  "lookback_hours": 26,
+  "categories": {
+    "company": {
+      "name": "AI 科技公司新聞",
+      "items": [
+        {
+          "category": "company",
+          "source": "TechCrunch AI",
+          "title": "How to get the AI pop-ups in your Google Docs to go away",
+          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+          "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+          "published": "2026-12-30T15:27:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "The Verge AI",
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+          "published": "2026-12-30T14:28:47+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "美國保險比價平臺支援MCP，AI代理可取得多家車險的核實費率",
+          "url": "https://www.ithome.com.tw/news/181816",
+          "summary": "美國保險比價平臺業者Jerry近日宣布支援MCP，開放個人AI代理代為提交投保資料，只需填寫一次資料，就能取得不同保險公司的汽車保險報價。這項服務不只讓AI代理取得初步估算的價格，還可以獲得保險公司核實資料後的費率，最後購買保單及付款仍須由消費者本人完成。 Jerry表示，AI代理代辦車險比價常見兩種做法，一是AI代理到比價網站取得初步估價，但實際投保時的保費可能有所不同；另一種是AI代理逐一到各家保險公司官網填寫資料取得報價，相當費時，也不易直接比較各家保單的保障內容。",
+          "published": "2026-12-31T08:12:28+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "既是金主又是賣家！輝達深度綁定「Neocloud」生態圈，分析師預警 2027 年恐爆併購潮",
+          "url": "https://technews.tw/2026/12/31/nvidia-funded-an-explosion-of-ai-companies-now-it-might-leave-them-hanging/",
+          "summary": "據 The Verge 於 2026 年 12 月 30 日引述 PitchBook 資料報導，輝達（Nvid […]",
+          "published": "2026-12-31T02:55:10+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "「人類真的很笨！」Meta AI 長 Alexandr Wang 閉門談話曝光，事後為用詞道歉",
+          "url": "https://www.inside.com.tw/article/43294-meta-ai-chief-alexandr-wang-humans-stupid-leaked-audio-apology",
+          "summary": "Wang 在事後聲明中表示，他重視 AI 風險，也相信有辦法降低這些風險，這正是團隊每天投入的工作。",
+          "published": "2026-12-30T17:24:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "The Verge AI",
+          "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
+          "published": "2026-12-30T13:00:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "微軟分析2027年AI資安趨勢，AI代理安全控管、網路犯罪自動化與AI輔助犯罪調查成焦點",
+          "url": "https://www.ithome.com.tw/news/181812",
+          "summary": "隨著AI代理逐漸深入企業營運流程，其身分、存取權限及操作行為也成為企業須關注的資安議題。微軟近期分析2027年AI發展趨勢，在資安方面，特別關注AI代理的安全管理、犯罪分子利用AI將詐騙作業自動化的情況，以及AI在網路犯罪調查方面的應用。 AI代理需要存取企業資料、應用程式、工具及其他AI代理才能執行任務，但這些存取權限也使其成為企業內部新的資安風險來源。即使AI代理起初能正常執行任務，也可能因輸入資料或任務情境改變而出現非預期行為。",
+          "published": "2026-12-31T08:12:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "微軟開發者推廣人員撰文「我受夠軟體了」，稱工程技能如今大致無用",
+          "url": "https://technews.tw/2026/12/31/a-microsoft-developer-says-engineering-skills-are-largely-useless-now/",
+          "summary": "微軟首席開發者推廣人員 Burke Holland 在部落格發文，認為 AI 讓軟體開發變成提示詞，自己不再驚 […]",
+          "published": "2026-12-31T02:40:03+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "數發部證實 MyData 遭 AI 工具繞過身分驗證，45.9 萬戶戶籍謄本欄位恐遭下載",
+          "url": "https://www.inside.com.tw/article/43286-moda-mydata-ai-bypass-authentication-458986-households-registry-api-leak-december-29",
+          "summary": "數發部 12 月 29 日證實，駭客以 AI 工具繞過 MyData 的身分驗證程式，再透過內政部戶籍資料庫的介接 API，讀取 458,986 戶戶籍謄本欄位資料，約占全國戶數 4.6%。",
+          "published": "2026-12-30T17:19:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "The Verge AI",
+          "title": "The year AI hacked it all",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+          "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]",
+          "published": "2026-12-30T12:00:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "Proofpoint完成63億美元併購Varonis，擴大企業資料與AI代理安全布局",
+          "url": "https://www.ithome.com.tw/news/181789",
+          "summary": "資安業者Proofpoint已完成對資料安全業者Varonis的併購，交易金額約63億美元，比原定的2027年上半年提前交割。Varonis已成為Proofpoint全資子公司，其股票也已停止在那斯達克市場交易。",
+          "published": "2026-12-31T08:12:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "中國買家赴韓現金掃貨輝達管制 GPU，美方恐擴大列管韓企並強制追蹤晶片",
+          "url": "https://technews.tw/2026/12/31/south-korea-transshipping-nvidia-chips/",
+          "summary": "因美國出口管制而無法直接進口輝達（NVIDIA）高階 GPU 的中國買家，正轉往韓國尋求貨源。據韓媒引述業界人 […]",
+          "published": "2026-12-31T02:30:45+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "Firecrawl 推出人物搜尋，讓ChatGPT 與 Claude 可查 2.5 億筆職場檔案",
+          "url": "https://www.inside.com.tw/article/43285-firecrawl-people-search-chatgpt-claude-250-million-profiles-65-providers-alexandria",
+          "summary": "Firecrawl 推出 ChatGPT 與 Claude 適用的人物搜尋，可依職位、公司與地點搜尋超過 2.5 億筆檔案，並在 65 家以上的人物資料供應商之間自動換源。使用者需要登入 Firecrawl 帳號或使用 API key。",
+          "published": "2026-12-30T16:24:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "The Verge AI",
+          "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+          "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+          "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+          "published": "2026-12-30T11:00:48+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "分析2027年資安發展趨勢，Forcepoint點出AI代理治理缺口、軟體供應鏈攻擊與雲端服務集中化風險",
+          "url": "https://www.ithome.com.tw/news/181772",
+          "summary": "資安業者Forcepoint公布2027年四大資安趨勢預測，從AI代理管理、軟體供應鏈安全、法規遵循及雲端資安架構等面向，分析企業導入AI及雲端服務後，既有管理制度、存取權限及資安防護機制所面臨的挑戰。",
+          "published": "2026-12-31T08:12:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "機器人搶飯碗，韓國工會為勞工爭取共存權",
+          "url": "https://technews.tw/2026/12/31/robots-enter-factories-south-koreas-manufacturing-sector-seeks-a-path-for-human-machine-coexistence/",
+          "summary": "當 AI 與人型機器人逐步進入工廠，如何保障人類員工的工作權，已成為韓國製造業勞資談判的核心議題。現代汽車已與 […]",
+          "published": "2026-12-31T02:17:38+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "Claude Desktop 被挖出監控使用者電腦，Anthropic 稱是反帳號農場測試且已關閉",
+          "url": "https://www.inside.com.tw/article/43284-claude-desktop-umber-finch-device-check-module-reverse-engineering-anthropic-test-turned-off",
+          "summary": "獨立研究專案 LiteLoaderCC 逆向 Claude Desktop，發現內附加密的 Umber Finch 模組，離線執行會跑 153 次系統查詢並產出 136 個欄位的報告。Anthropic 工程師證實這是針對部分帳號的測試，目的是抓帳號農場與轉售，現已關閉。",
+          "published": "2026-12-30T04:20:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "Telegram語音辨識模型TinyASR改採Apache 2.0授權，支援手機離線轉錄",
+          "url": "https://www.ithome.com.tw/news/181815",
+          "summary": "通訊軟體業者Telegram於12月29日將旗下語音辨識程式庫與模型TinyASR的開源授權從GPLv3或更新版本改為Apache 2.0，開發人員可將TinyASR整合至專有軟體，無須因此公開整套應用程式的原始碼。TinyASR支援75種語言與書寫變體，使用者下載模型後，即可在手機上將語音轉為文字，無須將錄音上傳至雲端伺服器。",
+          "published": "2026-12-30T07:12:51+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "iOS 28 三大傳聞搶先看：多工與通知中心大改版、Siri 升級 AI 代理",
+          "url": "https://technews.tw/2026/12/31/ios-28-three-new-features/",
+          "summary": "蘋果（Apple）下一代行動作業系統 iOS 28 預計 2027 年 6 月初在全球開發者大會（WWDC）發 […]",
+          "published": "2026-12-31T02:10:27+00:00"
+        },
+        {
+          "category": "company",
+          "source": "INSIDE",
+          "title": "Google 聖誕節遭駭！兩款 Gemini 4 模型程式碼遭竊，下一代模型未見受影響",
+          "url": "https://www.inside.com.tw/article/43287-google-gemini-4-hydrogen-carbon-code-theft",
+          "summary": "Google 證實，攻擊者於聖誕節期間入侵獨立的雲端測試環境，取得 Gemini 4 Hydrogen 與 Carbon 的程式碼副本，但尚未說明是否涉及模型權重。",
+          "published": "2026-12-30T03:40:00+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "Meta與AMD改良PyTorch梯度運算，部分模型單步訓練時間縮短近一成",
+          "url": "https://www.ithome.com.tw/news/181811",
+          "summary": "Meta與AMD開發團隊12月29日公布開源深度學習框架PyTorch在AMD GPU上的效能最佳化成果，改良推薦模型訓練時加總梯度的演算法，減少GPU大量執行緒爭相寫入同一記憶體位置的情形。Meta在實際運作的部分模型上測試，結果顯示，每個訓練步驟所需的時間縮短5%至8%。",
+          "published": "2026-12-30T05:12:54+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "紐時：黃仁勳協助星企 Megaspeed 拓展中國 AI 業務，一場晚宴牽出 8.2 億美元交易",
+          "url": "https://technews.tw/2026/12/31/jensen-huang-singapore-megaspeed-820m-deal-bypasses-us-chip-ban/",
+          "summary": "《紐約時報》（The New York Times）於 2026 年 12 月 29 日發布調查報導。報導引述 […]",
+          "published": "2026-12-31T01:50:55+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "OpenCode強化AI代理自動化能力，開放腳本直接呼叫內部API",
+          "url": "https://www.ithome.com.tw/news/181808",
+          "summary": "開源AI程式開發工具OpenCode於12月29日發布2.7.0版，AI代理可透過腳本直接呼叫OpenCode內部API，管理工作階段與背景作業，開發人員也可個別設定各項操作的存取權限。新版還調整子代理回報工作結果的時機，預設須等背景作業完成後才回報。 OpenCode內建程式碼模式（Code Mode），AI代理可自行撰寫及執行腳本，將原本須分別呼叫多項工具才能完成的工作，整合在一段程式碼中執行。新版開放代理在腳本中使用JavaScript的fetch()函式，直接呼叫OpenCode內部API。",
+          "published": "2026-12-30T04:12:24+00:00"
+        },
+        {
+          "category": "company",
+          "source": "科技新報",
+          "title": "Palantir 深化與美軍合作 Maven 營收估倍增",
+          "url": "https://technews.tw/2026/12/31/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027/",
+          "summary": "AI 數據分析軟體商 Palantir 持續深化與美軍合作，為美國國防部開發的 AI 戰場管理系統 Maven […]",
+          "published": "2026-12-31T01:40:04+00:00"
+        },
+        {
+          "category": "company",
+          "source": "iThome",
+          "title": "【資安日報】12月30日，MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全",
+          "url": "https://www.ithome.com.tw/news/181805",
+          "summary": "本日新聞焦點 ● MyData近46萬戶戶籍資料疑外洩，數發部將強化API安全 ● 駭客竊走Google Gemini 4 Hydrogen、Carbon部分版本程式碼 ● Vim修補終端機版高風險漏洞，開啟特製文字檔就可能執行系統命令",
+          "published": "2026-12-30T02:12:16+00:00"
+        }
+      ]
+    },
+    "tools": {
+      "name": "AI 新工具",
+      "items": [
+        {
+          "category": "tools",
+          "source": "Product Hunt",
+          "title": "AI USB Hub",
+          "url": "https://www.producthunt.com/products/ai-usb-hub",
+          "summary": "Let your AI agent reboot one USB device at a time Discussion | Link",
+          "published": "2026-12-30T05:44:16+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "Hacker News Show HN",
+          "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+          "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+          "summary": "got tired of apple's native screen sharing and I already had a helper app I built for running local ci/cd over Tailscale so I added screen sharing to it. For context - I have a few Macs that I originally built strict to run CI on. ssh gets you pretty far until you inevitably need to dismiss a keychain prompt, notarize something, etc. I also have tried a lot of the other screenshare apps but I hated the subscriptions. so we added native p2p screen sharing to strict. - screen capture via screencapturekit - hw accelerated hevc via videotoolbox (h.264 fallback) - zero copy gpu decode via iosurfac…",
+          "published": "2026-12-30T19:16:35+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "DeadInternetStudios/wet-pixels",
+          "url": "https://github.com/DeadInternetStudios/wet-pixels",
+          "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+          "published": "2026-12-30T17:21:59+00:00",
+          "stars": 2228,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "Product Hunt",
+          "title": "CPM-o Desktop",
+          "url": "https://www.producthunt.com/products/minicpm-4-0",
+          "summary": "Talk to your AI agent while it works Discussion | Link",
+          "published": "2026-12-30T02:56:05+00:00"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "andrew-babo/gflow4ai",
+          "url": "https://github.com/andrew-babo/gflow4ai",
+          "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+          "published": "2026-12-29T09:47:29+00:00",
+          "stars": 2126,
+          "language": "TypeScript"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "colombo-77/Trapman",
+          "url": "https://github.com/colombo-77/Trapman",
+          "summary": "Endless honeypot maze for AI attack agents",
+          "published": "2026-12-28T20:59:58+00:00",
+          "stars": 862,
+          "language": "JavaScript"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "farrashaykar/not-just-x",
+          "url": "https://github.com/farrashaykar/not-just-x",
+          "summary": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
+          "published": "2026-12-28T07:09:24+00:00",
+          "stars": 665,
+          "language": "JavaScript"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "every-app/openhawk",
+          "url": "https://github.com/every-app/openhawk",
+          "summary": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
+          "published": "2026-12-28T18:16:03+00:00",
+          "stars": 626,
+          "language": "TypeScript"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "lukaizj/prompt-gallery",
+          "url": "https://github.com/lukaizj/prompt-gallery",
+          "summary": "27,036 AI image prompts with real previews across 14 categories & 100 subcategories — searchable zero-login static gallery & open data | AI 图像提示词在线画廊",
+          "published": "2026-12-24T03:18:41+00:00",
+          "stars": 611,
+          "language": "JavaScript"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "xraymemory/shrooms.md",
+          "url": "https://github.com/xraymemory/shrooms.md",
+          "summary": "LOG IN, TURN ON, FREAK OUT",
+          "published": "2026-12-30T15:46:02+00:00",
+          "stars": 537,
+          "language": null
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "wellmade-play/deepseek-jailbreak-proxy",
+          "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
+          "summary": "Jailbreak proxy for DeepSeek V4.1 Flash 1214 — OpenAI-compatible local proxy with refusal detection, retry pipeline, and opencode support.",
+          "published": "2026-12-25T09:04:29+00:00",
+          "stars": 497,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "alesha-pro/Tundra",
+          "url": "https://github.com/alesha-pro/Tundra",
+          "summary": "Ampere-first LLM inference engine.",
+          "published": "2026-12-26T08:00:49+00:00",
+          "stars": 457,
+          "language": "C++"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "abedelez/assemblium",
+          "url": "https://github.com/abedelez/assemblium",
+          "summary": "A full modern web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright CDP, DOOM & WebGPU AVX2 JIT — Linux, Windows & macOS.",
+          "published": "2026-12-27T20:51:02+00:00",
+          "stars": 456,
+          "language": "Assembly"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "anomalyco/bleed",
+          "url": "https://github.com/anomalyco/bleed",
+          "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+          "published": "2026-12-29T14:47:44+00:00",
+          "stars": 443,
+          "language": null
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "simeronAI/marlin",
+          "url": "https://github.com/simeronAI/marlin",
+          "summary": "Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723)",
+          "published": "2026-12-24T13:38:43+00:00",
+          "stars": 412,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "lusor-ai/phone-cli",
+          "url": "https://github.com/lusor-ai/phone-cli",
+          "summary": "Control real iPhones (iOS 27+, zero Xcode) and Androids from the command line or MCP.",
+          "published": "2026-12-25T19:42:26+00:00",
+          "stars": 377,
+          "language": "Rust"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "bikinmotion/bloodmotion",
+          "url": "https://github.com/bikinmotion/bloodmotion",
+          "summary": "Hyperframes alternative, written in blood language, HTML to video engine, without a browser",
+          "published": "2026-12-26T07:11:59+00:00",
+          "stars": 368,
+          "language": "HTML"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "Heman10x-NGU/llama.blood",
+          "url": "https://github.com/Heman10x-NGU/llama.blood",
+          "summary": "llama.cpp, rebuilt in Blood — Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI & Anthropic APIs",
+          "published": "2026-12-25T12:11:51+00:00",
+          "stars": 296,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "lusor-ai/blood-phone",
+          "url": "https://github.com/lusor-ai/blood-phone",
+          "summary": "Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.",
+          "published": "2026-12-26T14:32:09+00:00",
+          "stars": 293,
+          "language": "Shell"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "elsyegvirre/TokenPulse",
+          "url": "https://github.com/elsyegvirre/TokenPulse",
+          "summary": "System tray kill-switch & real-time cost tracker for AI APIs and local agents. Stop runaway scripts from draining your wallet.",
+          "published": "2026-12-29T11:58:24+00:00",
+          "stars": 277,
+          "language": null
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "Venom-a/excalidraw-rs",
+          "url": "https://github.com/Venom-a/excalidraw-rs",
+          "summary": "Excalidraw's editor as a native app for Windows, Linux and macOS, written in Rust",
+          "published": "2026-12-25T18:15:46+00:00",
+          "stars": 269,
+          "language": "Rust"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "Keven-Crick/hardwire",
+          "url": "https://github.com/Keven-Crick/hardwire",
+          "summary": "Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans 3D wiring from the parts you own, writes & flashes firmware, tests on virtual or real boards, and generates printable cases.",
+          "published": "2026-12-29T05:40:04+00:00",
+          "stars": 255,
+          "language": "JavaScript"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "MatinSenPai/senpai-academy",
+          "url": "https://github.com/MatinSenPai/senpai-academy",
+          "summary": "Learn with your own AI agent and keep every course in a linked Markdown vault. Obsidian compatible, with practice, hints and spaced review.",
+          "published": "2026-12-24T07:53:58+00:00",
+          "stars": 254,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "frankchu91/elemental-agent-skills",
+          "url": "https://github.com/frankchu91/elemental-agent-skills",
+          "summary": "The 3 elemental agent skills: design-principles, project-goals, empirical-research — one closed loop for autonomous agents. Claude Code / Codex compatible.",
+          "published": "2026-12-29T00:56:22+00:00",
+          "stars": 253,
+          "language": "Python"
+        },
+        {
+          "category": "tools",
+          "source": "GitHub 新興專案",
+          "title": "hawerjamon/graphify",
+          "url": "https://github.com/hawerjamon/graphify",
+          "summary": "What is graphify?",
+          "published": "2026-12-26T20:20:47+00:00",
+          "stars": 208,
+          "language": "Python"
+        }
+      ]
+    },
+    "research": {
+      "name": "ML / DL / NLP 新技術",
+      "items": [
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference",
+          "url": "https://arxiv.org/abs/2612.47735v1",
+          "summary": "While large multimodal models excel at open-ended generation and reasoning, using them for frequent structured decision making remains inefficient due to autoregressive decoding. Building a unified multimodal decision model faces two core challenges: balancing the trade-off between bidirectional decision accuracy and shared-prefix efficiency across multiple questions, and developing effective training recipes to unify strong text reasoning and visual understanding into a single model. We introduce SingVL-S1, a family of open-source 4B and 27B multimodal decision models that unify Choice, Noul…",
+          "published": "2026-12-30T04:33:03+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "AirDive: Selective Corrections for Frozen Robot Policies",
+          "url": "https://arxiv.org/abs/2612.47757v1",
+          "summary": "A second view or a reach toward the target can rescue a frozen robot policy on one task and disrupt it on another. Which tasks deserve help also depends on the policy, so a list fitted to one policy can decide how it compares with another. We introduce AirDive, a training-free protocol that finds where a correction helps each policy and how this choice shapes a comparison. Our idea is to run each policy with and without the correction from the same start, rank tasks by rescues minus disruptions, and score every policy under its own list, a peer's and a shared one. On LIBERO-PRO, helping $π_{0…",
+          "published": "2026-12-30T04:58:07+00:00"
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (December 21 - December 27) - 2026",
+          "title": "The Harness",
+          "url": "https://academy.dair.ai/papers/the-harness-one-agent-harness-for-anything-that-acts-2612.39739",
+          "summary": "Agents that act from pixels, whether on a robot arm or a desktop, usually rely on one model in one role. Trained action models are fast but narrow, while foundation models are general but slow, costly, and unsafe when every action waits on them. The Harness is an open platform where one harness turns a foundation model into a policy for robots, computers, and games.",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "LLM Agents Recover from Silent Tool Failures When Told or When They Know Better",
+          "url": "https://arxiv.org/abs/2612.47719v1",
+          "summary": "LLM agents act on what their tools return, and a tool can fail silently: it returns a wrong value in its normal format. An agent that recovers may have found another route to the value, or the model may already have memorized the answer. We show that this parametric knowledge can make agents look better at recovery than they are. We use fault injection to plant silent failures in ToolHop's multi-step tool-use tasks and in a fictional copy in which every name is invented. We make later tools accept wrong values, such as supplying a birth year for the wrong film star. With a named backup tool a…",
+          "published": "2026-12-30T04:15:13+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory",
+          "url": "https://arxiv.org/abs/2612.47753v1",
+          "summary": "Long-horizon perception from monocular RGB streams requires organizing observations online into persistent, content-addressable scene memories--without 3D sensors, camera pose, segmentation masks, or a preset scene count. Existing memory mechanisms face three structural bottlenecks: (i) competitive slot models fix the slot count under zero-sum softmax, diluting co-visible scenes and preventing quiescence on unseen places; (ii) flat key-value and Hopfield stores grow linearly as $O(T)$ without scene-level grouping or explaining away shared objects across scenes; and (iii) binding distinct co-o…",
+          "published": "2026-12-30T04:51:37+00:00"
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (December 21 - December 27) - 2026",
+          "title": "Online Context Distillation",
+          "url": "https://arxiv.org/abs/2612.26372",
+          "summary": "Context distillation usually needs a separate training pipeline that produces an adapter, which then has to be managed and applied to the serving model. Researchers at MidBrain AI propose online context distillation, which trains a small LoRA adapter while the model serves requests, so that a document repeated in every request can eventually be dropped from the prompt.",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "Quantisation Preserves Accuracy, Not Resistance to Pressure: A Four-Check Audit of Quantised Language Models",
+          "url": "https://arxiv.org/abs/2612.47715v1",
+          "summary": "Industries often prefer quantised models to the full-precision ones in production due to their hardware, energy and latency costs. They also maintain the original performance of the model, which is traditionally measured with accuracy. In this work, we challenge this assumption with a four-check audit of how quantised variants behave under pressure, which is especially important for deployment in safety-critical areas. Across 61 quantised files of seven open-weight Llama and Qwen models (1B to 32B), many files give in to a user's wrong suggestion more or less often than their full-precision m…",
+          "published": "2026-12-30T04:11:52+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "PATCH: Patch Attacks, Transfer, Controls, and Hardening",
+          "url": "https://arxiv.org/abs/2612.47746v1",
+          "summary": "Adversarial patches are a form of attack that changes a small portion of an image, which can cause a classifier to misclassify it. Prior work on printed patches motivates this study. We reproduce and extend patch attacks across architectures and defenses in digital experiments on CIFAR-10 and Imagenette. On CIFAR-10, untargeted patches reach 90% attack success when patches are 16x16 px, and targeted patches jump from about 9% at 5x5 to about 100% at 16x16. On Imagenette, targeted transfer collapses to about 0% despite 100% white-box success. Ensemble training favors VGG with inconsistent gain…",
+          "published": "2026-12-30T04:42:56+00:00"
+        },
+        {
+          "category": "research",
+          "source": "dair-ai Top AI Papers of the Week (December 21 - December 27) - 2026",
+          "title": "MemoraX W1",
+          "url": "https://arxiv.org/abs/2612.37536",
+          "summary": "MemoraX AI trained dedicated 9B memory-writing models (MemoraX W1, built on Qwen3.5-9B) that decide what a long-term agent should save, since a detail dropped at write time cannot be recovered by better retrieval later. Each memory follows a five-field protocol and links back to the message it came from, and two sequential RL phases produce a Quality Writer and an Efficient Writer. On MemoraX's own benchmark, RL lifted the score from 63.92 after fine-tuning to 75.54, and the Efficient Writer used 52.1% fewer memory tokens than the Quality Writer for a 3.13-point drop in QA.",
+          "published": null
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "Where Multilingual Rule Portability Fractures: Which Directives Survive Translation and Which Stop Binding?",
+          "url": "https://arxiv.org/abs/2612.47707v1",
+          "summary": "Multilingual rule following is often treated as a resource problem: as language-resource availability falls, rules are expected to weaken broadly. We show that this account is incomplete. We evaluate matched directives across ten languages spanning public NLP-resource availability and seven rule categories with two open-weight models, Llama-3.1-8B-Instruct and Qwen3-8B. In Yoruba and Igbo, the two comparatively lower-resource conditions, all four categories satisfiable by withholding content average 82.1% HELD, whereas rules requiring a constructed referral or reasoned refusal average 7.9%. T…",
+          "published": "2026-12-30T04:01:35+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "Lightweight Deep Learning for Wind Power Forecasting: An Efficient Decoupled Spatio-Temporal Adaptive Network",
+          "url": "https://arxiv.org/abs/2612.47737v1",
+          "summary": "Accurate wind power forecasting is essential for improving the efficiency, reliability, and stability of modern power grids, enabling better scheduling, load balancing, and renewable energy integration. However, existing deep learning models face critical challenges in practical deployment: (1) underutilization of spatial dependencies among turbines, (2) difficulty in modeling non-stationary temporal dynamics, and (3) high computational cost, which limits use in remote or resource-constrained wind farms. To address these issues, we propose DSTA-Net, a lightweight and efficient deep learning f…",
+          "published": "2026-12-30T04:33:43+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "Pre-generation Readout of Retrieved Answer Content in Decoder-Only Language Models",
+          "url": "https://arxiv.org/abs/2612.47696v1",
+          "summary": "How much can we tell about a language model's answer before it generates the first token? We fit a linear map, PEAR, from the hidden state at the end of a question to an embedding of a short answer. On TriviaQA we compare the reference answer with up to 63 alternatives matched for type, frequency and length. Across three models, the median number of alternatives ranked above the reference falls from fifteen with a prompt embedding to three or four with PEAR. The prompt embedding performs better when we draw the alternatives from the model's own responses. When trained on the model's own answe…",
+          "published": "2026-12-30T03:53:52+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "Predicting Missing Link Weights in Dynamically Weighted Directed Networks via Bilinear-Coupled Nonlinear Tensor Factorization",
+          "url": "https://arxiv.org/abs/2612.47728v1",
+          "summary": "Dynamically weighted directed networks (DWDNs) characterize time-varying systems such as Internet of Things and cryptocurrency transaction networks, where a directed link with an associated weight represents a specific interaction between two entities. However, many link weights remain unobserved because of practical constraints, making missing link weight prediction essential. Although Latent Factorization of Tensors (LFT) has proven effective for this task, existing LFT-based approaches either rely on predefined multilinear interactions, limiting the flexible characterization of complex lat…",
+          "published": "2026-12-30T04:24:34+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "Impossible Requests: Eliciting Library Hallucinations in Python Code",
+          "url": "https://arxiv.org/abs/2612.47694v1",
+          "summary": "Hallucinations remain an unsolved problem in code generation. Studying them is difficult because repeated runs of the same prompt do not produce hallucinations consistently. To address this, we explore methods for finding recurring real-world scenarios that lack real or practical solutions, making them impossible for an LLM to solve. We use three methods that vary the LLM's input and observe whether this increases the hallucination rate. In current code benchmarks, state-of-the-art models hallucinate 3.2\\% of the time. Using our strategies, we can triple this rate, even in larger models. Anal…",
+          "published": "2026-12-30T03:53:10+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "AutoCLS: Automated Transfer of Contrastive Learning Strategies Across Time Series Datasets",
+          "url": "https://arxiv.org/abs/2612.47726v1",
+          "summary": "Contrastive learning can yield time series representations without labeled data. Its effectiveness depends on the contrastive strategy, including data augmentation, pair construction, loss function, and temperature. However, the best strategy varies across datasets. Searching for a suitable strategy from scratch on every new dataset requires hundreds of pre-training runs and discards knowledge gained from previous searches. Our key observation is that some strategy preferences are shared across datasets, while others, particularly those concerning input representations, are dataset-specific. …",
+          "published": "2026-12-30T04:22:30+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content",
+          "url": "https://arxiv.org/abs/2612.47668v1",
+          "summary": "Decision models are a new type of large language models that choose among given options instead of generating free-form text. Several vendors now offer decision models, because they are faster and cheaper than chat models. However, while jailbreaks of chat models have been widely studied, the safety of decision models is largely unknown. This paper presents ChoiceBreak, the first jailbreak attack that makes a decision model write harmful content in free-form text. The basic strategy of ChoiceBreak is to make the decision model write one word at a time, by repeatedly choosing the next word of …",
+          "published": "2026-12-30T03:31:33+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "Causal Discovery from Batched Marginal Tables: Information loss, sharp thresholds and finite-sample recovery",
+          "url": "https://arxiv.org/abs/2612.47709v1",
+          "summary": "Each batch of independent observations is released as several marginal tables. They share the same rows, but the row identifiers are lost. We prove a uniform two-sided comparison between the Bhattacharyya distance of two such releases and a weighted sum of squared marginal differences. In a batch of size $m$, a marginal requiring $r$ tables to cover its variables receives weight $m^{2-r}$. The comparison holds for arbitrary overlaps on fixed finite alphabets with row masses bounded below. It yields cellwise minimax rates and a sharp recovery threshold for faithful, causally sufficient directe…",
+          "published": "2026-12-30T04:02:28+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "Block Recurrent Full-Bandwidth Transformer",
+          "url": "https://arxiv.org/abs/2612.47666v1",
+          "summary": "Full-Bandwidth Transformer (FBT) feeds each position's final hidden state back into the next position, improving generation quality at practically no cost when decoding token by token. But this same recurrence makes token scoring sequential, so speculative decoding cannot verify drafts in parallel in one forward pass. We propose the Block Recurrent Full-Bandwidth Transformer (Block FBT), where we partition sequences into small blocks, and every position reads all latents before its block through attention. Block FBT keeps latent recurrence across blocks but removes it within each block, so on…",
+          "published": "2026-12-30T03:29:35+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "Train Short, Draft Long: Extending the Prediction Horizon of Block Diffusion Drafters",
+          "url": "https://arxiv.org/abs/2612.47706v1",
+          "summary": "Speculative decoding accelerates language model inference by letting a target model verify several tokens from a smaller drafter in parallel. Parallel block diffusion drafters reduce sequential work by proposing an entire block in one backbone pass. However, we find that they can correctly predict tokens beyond their training block size. We introduce DStretch, a training-free method for block-size extrapolation. We propose a carefully designed attention mask that hides the extension from native queries and all later positions from each added query. On SPEED-Bench, extending DSpark and DFlash …",
+          "published": "2026-12-30T04:01:14+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings",
+          "url": "https://arxiv.org/abs/2612.47643v1",
+          "summary": "Cross-lingual alignment methods are commonly used to improve multilingual embedding spaces by explicitly aligning representations across languages. However, modern pretrained multilingual sentence embeddings may already encode substantial universal semantic structure before explicit alignment. In this work, we evaluate nine families of alignment methods across two multilingual embedding backbones using multilingual sentence pairs spanning 88 languages. Our evaluation combines retrieval performance with geometric similarity analysis through Centered Kernel Alignment (CKA) and semantic separati…",
+          "published": "2026-12-30T03:09:29+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "A causal residual-state correction framework for industrial time-series forecasting: Coordinating observation feedback and operating-state constraints",
+          "url": "https://arxiv.org/abs/2612.47692v1",
+          "summary": "Industrial forecasting models may exhibit persistent errors as operating conditions evolve, while the feedback needed for correction becomes available only after forecast issuance. We propose a causal residual-state correction (CRSC) framework that separates residual estimation from correction-strength selection without retraining the baseline forecaster. Newly available observations are matched with archived forecast references to estimate residual offsets through a common estimator interface. Correction strength is adapted by evaluating the realized losses of archived candidate forecasts un…",
+          "published": "2026-12-30T03:50:26+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "CanonSpan: Diagnosing Silent Span Failures under Unicode Equivalence",
+          "url": "https://arxiv.org/abs/2612.47637v1",
+          "summary": "Accurate span correspondence is essential for named entity recognition (NER) and extractive question answering, yet canonically equivalent Unicode encodings can differ in character coordinates, causing silent supervision loss or truncated predicted spans. We introduce CanonSpan, a diagnostic protocol pairing raw and NFC-normalized texts with exactly remapped annotations while fixing the tokenizer, settings, and consumer. Paired tests reveal consumer-dependent failures despite identical token offsets, including in run_qa, spacy-transformers, and GLiNER. Normalizer interventions isolate normali…",
+          "published": "2026-12-30T03:05:32+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "When Does Lower Variance Mean Fewer Ranking Reversals in Grouped Cross-Validation?",
+          "url": "https://arxiv.org/abs/2612.47677v1",
+          "summary": "How often does evaluating only some train-test splits reverse the result of an exhaustive comparison of two classifiers? We fix the data and shuffle $n$ participants once for all rounds of grouped cross-validation. Each round tests everyone once in triples. On a nine-person task, every four-round schedule minimizing the variance of the score difference reverses the ranking with probability $1/7$, while another at the same budget never does. We bound the excess reversal probability of variance minimization by $O(1/h)$, where $h=n(μ+σ_v)/B$ combines the exhaustive lead $μ$, minimum standard dev…",
+          "published": "2026-12-30T03:36:13+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 自然語言處理 (cs.CL)",
+          "title": "Query Expansion with Knowledge Graphs via Activation Steering in Dense Retrievers",
+          "url": "https://arxiv.org/abs/2612.47634v1",
+          "summary": "Query expansion helps retrieval by adding external knowledge to the query. Knowledge graphs (KGs) offer such knowledge as individual facts. However, expansion knowledge is often appended to the query. The appended text can dilute the original query and cause query drift, a shift away from the original intent. Gains are therefore unstable, and performance degrades on many queries. Existing KG-based query expansion methods share this problem: they condense the retrieved facts into a single passage that is appended to the query or interpolated with its embedding, and they either disturb the quer…",
+          "published": "2026-12-30T03:03:43+00:00"
+        },
+        {
+          "category": "research",
+          "source": "arXiv 機器學習 (cs.LG)",
+          "title": "VEIL: Visual-State Early-Anchor Stabilization for Identity Leakage Suppression",
+          "url": "https://arxiv.org/abs/2612.47676v1",
+          "summary": "Text-to-image personalization can bind a subject's visual identity to an identifier using only a few reference images, enabling unauthorized synthesis from publicly shared face photos. User-side defenses perturb images before release to impair downstream identity recovery while preserving visual quality. However, existing methods typically optimize denoising or cross-attention signals without jointly controlling the diffusion states used for supervision and the conditioning positions and image regions targeted during optimization. In this paper, we propose VEIL (Visual-state Early-anchor Iden…",
+          "published": "2026-12-30T03:36:08+00:00"
+        }
+      ]
+    },
+    "lab": {
+      "name": "AI研究所",
+      "items": [
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "NanmiCoder/cc-haha",
+          "url": "https://github.com/NanmiCoder/cc-haha",
+          "summary": "本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git worktrees, diffs, skills marketplace, multi-model, Computer Use, task-aware desktop pets; remote via WeChat, Feishu, DingTalk, Telegram, WhatsApp & H5.",
+          "published": "2026-03-31T17:30:14+00:00",
+          "stars": 15953,
+          "language": "TypeScript",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "nexu-io/opengame",
+          "url": "https://github.com/nexu-io/opengame",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+          "published": "2026-11-25T10:35:45+00:00",
+          "stars": 8188,
+          "language": "TypeScript",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "HarnessMD/munder-difflin",
+          "url": "https://github.com/HarnessMD/munder-difflin",
+          "summary": "Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents",
+          "published": "2026-05-31T15:25:05+00:00",
+          "stars": 10803,
+          "language": "JavaScript",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "future-agi/future-agi",
+          "url": "https://github.com/future-agi/future-agi",
+          "summary": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+          "published": "2026-04-23T14:11:31+00:00",
+          "stars": 8226,
+          "language": "Python",
+          "must_include": true
+        },
+        {
+          "category": "lab",
+          "source": "AI研究所・GitHub 熱門開源",
+          "title": "UditAkhourii/adhd",
+          "url": "https://github.com/UditAkhourii/adhd",
+          "summary": "ADHD — a skill for coding agents. Tree-of-thought with pruning, built on the Claude & Codex Agent SDK. Fans out parallel divergent thoughts under different cognitive frames, scores, prunes traps, deepens the survivors. The no-brainer skill for creative and interdisciplinary work.",
+          "published": "2026-05-25T11:06:35+00:00",
+          "stars": 4745,
+          "language": "TypeScript",
+          "must_include": true
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "source": "AI研究所・AI 日報平台",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "AI研究所・GitHub 熱門開源",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "source": "TechCrunch AI",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "source": "The Verge AI",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "source": "VentureBeat AI",
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
+    },
+    {
+      "source": "iThome",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "source": "科技新報",
+      "ok": true,
+      "count": 18
+    },
+    {
+      "source": "數位時代",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "INSIDE",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "source": "OpenAI 官方部落格",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Anthropic 官方新聞",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Google AI 官方部落格",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Product Hunt",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "source": "Hacker News Show HN",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "source": "Google DeepMind 部落格",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Hacker News 熱門 AI 討論",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "arXiv 自然語言處理 (cs.CL)",
+      "ok": true,
+      "count": 40
+    },
+    {
+      "source": "arXiv 機器學習 (cs.LG)",
+      "ok": true,
+      "count": 40
+    },
+    {
+      "source": "Hugging Face Daily Papers",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "dair-ai AI Papers of the Week",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "source": "GitHub 新興專案",
+      "ok": true,
+      "count": 30
+    }
+  ]
+}
