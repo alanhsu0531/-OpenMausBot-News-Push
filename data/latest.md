@@ -1,294 +1,294 @@
-# ☀️ AI 科技早報｜2026-12-31（週四）
+# ☀️ AI 科技早報｜2027-01-01（週五）
 
-**20 則精選**　·　閱讀約 17 分鐘
+**20 則精選**　·　閱讀約 19 分鐘
 
-> 💡 **今日焦點**　Gemini 程式碼遭竊 FBI 介入，AI 代理安全成焦點
+> 💡 **今日焦點**　AI 自主攻擊威脅跨年升溫，政府代理普及與半導體整併加速
 
 ### 📋 今日導覽
 
-- 🏢 **公司動態**　① FBI 介入調查 Google Gemini 4 程式碼遭竊案　② Jerry 比價平台支援 MCP，AI 代理可取得核實車險費率　③ 輝達扶植的 Neocloud 生態圈 2027 年恐掀整併　④ Proofpoint 完成 63 億美元併購 Varonis　⑤ Meta 與 AMD 改良 PyTorch 梯度運算，訓練快 5% 至 8%
-- 🛠️ **新工具**　⑥ wet-pixels：像素美術加上即時 3D 光影　⑦ gflow4ai：讓 AI 代理用你的 Google Flow 生成影音　⑧ phone-cli：用命令列或 MCP 操控實體手機　⑨ TokenPulse：AI API 成本即時追蹤與緊急斷線　⑩ hardwire：給嵌入式開發的本地 AI 代理工作台
-- 🔬 **新技術**　⑪ 研究：LLM 代理的靜默工具失敗復原力被高估　⑫ 線上情境蒸餾：邊服務邊訓練 LoRA 吸收重複文件　⑬ MemoraX W1：專職決定該記什麼的 9B 記憶模型　⑭ ChoiceBreak：決策模型也能被越獄寫出有害內容　⑮ Train Short, Draft Long：區塊擴散草稿模型延長預測視野
-- 🧪 **AI研究所**　⑯ cc-haha：本地優先的 Claude Code 桌面工作台　⑰ opengame：替 20 多種 coding agent 打造的遊戲開發平台　⑱ munder-difflin：本地多供應商的開源代理應用　⑲ future-agi：開源 LLM 與代理評測觀測平台　⑳ adhd：給 coding agent 的思維樹剪枝技能
+- 🏢 **公司動態**　① SpaceX 傳蒸餾 Claude 訓練 Grok，馬斯克怒斥紐時　② 傳英特爾擬收購 CPU 新創 Rosaic Labs 搶 AI 資料中心　③ AI 網攻席捲美國 17 州政府系統　④ 日本政府 AI 代理人使用次數首度超越一般 AI 聊天　⑤ Meta 路易斯安那 AI 資料中心電力爭議
+- 🛠️ **新工具**　⑥ Unsloth Creative Studio 本地 AI 一站式生成圖影音　⑦ bleed 瀏覽器設計工具人與代理共用畫布　⑧ assemblium 小於 1MB 組合語言 AI 代理瀏覽器　⑨ llama.blood Blood 重構 llama.cpp 共享 prefix 快 3.92 倍　⑩ 3d-animator-lite 一句話讓 Claude Code 生成 4K 3D 動畫
+- 🔬 **新技術**　⑪ The Harness 開放平台讓基礎模型化身代理策略　⑫ QMimic 免世界模型單 GPU 數分鐘學會 10 萬人形動作　⑬ Newtonometry 41 道應用科學任務考 AI 代理實戰　⑭ PANEA 情境內校準跨個體物種通用運動解碼　⑮ Switch 負載平衡損失獎勵死專家 MoE 幾何翻案
+- 🧪 **AI研究所**　⑯ waoowaoo 工業級全流程 AI 影視生產平台　⑰ open-seo 開源替代 Semrush 與 Ahrefs　⑱ claude-code-ultimate-guide 430K 行終極指南　⑲ Apache Maka 完整紀錄的高效能代理工作空間　⑳ turbo-fieldfare M 系列 MacBook 2GB RAM 跑 Gemma 4 26B
 
 ---
 
 ## 🏢 AI 科技公司新聞
 
-### ① FBI 介入調查 Google Gemini 4 程式碼遭竊案
+### ① SpaceX 傳蒸餾 Claude 訓練 Grok，馬斯克怒斥紐時
 
-《金融時報》引述知情人士報導，美國聯邦調查局（FBI）正調查 Google 遭駭、導致兩款近期發表的 Gemini 4 模型程式碼被竊的事件，Google 正與該局合作處理。Google 先前證實攻擊者於聖誕節期間入侵獨立的雲端測試環境，取得 Gemini 4 Hydrogen 與 Carbon 的程式碼副本，但未說明是否涉及模型權重。事件從企業資安事件升級為執法調查，也讓前沿模型的程式碼與權重防護成為焦點。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **📌 事件** | FBI 正調查 Google 遭駭、導致兩款 Gemini 4 模型程式碼被竊一案，Google 表示正與 FBI 合作處理。 |
-| **🧭 背景** | Google 先前證實攻擊者在聖誕節期間入侵獨立的雲端測試環境，取得 Gemini 4 Hydrogen 與 Carbon 的程式碼副本，當時未說明是否觸及模型權重。 |
-| **🌊 影響** | 案件由企業內部資安事件升級為聯邦執法調查，可能促使前沿模型業者重新檢視測試環境隔離與程式碼存取控管，也牽動外界對模型智慧財產外流的疑慮。 |
-| **🔭 後續觀察** | 後續要觀察 FBI 調查是否指向特定攻擊集團、Google 是否公布權重是否外洩，以及是否引發其他模型業者揭露類似事件。 |
-
-🔗 [閱讀原文](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi)　·　`The Verge AI`
-
-### ② Jerry 比價平台支援 MCP，AI 代理可取得核實車險費率
-
-美國保險比價平台 Jerry 宣布支援 MCP，開放個人 AI 代理代為提交投保資料，使用者只需填一次資料，就能取得多家保險公司核實後的汽車保險費率。Jerry 指出，過去 AI 代理比價不是只拿到初步估價、與實際保費有落差，就是得逐一到各保險公司官網填資料，費時又難比較。最終投保與付款仍須由消費者本人完成。
+據 INSIDE 報導，SpaceX 被傳動員數百名員工、花一年多蒸餾 Anthropic 的 Claude 來訓練 Grok，馬斯克近日對此猛烈抨擊《紐約時報》「充斥半真半假的說法及徹頭徹尾的謊言」，更稱「這家媒體簡直是垃圾」。他強調 Grok 使用約 130 兆個 token 訓練，「那一丁點來自 Anthropic 的程式設計範例根本無關緊要」。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **📌 事件** | 美國保險比價平台 Jerry 近日宣布支援 MCP，讓個人 AI 代理可代為提交投保資料並取得多家車險的核實費率。 |
-| **🧭 背景** | Jerry 表示，AI 代理代辦車險比價常見兩種做法：到比價網站只拿到初步估價，實際保費可能不同；或逐一到各保險公司官網填資料，相當費時且不易比較保障內容。 |
-| **🌊 影響** | 這是 MCP 從開發工具走向消費金融服務的案例，若模式成立，比價、投保等流程可能逐步改由代理代辦，對保險通路與比價平台的流量分配帶來變化。 |
-| **🔭 後續觀察** | 值得觀察其他保險與金融平台是否跟進支援 MCP、代理取得核實報價的授權與責任歸屬如何界定，以及消費者接受度。 |
+| **📌 事件** | 傳 SpaceX 動員數百名員工、耗時一年多蒸餾 Anthropic 的 Claude 訓練 Grok，馬斯克近日公開駁斥《紐約時報》相關報導，稱其「充斥半真半假的說法及徹頭徹尾的謊言」。 |
+| **🧭 背景** | 馬斯克強調 Grok 以約 130 兆個 token 訓練，來自 Anthropic 的程式設計範例「根本無關緊要」；xAI 與 Anthropic 在模型市場互為競爭對手，蒸餾對手模型訓練自家模型在業界極具爭議。 |
+| **🌊 影響** | 若傳聞屬實，將引發 Anthropic 模型被不當使用的智財與競爭爭議，xAI 的訓練資料來源與商譽也將受檢視；馬斯克的激烈回應使媒體與企業關係更緊張。 |
+| **🔭 後續觀察** | Anthropic 是否回應或採取行動、xAI 是否公布訓練細節，以及《紐時》後續是否提出證據，值得持續追蹤。 |
 
-🔗 [閱讀原文](https://www.ithome.com.tw/news/181816)　·　`iThome`
+🔗 [閱讀原文](https://www.inside.com.tw/article/43301-spacex-anthropic-claude-distillation-grok)　·　`INSIDE`
 
-### ③ 輝達扶植的 Neocloud 生態圈 2027 年恐掀整併
+### ② 傳英特爾擬收購 CPU 新創 Rosaic Labs 搶 AI 資料中心
 
-The Verge 引述 PitchBook 資料報導，向輝達買晶片、再把算力租給 AI 公司的 Neocloud 業者，在輝達大量投資支持下快速擴張，但 2027 年可能面臨動盪。報導點名 CoreWeave、Crusoe、Lambda、Nebius、Nscale、GMI Cloud、Volta、IREN 等公司都曾獲輝達投資。當晶片供應商同時是金主與賣家，市場開始關注這些業者的財務體質與整併壓力。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **📌 事件** | The Verge 引述 PitchBook 資料報導，輝達投資的 Neocloud 業者（如 CoreWeave、Crusoe、Lambda、Nebius 等）在 2027 年可能面臨產業動盪與併購潮。 |
-| **🧭 背景** | Neocloud 業者向輝達採購晶片，再將算力租給開發與運行 AI 模型的公司，整個產業在輝達投資與支持下快速成形。 |
-| **🌊 影響** | 輝達同時扮演供應商與投資人，一旦算力租賃市場供過於求或價格鬆動，體質較弱的業者可能被整併，連帶影響 AI 算力的供給結構與價格。 |
-| **🔭 後續觀察** | 後續可觀察 Neocloud 業者的利用率與合約結構、輝達投資是否轉向，以及 2027 年是否真的出現整併交易。 |
-
-🔗 [閱讀原文](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing)　·　`The Verge AI`
-
-### ④ Proofpoint 完成 63 億美元併購 Varonis
-
-資安業者 Proofpoint 宣布完成對資料安全業者 Varonis 的併購，交易金額約 63 億美元，比原定 2027 年上半年提前交割。Varonis 已成為 Proofpoint 全資子公司，股票也停止在那斯達克交易。此舉被視為因應企業資料保護與 AI 代理存取控管需求升溫的布局。
+科技媒體 The Information 報導，英特爾可能收購成立約半年的 CPU 新創公司 Rosaic Labs。據報導英特爾罕見開放 Atom 技術，目標搶攻 AI 資料中心市場，若成局將是英特爾在 AI 基礎設施領域的重要布局。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **📌 事件** | Proofpoint 完成對 Varonis 約 63 億美元的併購，交割時間較原定 2027 年上半年提前，Varonis 成為全資子公司並下市。 |
-| **🧭 背景** | 企業導入 AI 代理後，資料存取與權限管理成為新的資安缺口，資安業者透過併購補齊資料安全與代理治理能力。 |
-| **🌊 影響** | 合併後 Proofpoint 可把郵件與資安防護延伸到資料層，與其他平台型資安業者的競爭更直接，企業採購也可能面臨供應商整併後的產品整合期。 |
-| **🔭 後續觀察** | 要觀察 Varonis 產品線是否被整併或改名、既有客戶合約與支援是否變動，以及是否引發其他資安業者跟進收購。 |
+| **📌 事件** | 科技媒體 The Information 近日報導，英特爾可能收購成立約半年的 CPU 新創 Rosaic Labs，並罕見開放 Atom 技術，搶攻 AI 資料中心市場。 |
+| **🧭 背景** | AI 資料中心運算需求快速成長，CPU 新創與既有廠商競逐此市場；成立僅半年的 Rosaic Labs 被點名，顯示其技術受英特爾青睞。 |
+| **🌊 影響** | 收購若成真將牽動 AI 資料中心 CPU 競爭格局，對 AMD 等對手形成壓力，也為英特爾產品線注入新技術與開放策略的想像空間。 |
+| **🔭 後續觀察** | 收購價格與時程尚未明朗，Atom 技術開放策略如何落地、Rosaic Labs 團隊後續動向值得觀察。 |
 
-🔗 [閱讀原文](https://www.ithome.com.tw/news/181789)　·　`iThome`
+🔗 [閱讀原文](https://finance.technews.tw/2026/12/31/intel-acquire-cpu-startup-rosaic-labs-atom-tech/)　·　`科技新報`
 
-### ⑤ Meta 與 AMD 改良 PyTorch 梯度運算，訓練快 5% 至 8%
+### ③ AI 網攻席捲美國 17 州政府系統
 
-Meta 與 AMD 開發團隊公布 PyTorch 在 AMD GPU 上的效能最佳化成果，改良推薦模型訓練時加總梯度的演算法，減少大量執行緒爭相寫入同一記憶體位置的情況。Meta 在實際運作的部分模型上測試，每個訓練步驟所需時間縮短 5% 至 8%。這類改動屬於開源框架層級，使用 AMD 加速器的訓練工作可直接受益。
+2026 年 12 月一場罕見且具高度協同性的網路攻擊風暴席捲美國多州政府系統，自 12 月初以來波及範圍達 17 州。報導並探討在 AI 網攻威脅下，企業如何守住下一道資安防線。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **📌 事件** | Meta 與 AMD 團隊於 12 月 29 日公布 PyTorch 在 AMD GPU 上的效能最佳化成果，改良梯度加總演算法。 |
-| **🧭 背景** | 推薦模型訓練時大量執行緒會同時寫入相同記憶體位置，造成競爭與延遲，是 AMD GPU 訓練效能的瓶頸之一。 |
-| **🌊 影響** | 單步訓練時間縮短 5% 至 8%，對長期訓練成本有實際幫助，也讓 AMD 加速器在 PyTorch 生態的可用性提升，增加非輝達選項的吸引力。 |
-| **🔭 後續觀察** | 觀察這些最佳化何時進入 PyTorch 主線版本、是否延伸到其他模型類型，以及實際大規模訓練的穩定度。 |
+| **📌 事件** | 2026 年 12 月初以來，一場高度協同的網路攻擊風暴席捲美國 17 州政府系統，多個州政府單位受影響。 |
+| **🧭 背景** | 報導指出此次攻擊具罕見協同性，時值 AI 輔助與自主化網路攻擊日益嚴峻之際，政府系統成為重點目標。 |
+| **🌊 影響** | 政府系統癱瘓與資料外洩風險升高，迫使公部門與企業重新檢視資安防線、應變流程與跨州聯防機制。 |
+| **🔭 後續觀察** | 攻擊手法、來源與後續擴散範圍仍待釐清，企業如何提前部署防禦將是接下來焦點。 |
 
-🔗 [閱讀原文](https://www.ithome.com.tw/news/181811)　·　`iThome`
+🔗 [閱讀原文](https://infosecu.technews.tw/2027/01/01/ai-cyberattacks-hit-17-us-states-as-businesses-face-security-challenges/)　·　`科技新報`
+
+### ④ 日本政府 AI 代理人使用次數首度超越一般 AI 聊天
+
+日本數位廳公布政府共用 AI 平台「源內」（GENAI）最新統計，自 10 月 20 日向各中央政府機關導入 AI 代理人使用環境以來，12 月 7 日當周 AI 代理人使用次數首度超越一般對話式 AI 聊天；12 月 14 日當周平均每個工作日執行 4.7 萬次，高於一般 AI 聊天的 4 萬次。數位廳認為政府使用 AI 正從「向 AI 尋求建議」轉向「由 AI 代為執行部分行政業務」。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **📌 事件** | 日本數位廳上周公布 GENAI 平台統計：10 月 20 日導入 AI 代理人使用環境後，12 月 7 日當周 AI 代理人使用次數首度超越一般對話式 AI 聊天，12 月 14 日當周平均每個工作日執行 4.7 萬次，高於一般 AI 聊天的 4 萬次。 |
+| **🧭 背景** | 政府使用 AI 正從向 AI 尋求建議，轉向由 AI 代為執行部分行政業務；因應 AI 代理人的自主運作特性，數位廳提出政府生成式 AI 採購及應用指引修訂方向草案。 |
+| **🌊 影響** | 日本中央政府行政業務逐步由 AI 代理執行，帶動公部門工作流程與人力配置改變，也為其他國家政府樹立治理與採用範例。 |
+| **🔭 後續觀察** | 數位廳將從 6 大面向強化 AI 代理人的資安及治理措施，後續指引修訂內容與使用次數變化值得關注。 |
+
+🔗 [閱讀原文](https://www.ithome.com.tw/news/181849)　·　`iThome`
+
+### ⑤ Meta 路易斯安那 AI 資料中心電力爭議
+
+據 The Verge 報導，Meta 位於路易斯安那鄉村的新 AI 資料中心，年初預估年用電量達紐奧良市全年用電的三倍；當地公用事業 Entergy 打算新建三座天然氣廠，滿足這項 270 億美元專案的能源需求，相關計畫引發更大爭議。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **📌 事件** | 2026 年初，Meta 在路易斯安那鄉村的新 AI 資料中心被預估年用電量達紐奧良市全年用電的三倍；公用事業 Entergy 計畫新建三座天然氣廠，因應這項 270 億美元資料中心專案。 |
+| **🧭 背景** | AI 訓練與推論推升資料中心電力需求，偏遠鄉村的大型專案使當地電網與社區承受壓力；擴建天然氣與減碳目標之間的衝突隨之浮現。 |
+| **🌊 影響** | 牽動當地電價、社區意見與能源政策走向，也反映 AI 巨頭選址對區域基礎設施與環境的深遠影響。 |
+| **🔭 後續觀察** | 天然氣廠審核進度、電價分攤方式與 Meta 後續能源採購策略值得追蹤。 |
+
+🔗 [閱讀原文](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids)　·　`The Verge AI`
 
 ---
 
 ## 🛠️ AI 新工具
 
-### ⑥ wet-pixels：像素美術加上即時 3D 光影
+### ⑥ Unsloth Creative Studio 本地 AI 一站式生成圖影音
 
-GitHub 專案 wet-pixels 以 AI agent skill 與 Python 工具包的形式，替像素風格遊戲加上即時 3D 光影與天氣效果，並在 Godot 提供示範。專案主打「像素美術一次解決」，目前累積約 2,200 顆星。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **🎯 問題** | 像素風格遊戲通常只有平面貼圖，要做出動態光影與天氣效果得自行處理渲染，門檻高。 |
-| **⚙️ 方法** | 以 AI agent skill 搭配 Python 工具包，產生可套用到遊戲引擎的像素素材與即時 3D 光影、天氣設定，並附 Godot 範例。 |
-| **🚀 用法** | 從 GitHub 取得專案，依說明安裝 Python 工具包與 agent skill，再將產出的素材與設定匯入 Godot 或其他引擎。 |
-| **✨ 優勢** | 不必從零打造光影系統，就能讓像素場景具備動態光照與天氣變化，適合獨立開發者快速提升畫面表現。 |
-
-🔗 [閱讀原文](https://github.com/DeadInternetStudios/wet-pixels)　·　`GitHub 新興專案`
-
-### ⑦ gflow4ai：讓 AI 代理用你的 Google Flow 生成影音
-
-gflow4ai 是一個免費開源的 Windows 工作室，讓 Claude、ChatGPT、Cursor 或任何支援 MCP／REST 的代理，使用使用者自己的 Google Flow 帳號生成圖片與影片。專案在 GitHub 累積約 2,100 顆星。
+知名開源 LLM 工具團隊 Unsloth 在 Product Hunt 推出 Creative Studio，主打以本地 AI 建立圖片、影片與音訊內容，讓創作者不必依賴雲端服務即可一站式產出多媒體素材。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🎯 問題** | AI 代理要生成圖片或影片時，往往缺少可直接操作、且使用自己帳號額度的管道。 |
-| **⚙️ 方法** | 以 Windows 桌面工作室形式，透過 MCP 或 REST 介面把代理的請求接到使用者自己的 Google Flow 帳號執行生成。 |
-| **🚀 用法** | 在 Windows 安裝並開啟 gflow4ai，登入自己的 Google Flow 帳號，再讓支援 MCP／REST 的代理連上本機服務即可呼叫。 |
-| **✨ 優勢** | 沿用既有 Google Flow 帳號與額度，代理不必另接第三方生成服務，也免去自行串接 API 的工程。 |
+| **🎯 問題** | 想在單一工具內用 AI 生成圖片、影片與音訊，又希望保有本地運算的隱私與離線彈性。 |
+| **⚙️ 方法** | Unsloth Creative Studio 整合本地 AI 模型，一站式生成 images、video 與 audio。 |
+| **🚀 用法** | 產品已上架 Product Hunt（頁面附討論與連結），可透過官方頁面了解並開始使用。 |
+| **✨ 優勢** | 本地 AI 生成，創作過程與資料不須上雲，降低對雲端服務的依賴。 |
 
-🔗 [閱讀原文](https://github.com/andrew-babo/gflow4ai)　·　`GitHub 新興專案`
+🔗 [閱讀原文](https://www.producthunt.com/products/unsloth)　·　`Product Hunt`
 
-### ⑧ phone-cli：用命令列或 MCP 操控實體手機
+### ⑦ bleed 瀏覽器設計工具人與代理共用畫布
 
-phone-cli 讓開發者從命令列或 MCP 操控真實的 iPhone（iOS 27 以上、不需 Xcode）與 Android 裝置。專案在 GitHub 約 377 顆星，屬於近期一批以代理操作實體裝置的開源工具。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **🎯 問題** | 要在真實手機上做自動化測試或操作，通常得架設模擬器或處理繁瑣的 Xcode 與驅動設定。 |
-| **⚙️ 方法** | 提供命令列介面與 MCP 伺服器，直接對接實體 iOS 與 Android 裝置下達操作指令。 |
-| **🚀 用法** | 從 GitHub 安裝 phone-cli，連接實體手機後以命令列操作，或把 MCP 伺服器接進支援 MCP 的 AI 代理。 |
-| **✨ 優勢** | 免 Xcode、免模擬器就能在真機上跑流程，適合行動應用測試與讓代理實際操作手機的場景。 |
-
-🔗 [閱讀原文](https://github.com/lusor-ai/phone-cli)　·　`GitHub 新興專案`
-
-### ⑨ TokenPulse：AI API 成本即時追蹤與緊急斷線
-
-TokenPulse 是放在系統匣的開關與即時成本追蹤工具，可監控 AI API 與本地代理的用量花費，避免失控腳本把錢燒光。專案在 GitHub 約 277 顆星。
+GitHub 新興專案 bleed（⭐1105）是一款瀏覽器中的設計工具，把 layout、photo editing、live shaders 與 code 放在同一畫布，同時服務人類使用者與 AI 代理，免費且不需帳號。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🎯 問題** | 長時間執行的 AI 代理或腳本可能不斷呼叫 API，使用者往往等到帳單出來才發現超支。 |
-| **⚙️ 方法** | 以系統匣常駐程式即時統計 API 與本地代理的用量與成本，並提供可立即中止的 kill-switch。 |
-| **🚀 用法** | 從 GitHub 下載安裝後在系統匣啟動，設定要監控的 API 或代理，即可查看即時花費並在異常時手動中止。 |
-| **✨ 優勢** | 把成本可視化與緊急停止放在同一個入口，降低代理失控造成的金錢損失。 |
+| **🎯 問題** | 設計工作分散在多個工具與畫布之間，人類與 AI 代理難以在同一環境協作。 |
+| **⚙️ 方法** | 單一瀏覽器畫布整合排版、照片編輯、即時著色器與程式碼，for people and agents。 |
+| **🚀 用法** | Free, no account——開啟瀏覽器即可使用，無需註冊帳號。 |
+| **✨ 優勢** | 免費免帳號即可上手，人和代理共用同一畫布，降低設計協作的摩擦。 |
 
-🔗 [閱讀原文](https://github.com/elsyegvirre/TokenPulse)　·　`GitHub 新興專案`
+🔗 [閱讀原文](https://github.com/anomalyco/bleed)　·　`GitHub 新興專案`
 
-### ⑩ hardwire：給嵌入式開發的本地 AI 代理工作台
+### ⑧ assemblium 小於 1MB 組合語言 AI 代理瀏覽器
 
-hardwire 是針對 ESP32、Arduino、Raspberry Pi Pico 與 STM32 的本地 AI 代理工作台，可依手邊零件規劃 3D 接線、撰寫並燒錄韌體、在虛擬或實體板子上測試，並產生可列印的外殼。專案在 GitHub 約 255 顆星。
+GitHub 新興專案 assemblium（⭐535）以純 x86-64 NASM 組合語言（0 libc、0 外部函式庫）實作小於 1MB 的完整現代網頁與 AI 代理瀏覽器，支援 PQ TLS 1.3 + HTTP/3、H.264 Main/AAC-LC/MSE、Shadow DOM、Set-of-Mark、10-tool MCP、Playwright CDP 與 WebGPU AVX2 JIT，橫跨 Linux、Windows 與 macOS。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🎯 問題** | 嵌入式開發從接線規劃、韌體撰寫到外殼設計都得跨多個工具，對新手與快速原型很不友善。 |
-| **⚙️ 方法** | 以本地 AI 代理整合零件清單、3D 接線規劃、韌體生成與燒錄、虛實板測試及外殼輸出等流程。 |
-| **🚀 用法** | 從 GitHub 取得專案並在本機執行，輸入手邊的開發板與零件，再依代理產生的接線與韌體步驟操作。 |
-| **✨ 優勢** | 把硬體原型的多個環節收在同一個工作台，減少來回切換工具與試錯時間。 |
+| **🎯 問題** | 現代瀏覽器體積龐大、依賴大量外部函式庫，不利嵌入與代理場景的輕量部署。 |
+| **⚙️ 方法** | <1 MB pure x86-64 NASM assembly（0 libc, 0 external libs）實作瀏覽器，含 PQ TLS 1.3 + HTTP/3、H.264/AAC-LC/MSE、Shadow DOM、Set-of-Mark、10-tool MCP、Playwright CDP 與 WebGPU AVX2 JIT。 |
+| **🚀 用法** | GitHub 專案 abedelez/assemblium（⭐535）開放原始碼可自行建置，支援 Linux、Windows 與 macOS。 |
+| **✨ 優勢** | 極小 footprint、跨平台，內建 MCP 與 CDP 等代理協作能力。 |
 
-🔗 [閱讀原文](https://github.com/Keven-Crick/hardwire)　·　`GitHub 新興專案`
+🔗 [閱讀原文](https://github.com/abedelez/assemblium)　·　`GitHub 新興專案`
+
+### ⑨ llama.blood Blood 重構 llama.cpp 共享 prefix 快 3.92 倍
+
+GitHub 新興專案 llama.blood（⭐313）把 llama.cpp 以 Blood 語言重構，支援 Apple Metal 與 NVIDIA CUDA，共享 prefix 的多代理推論最高快 3.92 倍，並提供 685KB 零網路 CLI，相容 OpenAI 與 Anthropic API。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | llama.cpp 在多代理共享 prefix 的情境下推論效率不足，且命令列工具不夠輕量。 |
+| **⚙️ 方法** | 以 Blood 語言重建 llama.cpp，支援 Apple Metal & NVIDIA CUDA，共享 prefix 代理最高 3.92x 加速；685 KB zero-network CLI，相容 OpenAI & Anthropic APIs。 |
+| **🚀 用法** | GitHub 專案 Heman10x-NG/llama.blood（⭐313）可取得原始碼自行建置使用。 |
+| **✨ 優勢** | 共享 prefix 代理情境大幅加速、CLI footprint 極小，且與既有 API 相容。 |
+
+🔗 [閱讀原文](https://github.com/Heman10x-NGU/llama.blood)　·　`GitHub 新興專案`
+
+### ⑩ 3d-animator-lite 一句話讓 Claude Code 生成 4K 3D 動畫
+
+GitHub 專案 3d-animator-lite（⭐233）是 Claude Code 的 3D 動畫技能，輸入一句話即可產出電影級 3D 動畫 MP4，完全靠程式碼（three.js + shaders），不用 AI 影片模型、Blender 或第三方素材；支援海洋、雲、雨、閃電、動態模糊與無縫循環，可達 4K，並相容 Codex 與 Antigravity。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | coding agent 要產出 3D 動畫影片，通常得借助 AI 影片模型或 Blender，成本高且不可控。 |
+| **⚙️ 方法** | 純程式碼（three.js + shaders）一句話轉 3D 影片：ocean、clouds、rain、lightning、motion blur、seamless loops、4K；no AI video model、no Blender、no credits。 |
+| **🚀 用法** | 作為 Claude Code / Codex / Antigravity 相容的 skill 使用，專案內附 live demo。 |
+| **✨ 優勢** | 免訂閱 AI 影片服務與 Blender，4K 無縫循環輸出，在代理工作流內直接生成。 |
+
+🔗 [閱讀原文](https://github.com/codesiddhant/3d-animator-lite)　·　`GitHub 新興專案`
 
 ---
 
 ## 🔬 ML / DL / NLP 新技術
 
-### ⑪ 研究：LLM 代理的靜默工具失敗復原力被高估
+### ⑪ The Harness 開放平台讓基礎模型化身代理策略
 
-論文探討 LLM 代理面對「靜默工具失敗」時的行為：工具以正常格式回傳錯誤數值，代理卻可能看似成功復原。研究以故障注入方式測試，發現模型既有的參數記憶會讓代理看起來比實際更會復原。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **🧩 問題** | 現有評測難以區分代理是真的找到替代路徑，還是早就背下答案，導致復原能力被高估。 |
-| **💡 核心方法** | 以故障注入製造靜默工具失敗，並區分代理是靠其他途徑取得數值，還是依賴模型既有的參數記憶。 |
-| **📊 成果** | 原文未提供具體數據。 |
-| **🛠️ 實務意義** | 開發者在評估代理的容錯能力時，需排除模型背誦答案的干擾，否則在真實環境遇到工具錯誤時可能高估其可靠度。 |
-
-🔗 [閱讀原文](https://arxiv.org/abs/2612.47719v1)　·　`arXiv 自然語言處理 (cs.CL)`
-
-### ⑫ 線上情境蒸餾：邊服務邊訓練 LoRA 吸收重複文件
-
-MidBrain AI 提出線上情境蒸餾，在模型服務請求的同時訓練一個小型 LoRA 適配器，讓每次請求都重複出現的文件逐步被模型吸收。傳統情境蒸餾需要另建訓練流程、產生適配器再套用到服務模型，管理成本較高。
+dair-ai 本週精選論文 The Harness 指出，從像素行動的代理（機器手臂或桌面）通常依賴單一模型單一角色：訓練好的動作模型快但狹窄，基礎模型通用但慢、昂貴，且當每個動作都等它時不安全。The Harness 是開放平台，用一個 harness 把 foundation model 變成機器人與電腦的策略 policy。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🧩 問題** | 傳統情境蒸餾要獨立訓練流程產生適配器，還要額外管理與套用到服務模型，部署負擔重。 |
-| **💡 核心方法** | 在模型實際服務請求時同步訓練小型 LoRA 適配器，讓反覆出現的文件內容逐漸被模型內化。 |
+| **🧩 問題** | 從像素行動的代理（機器人手臂或桌面）通常依賴單一模型單一角色；訓練好的動作模型快但狹窄，基礎模型通用但慢、昂貴，且每個動作都等它時不安全。 |
+| **💡 核心方法** | The Harness 開放平台以單一 harness 將 foundation model 轉化為機器人與電腦的策略 policy。 |
 | **📊 成果** | 原文未提供具體數據。 |
-| **🛠️ 實務意義** | 對有大量重複前綴或固定文件的服務場景，可望省下每次重送長文件的成本，但需注意線上訓練對服務穩定度與品質的影響。 |
+| **🛠️ 實務意義** | 開發者可在開放平台上整合基礎模型的通用性與動作策略，降低代理部署成本；評估細節與限制原文未詳述。 |
 
-🔗 [閱讀原文](https://arxiv.org/abs/2612.26372)　·　`dair-ai 每週精選論文`
+🔗 [閱讀原文](https://academy.dair.ai/papers/the-harness-one-agent-harness-for-anything-that-acts-2612.39739)　·　`dair-ai 每週精選論文`
 
-### ⑬ MemoraX W1：專職決定該記什麼的 9B 記憶模型
+### ⑫ QMimic 免世界模型單 GPU 數分鐘學會 10 萬人形動作
 
-MemoraX AI 以 Qwen3.5-9B 為基礎訓練專職的記憶寫入模型 MemoraX W1，用來決定長期代理應該保存什麼，因為寫入時被丟掉的細節之後再好的檢索也救不回來。每筆記憶採五欄位協定並連結回原始訊息，並以兩階段序列式強化學習訓練。
+QMimic 報告指出，現有多數人形動作追蹤方法需透過 learned world model 或 differentiable simulator 反向傳播；QMimic 證明 model-free off-policy reinforcement learning 不靠世界模型或模擬器梯度也能做到，單一 policy 可追蹤超過 100,000 個人形動作，單 GPU 幾分鐘內完成訓練。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🧩 問題** | 長期代理的記憶若在寫入階段就漏掉細節，後續再強化檢索也無法補回。 |
-| **💡 核心方法** | 訓練 9B 的專職記憶寫入模型，以五欄位協定記錄並回溯原始訊息，再用兩階段序列式 RL 調整寫入決策。 |
-| **📊 成果** | 原文未提供具體數據。 |
-| **🛠️ 實務意義** | 把記憶管理拆成專門模型，對需要長期累積上下文的代理應用有參考價值，但額外模型也意味著推論成本與部署複雜度上升。 |
+| **🧩 問題** | 人形動作追蹤現有方法需透過 learned world model 或 differentiable simulator 反向傳播，訓練繁重且依賴模擬器。 |
+| **💡 核心方法** | model-free off-policy reinforcement learning，不靠 world model 或 simulator gradients；單一 policy 追蹤逾 100,000 個人形動作。 |
+| **📊 成果** | 單一 policy 追蹤超過 100,000 個人形動作，單 GPU 數分鐘內完成訓練（原文數據）。 |
+| **🛠️ 實務意義** | 大幅降低人形機器人技能學習的算力與時間成本，加速技能資料擴充；off-policy RL 的穩定性仍待實測。 |
 
-🔗 [閱讀原文](https://arxiv.org/abs/2612.37536)　·　`dair-ai 每週精選論文`
+🔗 [閱讀原文](https://arxiv.org/abs/2612.49114v1)　·　`arXiv 機器學習 (cs.LG)`
 
-### ⑭ ChoiceBreak：決策模型也能被越獄寫出有害內容
+### ⑬ Newtonometry 41 道應用科學任務考 AI 代理實戰
 
-決策模型是只從給定選項中選擇、不生成自由文字的新類型 LLM，因速度與成本較低而開始有廠商提供。論文指出，聊天模型的越獄已被廣泛研究，但決策模型的安全性幾乎未知，並提出 ChoiceBreak 手法加以測試。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **🧩 問題** | 業界開始採用只做選項選擇的決策模型，但其越獄風險幾乎沒有被研究。 |
-| **💡 核心方法** | 論文提出 ChoiceBreak，針對決策模型的選項選擇機制設計越獄方式，誘導其產出有害內容。 |
-| **📊 成果** | 原文未提供具體數據。 |
-| **🛠️ 實務意義** | 廠商在把決策模型用於審核、分類等流程時，不能直接沿用聊天模型的安全假設，需另外做紅隊測試與防護。 |
-
-🔗 [閱讀原文](https://arxiv.org/abs/2612.47668v1)　·　`arXiv 自然語言處理 (cs.CL)`
-
-### ⑮ Train Short, Draft Long：區塊擴散草稿模型延長預測視野
-
-投機解碼讓目標模型平行驗證小型草稿模型提出的多個 token，其中平行區塊擴散草稿模型可在一次主幹前向中提出整個區塊。研究發現這類草稿模型能正確預測超出其訓練區塊大小的 token，並據此提出延長草稿視野的方法。
+Newtonometry 是新的 AI 代理基準，含 41 個應用科學任務（從工程、化學到經濟），由現職科學家與工程師撰寫；每項任務附資料、圖紙、程式碼、電子郵件等檔案夾，多數檔案夾中有錯誤或誤導內容，由 agentic judge 檢查成品。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🧩 問題** | 區塊擴散草稿模型的訓練區塊大小限制了可提出的草稿長度，壓縮了投機解碼的加速空間。 |
-| **💡 核心方法** | 觀察到草稿模型能正確預測超出訓練區塊的 token，並提出「短訓練、長草稿」的做法來延伸預測視野。 |
-| **📊 成果** | 原文未提供具體數據。 |
-| **🛠️ 實務意義** | 對推論服務業者而言，可在不大幅增加訓練成本下提高投機解碼的接受長度，但實際加速幅度仍取決於目標模型與任務分布。 |
+| **🧩 問題** | 現有基準難以反映 AI 代理在應用科學實務（工程、化學、經濟）的表現，且實務檔案常藏錯誤與誤導。 |
+| **💡 核心方法** | 41 應用科學任務由 practicing scientists/engineers 撰寫，每任務配檔案夾（data、drawings、code、emails），多數藏問題，agentic judge 檢查成品。 |
+| **📊 成果** | 原文未提供具體數據（摘要未列模型分數）。 |
+| **🛠️ 實務意義** | 開發者可藉此評測代理處理真實、有缺陷的科學任務的能力；41 任務的規模與評分方式待原文詳閱。 |
 
-🔗 [閱讀原文](https://arxiv.org/abs/2612.47706v1)　·　`arXiv 機器學習 (cs.LG)`
+🔗 [閱讀原文](https://arxiv.org/abs/2612.49532v1)　·　`arXiv 自然語言處理 (cs.CL)`
+
+### ⑭ PANEA 情境內校準跨個體物種通用運動解碼
+
+運動解碼器把腦活動轉譯為動作，但記錄的神經群體跨個體少有固定對應、隨時間不穩定，大型預訓練解碼器每換 subject、task 或 session 就得微調或重建 unit embeddings。PANEA 引入 in-context calibration，實現跨個體、任務與物種的通用運動解碼。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **🧩 問題** | 神經群體跨個體少有固定對應且隨時間不穩定，大型預訓練運動解碼器每換 subject/task/session 需微調或新 unit embeddings。 |
+| **💡 核心方法** | PANEA motor decoder 透過 in-context calibration 達到跨個體、任務與物種的通用解碼。 |
+| **📊 成果** | 原文未提供具體數據（摘要截斷）。 |
+| **🛠️ 實務意義** | 腦機介面實務可大幅減少逐次校準成本，加速部署；量化結果與限制待原文。 |
+
+🔗 [閱讀原文](https://arxiv.org/abs/2612.49156v1)　·　`arXiv 機器學習 (cs.LG)`
+
+### ⑮ Switch 負載平衡損失獎勵死專家 MoE 幾何翻案
+
+Top-1 MoE 路由器常用 Switch aux loss L_sw = N Σ f_i P_i 正則化，耦合 hard expert frequencies f 與 mean soft routing probabilities P；業界普遍相信均勻路由時損失達最小值 1。新研究證明此宣稱為假，sharp infimum 與 sharp global geometry 顯示損失會獎勵 dead experts。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **🧩 問題** | Top-1 MoE 路由器普遍以 Switch aux loss 正則化，長久相信最小值為 1（均勻路由），但無人嚴格檢驗此宣稱。 |
+| **💡 核心方法** | 理論證明 L_sw 的 sharp infimum 與 sharp global geometry，推翻最小值為 1 的宣稱，顯示損失獎勵 dead experts。 |
+| **📊 成果** | 原文未提供具體數據（理論證明，摘要未列數值）。 |
+| **🛠️ 實務意義** | 採用 Switch 損失的 MoE 訓練實務需重新檢視負載平衡設計，避免獎勵死專家；理論在特定設定下成立，實務影響待驗證。 |
+
+🔗 [閱讀原文](https://arxiv.org/abs/2612.49105v1)　·　`arXiv 機器學習 (cs.LG)`
 
 ---
 
 ## 🧪 AI研究所
 
-### ⑯ cc-haha：本地優先的 Claude Code 桌面工作台
+### ⑯ waoowaoo 工業級全流程 AI 影視生產平台
 
-cc-haha 是本地優先的跨平台 Claude Code／AI Agent 桌面工作台，提供多代理協作、Git Worktree、程式碼 Diff、技能市集、多模型與 Computer Use 等功能，並可透過微信、飛書、釘釘、Telegram、WhatsApp 與 H5 遠端存取。專案在 GitHub 累積約 1.6 萬顆星。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **🎯 問題** | 同時操作多個 coding agent 時，工作區隔離、差異檢視與遠端存取往往得靠多個工具拼湊。 |
-| **⚙️ 方法** | 以本地優先的桌面工作台整合多代理協作、Git Worktree 隔離、Diff 檢視、技能市集與多模型切換，並加上遠端訊息通道。 |
-| **🚀 用法** | 從 GitHub 下載對應平台版本安裝，設定模型與代理後即可在本機開工，需要時再綁定微信、飛書等通道遠端操作。 |
-| **✨ 優勢** | 把代理協作與版本控制流程收在同一個介面，減少切換工具的成本，也方便離開座位時遠端追蹤任務。 |
-
-🔗 [閱讀原文](https://github.com/NanmiCoder/cc-haha)　·　`AI研究所・GitHub 熱門開源`
-
-### ⑰ opengame：替 20 多種 coding agent 打造的遊戲開發平台
-
-opengame 定位為 Super Game Agent，支援 Unity 與 Unreal，可搭配 Claude Code、Codex、DeepSeek 等 20 多種 coding agent，並提供 100 多款可改作的遊戲範本。專案也支援把 3D 與小遊戲發布到 TapTap、微信、抖音、Telegram、itch.io，以及 9 個廣告聯播網的可玩廣告。GitHub 約 8,100 顆星。
+GitHub 熱門專案 waoowaoo（⭐15159）標榜首家工業級全流程 AI 影視生產平台，是專業 AI Agent 平台，從短片到真人實拍都採好萊塢標準工作流，強調可控的 film & video production。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🎯 問題** | 用 AI 代理做遊戲時，引擎整合、範本與各平台上架流程分散，從原型到發布的門檻高。 |
-| **⚙️ 方法** | 以開源平台串接 Unity／Unreal 與多種 coding agent，提供可改作的遊戲範本，並內建多平台發布與可玩廣告輸出。 |
-| **🚀 用法** | 從 GitHub 取得專案，選擇引擎與慣用的 coding agent，從範本開始改作，完成後直接輸出到目標平台。 |
-| **✨ 優勢** | 把代理、引擎與發布流程串成一條線，適合想快速做出可上架小遊戲的個人或小團隊。 |
+| **🎯 問題** | 影視生產流程繁雜，缺乏工業級、可控的全流程 AI 代理平台，從短片到真人實拍難以標準化。 |
+| **⚙️ 方法** | waoowaoo 以專業 AI Agent 平台整合 Hollywood-standard workflows，支援 shorts 到 live-action 的可控影視生產。 |
+| **🚀 用法** | GitHub waooAI/waoowaoo（⭐15159）可取得原始碼或關注專案動態。 |
+| **✨ 優勢** | 好萊塢標準工作流、全流程可控生產，降低影視製作門檻。 |
 
-🔗 [閱讀原文](https://github.com/nexu-io/opengame)　·　`AI研究所・GitHub 熱門開源`
+🔗 [閱讀原文](https://github.com/waooAI/waoowaoo)　·　`AI研究所・GitHub 熱門開源`
 
-### ⑱ munder-difflin：本地多供應商的開源代理應用
+### ⑰ open-seo 開源替代 Semrush 與 Ahrefs
 
-munder-difflin 是一個本地執行、支援多供應商的開源應用，被形容為 grok bot 的替代方案，可為 Claude Code、Codex 之類的代理建立自訂世界。專案在 GitHub 累積約 1.08 萬顆星。
-
-| 面向 | 說明 |
-| :-- | :-- |
-| **🎯 問題** | 想在本機用多個模型供應商跑代理，又希望有可自訂的環境與角色設定，選項不多。 |
-| **⚙️ 方法** | 以本地應用形式支援多家模型供應商，讓使用者為代理建立自訂的世界與互動設定。 |
-| **🚀 用法** | 從 GitHub 下載並在本機執行，設定模型供應商與 API 金鑰後，即可建立自己的代理世界。 |
-| **✨ 優勢** | 資料與設定留在本機、可自由切換供應商，適合想實驗代理互動與角色設定的開發者。 |
-
-🔗 [閱讀原文](https://github.com/HarnessMD/munder-difflin)　·　`AI研究所・GitHub 熱門開源`
-
-### ⑲ future-agi：開源 LLM 與代理評測觀測平台
-
-future-agi 是開源、端到端的 LLM 與 AI 代理評測與觀測平台，涵蓋追蹤（Tracing）、評測（Evals）、模擬、資料集、閘道與護欄（Guardrails），可自架並以 Apache 2.0 授權釋出。專案在 GitHub 約 8,200 顆星。
+GitHub 熱門專案 open-seo（⭐31869）是 Semrush 和 Ahrefs 的開源替代方案，提供 SEO 分析功能而無需付費訂閱商用服務。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🎯 問題** | 團隊要評估與監控代理應用，常得自行拼湊追蹤、評測與防護工具，難以形成一致流程。 |
-| **⚙️ 方法** | 以單一平台整合追蹤、評測、模擬、資料集管理、模型閘道與護欄機制，並支援自架部署。 |
-| **🚀 用法** | 從 GitHub 取得專案並自架，接入自家的模型或代理服務後，即可開始記錄追蹤與執行評測。 |
-| **✨ 優勢** | Apache 2.0 授權加上可自架，對資料落地有要求的團隊較易採用，也省去自行整合多套工具的時間。 |
+| **🎯 問題** | Semrush、Ahrefs 等商用 SEO 工具昂貴且封閉，自架與客製化困難。 |
+| **⚙️ 方法** | open source alternative to Semrush and Ahrefs，開放原始碼可自架部署。 |
+| **🚀 用法** | GitHub every-app/open-seo（⭐31869）取得原始碼自架使用。 |
+| **✨ 優勢** | 開源免費、可自架掌控資料，作為商用工具的替代選項。 |
 
-🔗 [閱讀原文](https://github.com/future-agi/future-agi)　·　`AI研究所・GitHub 熱門開源`
+🔗 [閱讀原文](https://github.com/every-app/open-seo)　·　`AI研究所・GitHub 熱門開源`
 
-### ⑳ adhd：給 coding agent 的思維樹剪枝技能
+### ⑱ claude-code-ultimate-guide 430K 行終極指南
 
-adhd 是給 coding agent 的技能，基於 Claude 與 Codex 的 Agent SDK，採用思維樹（Tree-of-thought）加剪枝：在不同認知框架下平行展開多個發散想法，評分、剪掉陷阱，再深化存活的思路。專案在 GitHub 約 4,700 顆星。
+GitHub 熱門專案 claude-code-ultimate-guide（⭐7821）號稱最全面的 Claude Code 指南，涵蓋 agentic workflows、hooks、skills、MCP servers、quizzes 與 production-ready templates，全書超過 430K 行。
 
 | 面向 | 說明 |
 | :-- | :-- |
-| **🎯 問題** | coding agent 面對創意或跨領域問題時，常只沿單一路徑思考，容易卡在早期想法。 |
-| **⚙️ 方法** | 以思維樹搭配剪枝，在不同認知框架下平行產生多個想法，經評分後剪除不佳分支並深化保留者。 |
-| **🚀 用法** | 從 GitHub 取得技能並安裝到 Claude 或 Codex 的 Agent SDK 環境，在需要發散思考的任務中啟用。 |
-| **✨ 優勢** | 用結構化的發散與收斂流程提升創意與跨領域題目的探索廣度，同時靠剪枝控制成本。 |
+| **🎯 問題** | Claude Code 功能多（代理工作流、hooks、skills、MCP），學習資源零散，新手難以入門。 |
+| **⚙️ 方法** | 最 comprehensive Claude Code guide，整合 agentic workflows、hooks、skills、MCP servers、quizzes、production-ready templates，430K+ lines。 |
+| **🚀 用法** | GitHub FlorianBruniaux/claude-code-ultimate-guide（⭐7821）可直接閱讀。 |
+| **✨ 優勢** | 一站式涵蓋工作流到生產模板，附測驗，加速上手與實戰。 |
 
-🔗 [閱讀原文](https://github.com/UditAkhourii/adhd)　·　`AI研究所・GitHub 熱門開源`
+🔗 [閱讀原文](https://github.com/FlorianBruniaux/claude-code-ultimate-guide)　·　`AI研究所・GitHub 熱門開源`
+
+### ⑲ Apache Maka 完整紀錄的高效能代理工作空間
+
+GitHub 熱門專案 apache/maka（⭐6183）是 Apache 孵化中專案，高效能 agent workspace，特色是 keeps a complete record of everything it did，適合需要稽核與回溯的代理任務。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | 代理執行過程不留完整紀錄，出錯時難以回溯與稽核。 |
+| **⚙️ 方法** | Apache Maka (Incubating) high-performance agent workspace，完整記錄代理的所有動作。 |
+| **🚀 用法** | GitHub apache/maka（⭐6183）Apache 孵化專案，可關注或參與。 |
+| **✨ 優勢** | 完整執行紀錄便於除錯與稽核，高效能設計適合正式工作流。 |
+
+🔗 [閱讀原文](https://github.com/apache/maka)　·　`AI研究所・GitHub 熱門開源`
+
+### ⑳ turbo-fieldfare M 系列 MacBook 2GB RAM 跑 Gemma 4 26B
+
+GitHub 熱門專案 turbo-fieldfare（⭐7516）宣稱 Gemma 4 26B-A4B 推論只需約 2GB RAM，可在任一台 M 系列 MacBook 上執行，大幅降低本地跑大模型的硬體門檻。
+
+| 面向 | 說明 |
+| :-- | :-- |
+| **🎯 問題** | 26B 級 MoE 模型（Gemma 4 26B-A4B）本地推論記憶體需求高，一般筆電跑不動。 |
+| **⚙️ 方法** | Gemma 4 26B-A4B inference in ~2 GB of RAM on any M-series MacBook 的最佳化實作。 |
+| **🚀 用法** | GitHub drumih/turbo-fieldfare（⭐7516）取得，在 M 系列 MacBook 上執行。 |
+| **✨ 優勢** | 約 2GB RAM 即可推論 26B 模型，任何 M 系列 MacBook 都能用，本地部署門檻大降。 |
+
+🔗 [閱讀原文](https://github.com/drumih/turbo-fieldfare)　·　`AI研究所・GitHub 熱門開源`
 
 ---
 
-*⚠️ 今日抓取失敗的來源：VentureBeat AI*
+*⚠️ 今日抓取失敗的來源：VentureBeat AI、Hacker News 熱門 AI 討論*
 
-*🤖 由 openrouter:particle-ai/particle-1:free 整理　·　產生於 2026-12-31 11:01（台灣時間）*
+*🤖 由 openrouter:prime-intellect/intellect-4:free 整理　·　產生於 2027-01-01 11:03（台灣時間）*
